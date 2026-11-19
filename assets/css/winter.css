@@ -1,0 +1,34 @@
+/*
+ * Seasonal theme: winter. Loaded when `seasonal_theme: winter` is set in
+ * _config.yml. Same restrained approach as halloween.css: re-tones the palette
+ * through CSS variables (cool blue accent, deep navy dark surfaces, a slightly
+ * cooler page background) plus a slim greeting strip. No layout changes.
+ */
+:root {
+  --accent: #1d5d8f;          /* winter blue; passes AA on the page background */
+  --accent-strong: #154670;
+  --accent-soft: #e6eff6;
+  --accent-pop: #9fd3ee;      /* icy blue, used only on dark surfaces */
+
+  --bg: #f7f9fb;              /* cooler off-white instead of warm cream */
+  --border: #e1e7ee;
+  --border-soft: #edf1f5;
+  --hair: #d3dbe4;
+
+  --bg-dark: #0f1c2e;         /* deep navy */
+  --bg-dark-2: #172a42;
+}
+
+.seasonal-strip {
+  background: var(--bg-dark);
+  color: #dfe9f3;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 7px 16px;
+  border-bottom: 1px solid #22385a;
+}
+.seasonal-strip strong { color: var(--accent-pop); font-weight: 600; }
+.seasonal-strip a { color: var(--accent-pop); border-bottom: 1px solid transparent; text-decoration: none; }
+.seasonal-strip a:hover { border-bottom-color: var(--accent-pop); }
