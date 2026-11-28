@@ -24,6 +24,7 @@
 - [Best Minecraft hosting for modpacks](https://gamehostingguides.com/guides/best-minecraft-hosting-for-modpacks/): Modpacks need 6-12 GB, high single-thread CPU clock, and broad modloader support; undersizing on RAM or CPU causes OOM crashes and lag.
 - [Java vs Bedrock Minecraft servers](https://gamehostingguides.com/guides/java-vs-bedrock-minecraft-servers/): Java has mods/plugins and is single-thread CPU-bound; Bedrock is cross-platform and lighter. Your platform and modding needs decide, not raw performance.
 - [Does datacenter location matter?](https://gamehostingguides.com/guides/minecraft-server-datacenter-location/): Yes — aim for under ~80 ms ping from your typical player; a great CPU in the wrong region still feels laggy because latency is set by distance.
+- [Minecraft hosting deals: promo vs renewal](https://gamehostingguides.com/guides/minecraft-hosting-deals-promo-vs-renewal/): Most sales discount the first invoice only; compare hosts on the renewal price, treat the 72-hour to 7-day refund window as your real trial, and prepay annually only for a host you have already tested.
 - [Apex Hosting vs Shockbyte](https://gamehostingguides.com/guides/apex-hosting-vs-shockbyte/): Head-to-head on price, disclosed hardware, panel, and support to pick between two of the most popular budget Minecraft hosts.
 
 ## Videos
