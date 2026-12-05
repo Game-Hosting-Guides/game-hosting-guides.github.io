@@ -10,7 +10,7 @@ This repository is the source for our website. All reviews are written in Markdo
 
 ---
 
-## Best Minecraft Server Hosting (2026)
+## Best Minecraft Server Hosting (2027)
 
 The full comparison page with disclosed CPU specs, locations, and pricing is at:
 **<https://gamehostingguides.com/best-minecraft-server-hosting/>**

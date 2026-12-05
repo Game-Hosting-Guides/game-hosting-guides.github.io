@@ -20,8 +20,8 @@ image: /assets/img/og-reviews.png
     </div>
   </div>
   <a class="featured-card" href="{{ '/best-minecraft-server-hosting/' | relative_url }}" style="display:block;">
-    <span class="card-rating" style="background:transparent; color:var(--accent-strong); padding:0;">The 2026 comparison</span>
-    <h3 style="font-size:1.4rem; margin-top:8px;">Best Minecraft Server Hosting (2026): Compared and Reviewed</h3>
+    <span class="card-rating" style="background:transparent; color:var(--accent-strong); padding:0;">The 2027 comparison</span>
+    <h3 style="font-size:1.4rem; margin-top:8px;">Best Minecraft Server Hosting (2027): Compared and Reviewed</h3>
     <p style="color:var(--muted); margin:8px 0 0;">Our full side-by-side comparison table — every provider we've reviewed, ranked by disclosed hardware quality at every price band, with CPU specs, datacenter locations, and pricing in one place.</p>
     <p style="margin: 14px 0 0; color: var(--accent-strong); font-weight: 600;">Read the comparison &rarr;</p>
   </a>

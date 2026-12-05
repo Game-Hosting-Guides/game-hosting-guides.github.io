@@ -92,7 +92,7 @@ ${topRule()}
 ${header('C')}
 ${kicker('REVIEWED &amp; RANKED &#183; DISCLOSED HARDWARE')}
 <text x="60" y="288" font-family="${SERIF}" font-size="76" font-weight="700" fill="${C.ink}">Best Minecraft Server</text>
-<text x="60" y="378" font-family="${SERIF}" font-size="76" font-weight="700" fill="${C.ink}">Hosting <tspan fill="${C.amber}">2026</tspan></text>
+<text x="60" y="378" font-family="${SERIF}" font-size="76" font-weight="700" fill="${C.ink}">Hosting <tspan fill="${C.amber}">2027</tspan></text>
 <text x="60" y="463" dominant-baseline="central" font-family="${SANS}" font-size="21" font-weight="600" fill="${C.muted}">#1</text>
 ${chip(180, 463, 150, 50, '&#9733;&#160; 9.0', 23)}
 <text x="300" y="463" dominant-baseline="central" font-family="${SANS}" font-size="21" font-weight="600" fill="${C.muted}">#2</text>

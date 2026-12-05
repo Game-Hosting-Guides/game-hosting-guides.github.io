@@ -117,7 +117,7 @@ A list of player usernames allowed to join a server. Standard practice for priva
 
 ## See also
 
-- [Best Minecraft Server Hosting 2026 — comparison](https://gamehostingguides.com/best-minecraft-server-hosting/)
+- [Best Minecraft Server Hosting 2027 — comparison](https://gamehostingguides.com/best-minecraft-server-hosting/)
 - [How much RAM does a Minecraft server need?](https://gamehostingguides.com/guides/minecraft-server-ram/)
 - [Java vs Bedrock servers — hosting implications](https://gamehostingguides.com/guides/java-vs-bedrock-minecraft-servers/)
 - [Choosing a datacenter location](https://gamehostingguides.com/guides/minecraft-server-datacenter-location/)
