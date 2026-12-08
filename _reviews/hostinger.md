@@ -1,6 +1,6 @@
 ---
-title: "Hostinger Minecraft Hosting Review (2026): VPS with a Game Panel"
-description: "Independent 2026 review of Hostinger Minecraft hosting: VPS-based plans with a Game Panel, AMD EPYC hardware, pricing tiers, and tradeoffs."
+title: "Hostinger Minecraft Hosting Review (2027): VPS with a Game Panel"
+description: "Independent 2027 review of Hostinger Minecraft hosting: VPS-based plans with a Game Panel, AMD EPYC hardware, pricing tiers, and tradeoffs."
 provider_name: "Hostinger"
 provider_url: "https://www.hostinger.com/game-server-hosting"
 slug: hostinger
@@ -153,7 +153,7 @@ Hostinger occupies an interesting and honestly under-marketed niche: it is a pro
 
 The frustration is the marketing. Hostinger sells this like a managed game host (the landing page leans heavily on "easy" and "one-click") when the experience is closer to a self-managed VPS with conveniences bolted on. Buyers who go in expecting Apex-style hand-holding will be disappointed; buyers who go in expecting a budget KVM VPS with extras will be pleased.
 
-For the right user, it is one of the better values in Minecraft hosting in 2026. For the wrong user, it is a frustrating mismatch. Rating: **7/10** — strong product, but the gap between marketing and reality costs it points.
+For the right user, it is one of the better values in Minecraft hosting in 2027. For the wrong user, it is a frustrating mismatch. Rating: **7/10** — strong product, but the gap between marketing and reality costs it points.
 
 ## Frequently asked questions
 

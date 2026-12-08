@@ -1,7 +1,7 @@
 ---
 layout: guide
-title: "Best Cheap Minecraft Server Hosting Under $5/mo (2026)"
-description: "Curated 2026 picks for cheap Minecraft hosting under $5/mo — disclosed CPUs, real RAM allocations, datacenter coverage, and the tradeoffs nobody else mentions."
+title: "Best Cheap Minecraft Server Hosting Under $5/mo (2027)"
+description: "Curated 2027 picks for cheap Minecraft hosting under $5/mo — disclosed CPUs, real RAM allocations, datacenter coverage, and the tradeoffs nobody else mentions."
 category: "Listicle"
 slug: best-cheap-minecraft-server-hosting
 date: 2026-05-24
@@ -9,7 +9,7 @@ last_updated: 2026-05-24
 reading_time: 8
 related_reviews: [serverprism, cloudnord, shockbyte, bisecthosting, apex-hosting, server-pro]
 faq:
-  - question: "What's the absolute minimum I should pay for a Minecraft server in 2026?"
+  - question: "What's the absolute minimum I should pay for a Minecraft server in 2027?"
     answer: "Around $2.50-$4/mo gets you a credible 1-2 GB plan, but only ServerPrism and CloudNord publish exactly what CPU you'll land on at sub-$5. Below $2.50 is either a free tier, a misleading promo rate that resets, or a host you shouldn't trust."
   - question: "Can I run a modpack on a $3/mo plan?"
     answer: "Realistically, no. Even lite modpacks want 4 GB and a fast core. The 1-2 GB plans here can launch small Fabric packs, but TPS will be miserable. Budget $10-15/mo for real modded play."
@@ -139,7 +139,7 @@ To their credit, **they're upfront about the tradeoffs**. The free tier has an h
 
 ## FAQ
 
-### What's the absolute minimum I should pay for a Minecraft server in 2026?
+### What's the absolute minimum I should pay for a Minecraft server in 2027?
 
 Around $2.50–$4/mo gets you a credible 1–2 GB plan, but only ServerPrism and CloudNord publish exactly what CPU you'll land on at sub-$5. Below $2.50 is either a free tier, a misleading promo rate that resets, or a host you shouldn't trust.
 

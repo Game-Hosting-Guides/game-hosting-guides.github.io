@@ -1,6 +1,6 @@
 ---
-title: "Apex Hosting Review (2026): Honest Look at the Premium Minecraft Host"
-description: "Independent 2026 review of Apex Hosting for Minecraft: real pricing, datacenter coverage, modpack support, panel, and where it beats — and loses to — Shockbyte and BisectHosting."
+title: "Apex Hosting Review (2027): Honest Look at the Premium Minecraft Host"
+description: "Independent 2027 review of Apex Hosting for Minecraft: real pricing, datacenter coverage, modpack support, panel, and where it beats — and loses to — Shockbyte and BisectHosting."
 provider_name: "Apex Hosting"
 provider_url: "https://apexminecrafthosting.com"
 slug: apex-hosting

@@ -1,7 +1,7 @@
 ---
 layout: guide
-title: "How to Choose a Minecraft Server Datacenter Location (2026)"
-description: "How to pick the right Minecraft server datacenter location: latency vs distance, regional recommendations, testing tips, and common mistakes to avoid in 2026."
+title: "How to Choose a Minecraft Server Datacenter Location (2027)"
+description: "How to pick the right Minecraft server datacenter location: latency vs distance, regional recommendations, testing tips, and common mistakes to avoid in 2027."
 category: "Educational"
 slug: minecraft-server-datacenter-location
 date: 2026-05-24
@@ -29,7 +29,7 @@ Light moves fast, but signals through fibre, switches, and peering exchanges are
 - **Transpacific (US-West to Tokyo, Sydney to LA)**: 130–200 ms
 - **Crossing two oceans (e.g. Europe to Australia)**: 250–320 ms
 
-These are realistic floors with typical residential ISPs in 2026, not theoretical best-case values. Mobile or satellite connections add another 30–80 ms on top. If you are tempted to host a server "in the middle" between two distant groups, run the numbers first — the middle of a transpacific link is still painful for both sides.
+These are realistic floors with typical residential ISPs in 2027, not theoretical best-case values. Mobile or satellite connections add another 30–80 ms on top. If you are tempted to host a server "in the middle" between two distant groups, run the numbers first — the middle of a transpacific link is still painful for both sides.
 
 ## Pick by where your players actually live
 

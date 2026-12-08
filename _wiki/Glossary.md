@@ -51,7 +51,7 @@ A newer, lighter alternative to Forge for Minecraft modding. Many "performance" 
 
 ## Geyser
 
-A plugin that lets Java Edition Minecraft servers accept Bedrock Edition clients (mobile, console). Combined with Floodgate for auth, it's the standard way to run a cross-platform Minecraft server in 2026.
+A plugin that lets Java Edition Minecraft servers accept Bedrock Edition clients (mobile, console). Combined with Floodgate for auth, it's the standard way to run a cross-platform Minecraft server in 2027.
 
 ## Java Edition
 
@@ -103,7 +103,7 @@ Minecraft's internal game-loop rate, targeted at 20 TPS (one tick every 50 ms). 
 
 ## Velocity
 
-A modern proxy server, replacing [BungeeCord](#bungeecord) in many networks. Built by the PaperMC team. Same idea (route players between backend servers) but better performance and a more modern plugin API. Most new Minecraft networks use Velocity rather than BungeeCord in 2026.
+A modern proxy server, replacing [BungeeCord](#bungeecord) in many networks. Built by the PaperMC team. Same idea (route players between backend servers) but better performance and a more modern plugin API. Most new Minecraft networks use Velocity rather than BungeeCord in 2027.
 
 ## Vanilla
 

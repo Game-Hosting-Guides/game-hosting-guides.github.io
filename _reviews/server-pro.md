@@ -1,6 +1,6 @@
 ---
-title: "Server.pro Review (2026): Is the Free Minecraft Tier Actually Usable?"
-description: "Independent Server.pro review for 2026. Honest look at the free Minecraft tier limits, hourly renewals, paid plan pricing, and who should actually use it."
+title: "Server.pro Review (2027): Is the Free Minecraft Tier Actually Usable?"
+description: "Independent Server.pro review for 2027. Honest look at the free Minecraft tier limits, hourly renewals, paid plan pricing, and who should actually use it."
 provider_name: "Server.pro"
 provider_url: "https://server.pro"
 slug: server-pro
@@ -69,7 +69,7 @@ The paid tiers remove every one of those restrictions. There's no hourly renewal
 
 Server.pro publishes its CPU lineup in unusual detail for this market segment, which is welcome. The free and entry-level "Hosting" tier runs on AMD EPYC 7351P (2.4/2.9 GHz) — an older server-grade chip. The "Gaming" tier moves up to AMD Ryzen 7 5800X (3.8/4.7 GHz), and the top "Performance" tier uses AMD Ryzen 9 9950X3D (4.3/5.7 GHz), a current-generation desktop chip with 3D V-Cache that's genuinely good for Minecraft's single-threaded workload.
 
-The split matters. Minecraft's tick loop benefits heavily from high single-thread clock speed, and the EPYC 7351P's 2.4 GHz base clock is the weak point of the cheaper plans. If you're running anything more demanding than vanilla — modpacks like All The Mods 9, large Create installations, busy plugin-heavy SMPs — the Performance tier is the one worth paying for, not the base tier. Storage is NVMe SSD across the paid lineup, which is table stakes in 2026 but still worth confirming.
+The split matters. Minecraft's tick loop benefits heavily from high single-thread clock speed, and the EPYC 7351P's 2.4 GHz base clock is the weak point of the cheaper plans. If you're running anything more demanding than vanilla — modpacks like All The Mods 9, large Create installations, busy plugin-heavy SMPs — the Performance tier is the one worth paying for, not the base tier. Storage is NVMe SSD across the paid lineup, which is table stakes in 2027 but still worth confirming.
 
 Third-party reviews note that even paid Server.pro plans rely on shared infrastructure, so expect the same "good enough for vanilla and light modding" ceiling that most shared hosts hit. For heavily modded or 30+ player communities, you'll outgrow it.
 

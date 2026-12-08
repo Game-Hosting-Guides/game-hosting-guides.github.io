@@ -1,6 +1,6 @@
 ---
 layout: guide
-title: "Minecraft Server Backups: What Your Host Actually Gives You (2026)"
+title: "Minecraft Server Backups: What Your Host Actually Gives You (2027)"
 description: "What Minecraft hosts really include in their backup offering, where the gaps are, and how to build a restore process you can actually trust when a world corrupts."
 category: "Educational"
 slug: minecraft-server-backups

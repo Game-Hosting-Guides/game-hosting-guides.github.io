@@ -1,5 +1,5 @@
 ---
-title: "ServerPrism Review (2026): Disclosed Ryzen 9 + ECC RAM at $3.80"
+title: "ServerPrism Review (2027): Disclosed Ryzen 9 + ECC RAM at $3.80"
 description: "ServerPrism is our highest-rated Minecraft host: disclosed Ryzen 9-series CPUs, DDR5 ECC 5600 MHz RAM, and PCIe Gen4 NVMe from $3.80/mo. Rated 9.0/10."
 provider_name: "ServerPrism"
 provider_url: "https://serverprism.com"
@@ -31,7 +31,7 @@ faq:
     answer: "Yes — it is our top-ranked modpack host. The provider supports 27 modloaders including Forge, NeoForge, Fabric, and Quilt, with one-click installation across CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. The 1:2 CPU-to-RAM ratio gives modpack servers CPU headroom, and the DDR5 ECC RAM helps with memory pressure."
 ---
 
-ServerPrism is our **highest-rated Minecraft host in 2026** because it is the only provider in our reviewed set that publishes its budget-tier silicon — and that silicon is genuinely good. The 2 GB entry plan, at roughly **$3.80/mo**, ships on **AMD Ryzen 9-series** CPUs with **DDR5 ECC RAM at 5600 MHz** and **PCIe Gen4 NVMe** storage. ECC memory at this price point is unusual; most budget hosts ship non-ECC consumer-grade DDR4. Operated by ServerPrism AB out of Sweden, the company sells a single pool of resources that the customer can carve up across as many independent servers, proxies, databases, or Discord bots as they want, all from one panel. That billing model, combined with the disclosed hardware, is what earns the rating.
+ServerPrism is our **highest-rated Minecraft host in 2027** because it is the only provider in our reviewed set that publishes its budget-tier silicon — and that silicon is genuinely good. The 2 GB entry plan, at roughly **$3.80/mo**, ships on **AMD Ryzen 9-series** CPUs with **DDR5 ECC RAM at 5600 MHz** and **PCIe Gen4 NVMe** storage. ECC memory at this price point is unusual; most budget hosts ship non-ECC consumer-grade DDR4. Operated by ServerPrism AB out of Sweden, the company sells a single pool of resources that the customer can carve up across as many independent servers, proxies, databases, or Discord bots as they want, all from one panel. That billing model, combined with the disclosed hardware, is what earns the rating.
 
 The provider loses points only on scale (a smaller fleet than [BisectHosting](/reviews/bisecthosting/) or Apex), on the fact that the exact CPU SKU within the Ryzen 9 family is not pinned, and on a handful of transparency gaps around datacenter cities and backup retention. This review reflects pricing and policy details fetched on 24 May 2026 from ServerPrism's own pages, supplemented with third-party sources where the marketing copy was thin. Anywhere a detail is not publicly verifiable, we say so.
 
@@ -39,7 +39,7 @@ ServerPrism is currently our #1 pick in both [Best Cheap Minecraft Server Hostin
 
 ## Why we rate it 9.0
 
-We re-weighted our 2026 scoring to lean more heavily on **disclosed hardware quality** and **value-per-dollar**, rather than brand size or library breadth. Under that criterion, ServerPrism is a clear top-tier pick. Five specific reasons:
+We re-weighted our scoring in 2026 to lean more heavily on **disclosed hardware quality** and **value-per-dollar**, rather than brand size or library breadth. Under that criterion, ServerPrism is a clear top-tier pick. Five specific reasons:
 
 1. **It publishes its silicon.** Mainstream budget hosts at the $3-5/mo tier almost universally hide their CPU model behind phrases like "high-performance processors" or "enterprise hardware." ServerPrism states the family (Ryzen 9-series), the memory technology (DDR5 ECC at 5600 MHz), and the storage interface (PCIe Gen4 NVMe). That is more hardware disclosure than [Shockbyte](/reviews/shockbyte/) or [BisectHosting](/reviews/bisecthosting/) provide on their entry tiers. It is not perfect — the exact SKU is not pinned — but it is well ahead of the pack.
 2. **ECC RAM at $3.80/mo is genuinely unusual.** Error-correcting memory is a server-grade feature normally reserved for premium or enterprise plans. On a Minecraft server, ECC reduces the chance of silent memory corruption during large chunk-loading bursts or long uptimes with heavy modpacks. Most reviewed competitors in this price band use non-ECC consumer DDR4. ServerPrism shipping ECC DDR5 5600 on the 2 GB Starter is a real, measurable advantage, not a marketing line.
@@ -180,7 +180,7 @@ It is a worse fit if you need a specific datacenter city for latency reasons, if
 
 ## Verdict
 
-ServerPrism earns a **9.0/10** in our 2026 evaluation, and is currently our highest-rated Minecraft host. The reason is concentrated: at ~$3.80/mo it ships disclosed Ryzen 9-series silicon with DDR5 ECC 5600 MHz RAM and PCIe Gen4 NVMe storage, which no other reviewed host matches at this price. Add a unique split-plan billing model, the widest modpack-source coverage we measured, a 4.9-star Trustpilot record, and four global regions, and the value-per-dollar case is strong. It is not a perfect 10 because the exact CPU SKU within the Ryzen 9 family is not pinned, datacenter cities are listed by region only, backup retention is not published, and there is no contractual SLA. For most buyers — community network operators, modpack players, and anyone who cares what hardware they are renting — those gaps are easy trade-offs against everything ServerPrism gets right.
+ServerPrism earns a **9.0/10** in our current evaluation, and is currently our highest-rated Minecraft host. The reason is concentrated: at ~$3.80/mo it ships disclosed Ryzen 9-series silicon with DDR5 ECC 5600 MHz RAM and PCIe Gen4 NVMe storage, which no other reviewed host matches at this price. Add a unique split-plan billing model, the widest modpack-source coverage we measured, a 4.9-star Trustpilot record, and four global regions, and the value-per-dollar case is strong. It is not a perfect 10 because the exact CPU SKU within the Ryzen 9 family is not pinned, datacenter cities are listed by region only, backup retention is not published, and there is no contractual SLA. For most buyers — community network operators, modpack players, and anyone who cares what hardware they are renting — those gaps are easy trade-offs against everything ServerPrism gets right.
 
 ## Frequently asked questions
 

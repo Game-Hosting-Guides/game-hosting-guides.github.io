@@ -1,6 +1,6 @@
 ---
-title: "BisectHosting Review (2026): Budget vs Premium Tiers Compared"
-description: "Independent BisectHosting review for Minecraft hosting in 2026. Budget vs Premium tier comparison, pricing, hardware, modpacks, locations, and verdict."
+title: "BisectHosting Review (2027): Budget vs Premium Tiers Compared"
+description: "Independent BisectHosting review for Minecraft hosting in 2027. Budget vs Premium tier comparison, pricing, hardware, modpacks, locations, and verdict."
 provider_name: "BisectHosting"
 provider_url: "https://bisecthosting.com"
 slug: bisecthosting

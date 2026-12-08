@@ -1,7 +1,7 @@
 ---
 layout: guide
-title: "How Much RAM Does a Minecraft Server Need? (2026 Guide)"
-description: "How much RAM does a Minecraft server really need? Honest 2026 numbers for vanilla, plugin, modded, and proxy servers, with concrete buying advice."
+title: "How Much RAM Does a Minecraft Server Need? (2027 Guide)"
+description: "How much RAM does a Minecraft server really need? Honest 2027 numbers for vanilla, plugin, modded, and proxy servers, with concrete buying advice."
 category: "Educational"
 slug: minecraft-server-ram
 date: 2026-05-24

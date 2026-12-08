@@ -21,7 +21,7 @@ image: /assets/img/og-guides.png
   <li>
     <a class="review-card" href="{{ g.url | relative_url }}">
       {% if g.category %}<span class="card-rating" style="background:transparent; color:var(--accent-strong); padding:0;">{{ g.category }}</span>{% endif %}
-      <div class="card-title">{{ g.title | replace: " (2026)", "" | replace: " (2026 Guide)", "" }}</div>
+      <div class="card-title">{{ g.title | replace: " (2027)", "" | replace: " (2027 Guide)", "" | replace: " (2026)", "" | replace: " (2026 Guide)", "" }}</div>
       <p class="card-desc">{{ g.description }}</p>
       <div class="card-meta">
         {% if g.reading_time %}<span><strong>{{ g.reading_time }}</strong> min read</span>{% endif %}

@@ -1,5 +1,5 @@
 ---
-title: "CloudNord Review (2026): Disclosed Ryzen 7 at 4.9 GHz for EU Minecraft Hosting"
+title: "CloudNord Review (2027): Disclosed Ryzen 7 at 4.9 GHz for EU Minecraft Hosting"
 description: "CloudNord publishes exact CPU specs (Ryzen 7 7700, 4.9 GHz boost) at $3.99/mo. Our #2 budget Minecraft host for disclosed single-thread performance on EU nodes."
 provider_name: "CloudNord"
 provider_url: "https://cloudnord.net"

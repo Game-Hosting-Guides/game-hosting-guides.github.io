@@ -1,6 +1,6 @@
 ---
-title: "Shockbyte Review (2026): Budget Minecraft Hosting Tested"
-description: "Independent 2026 Shockbyte review for Minecraft hosting: pricing from $2.50/mo, Multicraft panel, hardware, locations, support, and who it's actually for."
+title: "Shockbyte Review (2027): Budget Minecraft Hosting Tested"
+description: "Independent 2027 Shockbyte review for Minecraft hosting: pricing from $2.50/mo, Multicraft panel, hardware, locations, support, and who it's actually for."
 provider_name: "Shockbyte"
 provider_url: "https://shockbyte.com"
 slug: shockbyte

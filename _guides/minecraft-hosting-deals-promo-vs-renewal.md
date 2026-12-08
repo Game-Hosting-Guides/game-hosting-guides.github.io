@@ -1,6 +1,6 @@
 ---
 layout: guide
-title: "Minecraft Hosting Deals: How to Tell a Good Promo From a Bad Renewal (2026)"
+title: "Minecraft Hosting Deals: How to Tell a Good Promo From a Bad Renewal (2027)"
 description: "Black Friday and holiday Minecraft hosting deals, decoded: promo vs renewal pricing, refund windows, annual-prepay traps, and a five-minute checklist before you pay."
 category: "Educational"
 slug: minecraft-hosting-deals-promo-vs-renewal

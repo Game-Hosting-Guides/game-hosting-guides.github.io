@@ -1,6 +1,6 @@
 ---
-title: "Nodecraft Review (2026): Polished Multi-Game Hosting with NodePanel"
-description: "Independent 2026 review of Nodecraft Minecraft hosting: NodePanel UX, one-click game swap across 59+ games, 28+ datacenters, and flat-per-server pricing."
+title: "Nodecraft Review (2027): Polished Multi-Game Hosting with NodePanel"
+description: "Independent 2027 review of Nodecraft Minecraft hosting: NodePanel UX, one-click game swap across 59+ games, 28+ datacenters, and flat-per-server pricing."
 provider_name: "Nodecraft"
 provider_url: "https://nodecraft.com"
 slug: nodecraft

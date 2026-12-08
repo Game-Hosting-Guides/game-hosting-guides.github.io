@@ -1,6 +1,6 @@
 ---
 layout: guide
-title: "Java vs Bedrock Minecraft Servers: What It Means for Hosting (2026)"
+title: "Java vs Bedrock Minecraft Servers: What It Means for Hosting (2027)"
 description: "Java vs Bedrock Minecraft servers explained for hosting buyers: software, RAM use, plugin support, cross-play, pricing, and which version you actually need."
 category: "Educational"
 slug: java-vs-bedrock-minecraft-servers
@@ -60,7 +60,7 @@ Plugins, in the Java sense, do not exist for vanilla Bedrock. PocketMine-MP give
 
 ## Cross-play options
 
-The pragmatic answer to "I have friends on both PC and Switch" in 2026 is **Java server + GeyserMC**. Geyser is a protocol translator: you install it as a plugin on Paper (or as a standalone proxy) and Bedrock clients can connect to the Java server's IP via the Bedrock UDP port. Combined with **Floodgate**, which lets Bedrock players authenticate without owning a Java account, it removes the historical wall between the two editions.
+The pragmatic answer to "I have friends on both PC and Switch" in 2027 is **Java server + GeyserMC**. Geyser is a protocol translator: you install it as a plugin on Paper (or as a standalone proxy) and Bedrock clients can connect to the Java server's IP via the Bedrock UDP port. Combined with **Floodgate**, which lets Bedrock players authenticate without owning a Java account, it removes the historical wall between the two editions.
 
 What you give up: a small CPU overhead per Bedrock player (the translation is not free, but it is cheap), occasional visual glitches when Java-only blocks render on Bedrock clients, and the loss of any Bedrock-specific features (Marketplace items, native voice chat on consoles). What you gain: one server, one whitelist, one world, everyone in.
 
