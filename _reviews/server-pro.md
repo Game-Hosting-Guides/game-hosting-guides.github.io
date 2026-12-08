@@ -6,12 +6,12 @@ provider_url: "https://server.pro"
 slug: server-pro
 rating: 6
 date: 2026-05-24
-last_updated: 2026-08-23
+last_updated: 2026-12-08
 locations: ["North America", "Europe", "Asia-Pacific", "South America", "Oceania"]
 starting_price_usd: 0
-starting_ram_gb: 1
+starting_ram_gb: 2
 cpu: "AMD EPYC 7351P (free/hosting tier), AMD Ryzen 7 5800X (gaming tier), AMD Ryzen 9 9950X3D (performance tier)"
-storage: "NVMe SSD, 8 GB on free tier, 60-360 GB on paid tiers"
+storage: "NVMe SSD, 8 GB on free tier, 40-360 GB on paid tiers"
 ddos_protection: true
 modpack_support: true
 control_panel: "Custom Server.pro web panel"
@@ -20,7 +20,7 @@ faq:
   - question: "Is Server.pro really free?"
     answer: "Yes, the free tier exists and doesn't require a credit card. But it comes with real limits: you must click a renewal button every hour or your server shuts down, you can't upload custom JARs or arbitrary plugins, there are no automatic backups, and you may queue at peak times. It's a usable trial, not a true free-forever host."
   - question: "What are the free tier limits?"
-    answer: "Approximately 1 GB of RAM on shared CPU, 8 GB of disk, hourly renewal required, restricted plugin selection (no custom JAR uploads), no automatic backups, occasional startup queue at peak hours, and ad-supported platform. DDoS protection is included."
+    answer: "2 GB of RAM and 2 CPU cores (AMD EPYC 7351P), 8 GB of disk, hourly renewal required, restricted plugin selection (no custom JAR uploads), no automatic backups, occasional startup queue at peak hours, and ad-supported platform. DDoS protection is included."
   - question: "Does Server.pro support modpacks?"
     answer: "Yes. The automatic modpack installer supports CurseForge, Modrinth, and Feed The Beast packs. On paid tiers you can also upload custom packs and individual JARs manually. The free tier is limited to the curated install options."
   - question: "What CPU does Server.pro use?"
@@ -41,29 +41,34 @@ The defining question with Server.pro isn't "is the paid product good?" — it's
 
 ## Pricing and plans
 
-Server.pro publishes four paid Minecraft tiers alongside its free trial. Pricing is per month, no annual commitment required.
+Server.pro publishes three paid plan families alongside its free trial: Hosting (a single 4 GB plan aimed at web and database use), Gaming, and Performance. Pricing is per month, no annual commitment required. Gaming and Performance are the families built for Minecraft.
 
 | Plan | RAM | CPU cores | Storage | Price (USD/mo) |
 |---|---|---|---|---|
-| Free | ~1 GB (shared) | Shared | 8 GB | $0 |
-| Tier 1 | 8 GB | 4 | NVMe SSD | $15 |
-| Tier 2 | 16 GB | 4 | NVMe SSD | $30 |
-| Tier 3 | 24 GB | 6 | NVMe SSD | $45 |
-| Tier 4 | 32 GB | 6 | NVMe SSD | $60 |
+| Free (time-limited demo) | 2 GB | 2 | 8 GB | $0 |
+| Hosting | 4 GB | 4 | 40 GB NVMe | $7 |
+| Gaming 8 GB | 8 GB | 4 | 60 GB NVMe | $15 |
+| Gaming 16 GB | 16 GB | 4 | 120 GB NVMe | $30 |
+| Gaming 24 GB | 24 GB | 6 | 180 GB NVMe | $45 |
+| Gaming 32 GB | 32 GB | 6 | 360 GB NVMe | $60 |
+| Performance 8 GB | 8 GB | 6 | 60 GB NVMe | $20 |
+| Performance 16 GB | 16 GB | 6 | 120 GB NVMe | $40 |
+| Performance 24 GB | 24 GB | 6 | 180 GB NVMe | $60 |
+| Performance 32 GB | 32 GB | 8 | 360 GB NVMe | $80 |
 
 Free tier restrictions you need to know about before signing up:
 
 - **Hourly renewal**: your server shuts down unless you click a renew button on the dashboard once an hour. There is no true 24/7 free hosting here.
 - **Startup queue**: at peak times you'll wait in a queue before your server boots.
-- **Limited RAM and shared CPU**: comfortable for 2-3 players on vanilla; mods or many plugins will struggle.
+- **Limited RAM and an older CPU**: 2 GB and 2 cores on the EPYC 7351P — comfortable for 2-3 players on vanilla; mods or many plugins will struggle.
 - **Restricted plugin/mod uploads**: custom `.jar` uploads are blocked on the free tier. You get a curated list of approved plugins instead.
 - **No automatic backups**: if your world corrupts, it's gone.
 - **Ad-supported**: the platform itself shows ads to free users, though Server.pro doesn't inject branding into the in-game experience.
 - **DDoS protection is included** even on the free tier, which is genuinely uncommon.
 
-The paid tiers remove every one of those restrictions. There's no hourly renewal, no queue, the full mod/plugin uploader is unlocked, automatic backups kick in, and the panel exposes SFTP, in-browser shell, and root-level access. Pricing per GB of RAM works out to roughly $1.88-$1.97 across all four paid tiers — middle of the pack for the industry. It's more expensive per GB than budget hosts like [Shockbyte](/reviews/shockbyte/) at lower tiers but undercuts premium-positioned providers like [Apex Hosting](/reviews/apex-hosting/) on higher RAM allocations.
+The paid tiers remove every one of those restrictions. There's no hourly renewal, no queue, the full mod/plugin uploader is unlocked, automatic backups kick in, and the panel exposes SFTP, in-browser shell, and root-level access. Pricing per GB of RAM works out to a flat $1.875 on every Gaming plan and $2.50 on every Performance plan — middle of the pack for the industry. It's more expensive per GB than budget hosts like [Shockbyte](/reviews/shockbyte/) at lower tiers but undercuts premium-positioned providers like [Apex Hosting](/reviews/apex-hosting/) on higher RAM allocations.
 
-(Pricing and plan structure verified directly from server.pro/pricing on 2026-05-24.)
+(Pricing and plan structure verified directly from server.pro/pricing on 2026-12-08.)
 
 ## Performance and hardware
 
@@ -121,13 +126,13 @@ There is no published SLA. Trustpilot scores hover around 4.5 stars across 1,100
 ### Pros
 
 - **Free tier actually works for testing** — even with the hourly-renewal annoyance, you can spin up a real Minecraft server in under a minute to try out a modpack or test a build with friends.
-- **Real upgrade path** — unlike pure freemium honeypots, the paid tiers are genuinely competitive on price ($15-$60 for 8-32 GB).
+- **Real upgrade path** — unlike pure freemium honeypots, the paid tiers are genuinely competitive on price ($15-$60 for 8-32 GB on Gaming hardware, $20-$80 on Performance).
 - **DDoS protection on every tier**, including free — rare for free Minecraft hosting.
 - **Strong modpack installer** with CurseForge, Modrinth, and FTB integration.
 - **Transparent CPU information** — most competitors hide their hardware; Server.pro publishes specific AMD models per tier.
 - **Datacenter transfers** without extra charges or downtime headaches.
 - **9-region global coverage** for low-latency hosting outside the US/EU.
-- **No long-term contracts** — monthly billing only.
+- **No long-term contracts** — monthly billing only, with refunds available on request within 72 hours of purchase.
 
 ### Cons
 
@@ -175,7 +180,7 @@ Server.pro succeeds at being a freemium product without feeling like a scam, whi
 Yes, the free tier exists and doesn't require a credit card. But "free" comes with real limits: you must click a renewal button every hour or your server shuts down, you can't upload custom JARs or arbitrary plugins, there are no automatic backups, and you may queue at peak times. It's a usable trial, not a true free-forever host.
 
 **What are the free tier limits?**
-Approximately 1 GB of RAM on shared CPU, 8 GB of disk, hourly renewal required, restricted plugin selection (no custom JAR uploads), no automatic backups, occasional startup queue at peak hours, and ad-supported platform. DDoS protection is included.
+2 GB of RAM and 2 CPU cores (AMD EPYC 7351P), 8 GB of disk, hourly renewal required, restricted plugin selection (no custom JAR uploads), no automatic backups, occasional startup queue at peak hours, and ad-supported platform. DDoS protection is included.
 
 **Does Server.pro support modpacks?**
 Yes. The automatic modpack installer supports CurseForge, Modrinth, and Feed The Beast packs. On paid tiers you can also upload custom packs and individual JARs manually. The free tier is limited to the curated install options.
@@ -197,4 +202,4 @@ No. Automatic backups are paid-only. If you care about your world, either upgrad
 
 ---
 
-*Sources verified directly from server.pro and server.pro/pricing on 2026-05-24, supplemented by third-party reviews from space-node.net and findstack.com.*
+*Sources verified directly from server.pro, server.pro/pricing, and server.pro/terms on 2026-12-08 (originally reviewed 2026-05-24), supplemented by third-party reviews from space-node.net and findstack.com.*

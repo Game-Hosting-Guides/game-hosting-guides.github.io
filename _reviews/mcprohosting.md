@@ -6,7 +6,7 @@ provider_url: "https://mcprohosting.com"
 slug: mcprohosting
 rating: 6.5
 date: 2026-05-24
-last_updated: 2026-08-16
+last_updated: 2026-12-08
 locations: [Dallas, New York, Los Angeles, Miami, Chicago, Seattle, Montreal, São Paulo, London, Paris, Warsaw, Frankfurt, Istanbul, Moscow, Tel Aviv, Hong Kong, Singapore, Sydney]
 starting_price_usd: 7.99
 starting_ram_gb: 1
@@ -18,9 +18,9 @@ control_panel: "OneControlCenter (legacy) — new orders use the Apex Multicraft
 standout: "Historical creator and esports partnerships, now operating under Apex Hosting"
 faq:
   - question: "Is MCProHosting worth the higher price in 2027?"
-    answer: "Generally, no — not at the legacy MCProHosting brand prices. Because new MCProHosting orders are provisioned on Apex Hosting infrastructure with the Apex panel and the Apex support team, you can buy the exact same underlying service from the Apex Hosting storefront for less money."
+    answer: "There is no separate MCProHosting price to weigh any more. mcprohosting.com now sends every new order straight to Apex Hosting's storefront, so what you buy is an Apex Hosting server at Apex's prices, on Apex's infrastructure, panel, and support team."
   - question: "Is MCProHosting going out of business?"
-    answer: "Not exactly. MCProHosting was acquired by Nitrado in January 2022 and then operationally folded into Apex Hosting in late 2024. The brand still exists, the storefront still takes orders, and existing customers are not being kicked off — but the company is no longer operated as an independent business."
+    answer: "Not exactly. MCProHosting was acquired by Nitrado in January 2022 and then operationally folded into Apex Hosting in 2024 (the migration began on 25 April 2024). mcprohosting.com still exists as a landing page announcing the merger, but every order goes through Apex Hosting and existing servers have been switched over to Apex — the company is no longer operated as an independent business."
   - question: "Does MCProHosting support BungeeCord and Velocity networks?"
     answer: "Yes. BungeeCord and Velocity are both supported and have documentation in the knowledgebase. The brand has historically been a popular pick for network operators because multi-node BungeeCord setups were explicitly supported rather than gated behind enterprise plans. Velocity is the correct modern choice for new networks."
   - question: "What hardware will I get on a new MCProHosting order?"
@@ -28,18 +28,18 @@ faq:
   - question: "Does MCProHosting still partner with content creators?"
     answer: "The historical creator roster (CaptainSparklez, SkyDoesMinecraft, iHasCupQuake, Aureylian, others) was assembled under the pre-acquisition brand. Most of those partnerships are historical; the brand no longer actively recruits creators at the volume it did during its 2013-2018 peak."
   - question: "What is the refund policy?"
-    answer: "MCProHosting offers a money-back guarantee but the window is shorter than the 7-day standard at several competitors, and exact terms vary by region and promotion. Apex Hosting, which now provisions new MCProHosting orders, offers a clearly stated 7-day money-back guarantee on first-time purchases."
+    answer: "mcprohosting.com no longer publishes its own refund terms. New orders go through Apex Hosting, so Apex's terms apply — Apex advertises a 7-day money-back guarantee. Check the current terms at Apex's checkout."
 ---
 
 MCProHosting was, for the better part of a decade, the default answer to "who hosts the big Minecraft servers?" Co-founded in 2011 by a 13-year-old Matthew Salsamendi and James Boehm, the company grew out of a home lab into one of the most recognizable specialist Minecraft hosts on the market — sponsoring the early **Hypixel** network, **CaptainSparklez**, **SkyDoesMinecraft**, **iHasCupQuake**, and a long roster of YouTubers and competitive Minecraft events.
 
-The short verdict in 2027 is more complicated than it was three years ago. MCProHosting was **acquired by Nitrado in January 2022** and then **merged into sister-brand Apex Hosting in late 2024**. The mcprohosting.com website still exists, still takes orders, and still markets the brand — but new customers are provisioned on Apex's infrastructure and managed through Apex's control panel. If you are evaluating MCProHosting today, you are functionally evaluating [Apex Hosting](/reviews/apex-hosting/) with a different logo on the storefront. That fact should drive every part of this buying decision.
+The short verdict in 2027 is more complicated than it was three years ago. MCProHosting was **acquired by Nitrado in January 2022** and then **merged into sister-brand Apex Hosting**, with the migration beginning on **25 April 2024**. The mcprohosting.com website now serves as a landing page announcing the merger: every "Order Now" button links to Apex Hosting's pricing page, and the site states that "New customers will be redirected to Apex Hosting's ordering process." If you are evaluating MCProHosting today, you are evaluating [Apex Hosting](/reviews/apex-hosting/). That fact should drive every part of this buying decision.
 
 ## Pricing and plans
 
-Pricing on the MCProHosting brand storefront was checked on 2026-05-24. The headline figure is "starting at $5.99/mo" with a 25% off promotion, but that promo rate normalizes to $7.99/mo at the entry tier. Legacy MCProHosting plans were structured as nine Minecraft-themed tiers (Steve, Creeper, Villager, Enderman, Wither, Ender Dragon, etc.) ranging from roughly **$7.99/mo to $99.99/mo** for 1 GB to 32 GB of RAM.
+Checked on 2026-12-08, mcprohosting.com shows only a "25% OFF … Starting at $5.99" banner that links to Apex Hosting's pricing page; it no longer publishes its own plan catalog. (Undiscounted, $5.99 at 25% off works out to $7.99/mo, the figure we list as the starting price.) The legacy MCProHosting catalog, recorded on 2026-05-24, used nine Minecraft-themed tiers (Steve, Creeper, Villager, Enderman, Wither, Ender Dragon, etc.) ranging from roughly **$7.99/mo to $99.99/mo** for 1 GB to 32 GB of RAM. The table below is that historical catalog — those plans are no longer sold.
 
-| Plan (legacy name) | RAM | Approx. price (USD/mo) | Notes |
+| Plan (legacy name) | RAM | Historical price (USD/mo, no longer sold) | Notes |
 |---|---|---|---|
 | Steve | 1 GB | $7.99 | Vanilla, 1–3 players |
 | Creeper | 2 GB | $15.99 | Small plugin server |
@@ -51,10 +51,10 @@ Pricing on the MCProHosting brand storefront was checked on 2026-05-24. The head
 
 Two honest observations:
 
-- **MCProHosting has historically been on the expensive end of the market.** At the 2 GB tier ($15.99/mo before promo), the brand asks roughly **2x what [Shockbyte](/reviews/shockbyte/) charges** for the same RAM and roughly **2x what the budget [BisectHosting](/reviews/bisecthosting/) Budget tier charges**. The premium has always been justified internally on the basis of hardware, support, and brand reputation — not on raw spec sheet value.
-- **Because new MCProHosting orders are now routed through Apex,** the operative pricing for any 2027 buyer is the Apex pricing table. Apex's standard plans run $4.49–$79.99/mo across the same RAM spread, which is meaningfully cheaper than the legacy MCProHosting catalog. If you are price-sensitive and you find yourself on mcprohosting.com, click through to the [Apex Hosting](/reviews/apex-hosting/) brand and order there instead — you are buying the same service for less.
+- **MCProHosting has historically been on the expensive end of the market.** At the legacy 2 GB tier ($15.99/mo before promo), the brand historically asked roughly **2x what [Shockbyte](/reviews/shockbyte/) charges** for the same RAM and roughly **2x what the budget [BisectHosting](/reviews/bisecthosting/) Budget tier charges**. The premium has always been justified internally on the basis of hardware, support, and brand reputation — not on raw spec sheet value.
+- **New MCProHosting orders are routed directly to Apex.** The site's "Order Now" buttons go to apexminecrafthosting.com/pricing/, so the operative pricing for any 2027 buyer is [Apex Hosting's](/reviews/apex-hosting/) current pricing table — see our Apex review for the plans we've verified.
 
-There is no free trial. A money-back guarantee exists but the window is shorter than the industry-standard 7 days at several competitors; verify the current terms at checkout.
+There is no free trial. mcprohosting.com no longer publishes its own refund terms; because orders go through Apex Hosting, Apex's terms apply (Apex advertises a 7-day money-back guarantee). Verify the window at Apex's checkout.
 
 ## Performance and hardware
 
@@ -62,7 +62,7 @@ Historically, MCProHosting's marketing centered on **dual Intel Xeon E5-2600 ser
 
 In 2027, the situation is more layered:
 
-- **Customers still on the legacy MCProHosting fleet** (anyone who provisioned before the Apex migration and was not moved) likely remain on Xeon E5-2600 era hardware. That silicon is now ~10 years old and is no longer competitive on single-thread performance, which is what Minecraft actually needs.
+- **Legacy MCProHosting servers have been moved.** The migration notice on mcprohosting.com states that "all servers have been switched over to Apex Hosting" and that customers who didn't migrate themselves "will automatically be moved", so the old Xeon E5-2600 era fleet should no longer be in service for MCProHosting customers.
 - **New orders** are provisioned on Apex's infrastructure, which mixes **AMD Ryzen 9 7950X**, **Ryzen 9 5900X**, **Ryzen 7 5800X**, and some **Xeon Gold 6348** platforms depending on the region, with NVMe RAID1 and ECC memory in most datacenters. This is a clear upgrade over the legacy MCProHosting fleet.
 - **Single-thread performance matters for Minecraft.** A modern Ryzen 9 with a high boost clock will materially outperform a Xeon E5-2600 on tick rate under load, even at the same RAM allocation. If you are quoted "dual Xeon E5" hardware in 2027, push for migration to the Ryzen fleet before signing.
 
@@ -127,44 +127,43 @@ The legacy MCProHosting Discord and ticket queues have been folded into the Apex
 
 ### Cons
 
-- **The brand is functionally defunct as an independent operation.** MCProHosting was acquired by Nitrado in January 2022 and merged into Apex Hosting in late 2024. New orders are provisioned on Apex infrastructure. If brand independence matters to you, this is a dealbreaker.
-- **Legacy MCProHosting pricing was on the expensive end of the market** — roughly 2x Shockbyte for equivalent RAM. New orders should be placed through the Apex storefront instead, where the same service is cheaper.
+- **The brand is functionally defunct as an independent operation.** MCProHosting was acquired by Nitrado in January 2022 and merged into Apex Hosting in 2024 (migration began 25 April 2024). New orders go through Apex's own storefront. If brand independence matters to you, this is a dealbreaker.
+- **Legacy MCProHosting pricing was on the expensive end of the market** — roughly 2x Shockbyte for equivalent RAM. New orders now go through the Apex storefront automatically.
 - Hardware specifics are not published per-plan at checkout.
-- Legacy customers may still be on aging Xeon E5-2600 hardware that is no longer competitive on single-thread performance for Minecraft.
-- No free trial; the money-back window is shorter than the 7-day industry standard at several competitors.
+- No free trial; refund terms are now Apex Hosting's.
 - The OneControlCenter panel that long-time customers knew is being phased out in favor of Apex's Multicraft skin.
 
 ## Who is MCProHosting for?
 
 **Best fit:**
 
-- **Existing MCProHosting customers** who have not yet migrated and want continuity with the brand they originally bought from.
+- **Existing MCProHosting customers** looking for continuity — their servers have been moved to Apex with files and billing details carried over.
 - **Network operators** running BungeeCord or Velocity multi-node setups who value the documented support for network configurations.
 - **Communities with players in underserved regions** — Brazil, Sydney, Tel Aviv, Istanbul — who benefit from the wide datacenter footprint.
 - Buyers who specifically want the operational reliability of a large, well-staffed host and are not optimizing for $/GB.
 
 **Worst fit:**
 
-- **Budget-first buyers.** MCProHosting's legacy pricing is roughly 2x [Shockbyte](/reviews/shockbyte/) and roughly 2x [BisectHosting](/reviews/bisecthosting/)'s Budget tier for equivalent RAM. If you find the MCProHosting checkout page in 2027, you should almost always click through to the Apex storefront instead and order the same service for less.
+- **Budget-first buyers.** MCProHosting's legacy pricing was roughly 2x [Shockbyte](/reviews/shockbyte/) for equivalent RAM. In 2027 mcprohosting.com sends all orders to Apex anyway, so compare Apex against the budget hosts directly.
 - **Buyers who value brand independence.** This is now a Nitrado-owned brand running on Apex infrastructure. The MCProHosting brand exists for marketing continuity, not as a separately operated company.
 - **Veteran admins** who want Pterodactyl, root access, or custom JVM tuning. The Multicraft panel does not expose that level of control.
 - **Modpack-heavy users** specifically chasing one-click pack libraries — [BisectHosting](/reviews/bisecthosting/) is the more established choice for that workflow because of its long-standing CurseForge partnership.
 
 ## Verdict
 
-MCProHosting earns a **6.5/10** in 2027. That score is not a comment on the historical brand — pre-acquisition MCProHosting would have rated meaningfully higher, and the legacy team built something genuinely impressive. The score reflects the current reality: MCProHosting is now a marketing storefront on top of Apex Hosting's infrastructure, sold at a noticeable price premium over the Apex-branded equivalent, with the same hardware, the same support team, and the same panel underneath. There is no operational reason to choose the MCProHosting brand over the Apex brand in 2027 — you are paying more for an identical service.
+MCProHosting earns a **6.5/10** in 2027. That score is not a comment on the historical brand — pre-acquisition MCProHosting would have rated meaningfully higher, and the legacy team built something genuinely impressive. The score reflects the current reality: MCProHosting is no longer a separate product. The site is a merger notice whose order buttons lead to Apex Hosting, with the same hardware, support team, and panel underneath. There is nothing left to choose between the brands in 2027 — buyers should judge it as Apex, and our [Apex review](/reviews/apex-hosting/) is the one that matters.
 
-If you have a long-running MCProHosting server and good experiences with the team, there is no urgent reason to leave. If you are a new buyer landing on mcprohosting.com via an old YouTuber link or a search result, click through to [Apex Hosting](/reviews/apex-hosting/) and compare prices on the Apex storefront before you check out. For straight value, also compare against [BisectHosting](/reviews/bisecthosting/) and [Nodecraft](/reviews/nodecraft/) before deciding.
+If you have a long-running MCProHosting server and good experiences with the team, there is no urgent reason to leave. If you are a new buyer landing on mcprohosting.com via an old YouTuber link or a search result, the Order Now button takes you to [Apex Hosting's](/reviews/apex-hosting/) storefront. For straight value, also compare against [BisectHosting](/reviews/bisecthosting/) and [Nodecraft](/reviews/nodecraft/) before deciding.
 
 ## Frequently asked questions
 
 ### Is MCProHosting worth the higher price in 2027?
 
-Generally, no — not at the legacy MCProHosting brand prices. Because new MCProHosting orders are provisioned on Apex Hosting infrastructure with the Apex panel and the Apex support team, you can buy the exact same underlying service from the [Apex Hosting](/reviews/apex-hosting/) storefront for less money. The MCProHosting brand still exists for continuity and search-traffic reasons, but there is no functional reason to pay the brand premium in 2027.
+There is no separate MCProHosting price to weigh any more. mcprohosting.com now sends every new order straight to the [Apex Hosting](/reviews/apex-hosting/) storefront, so what you buy is an Apex Hosting server at Apex's prices, on Apex's infrastructure, panel, and support team.
 
 ### Is MCProHosting going out of business?
 
-Not exactly. MCProHosting was acquired by Nitrado in January 2022 and then operationally folded into Apex Hosting (also Nitrado-owned) in late 2024. The brand still exists, the storefront still takes orders, and existing customers are not being kicked off. But the company is no longer operated as an independent business — it is a brand within the Nitrado portfolio, running on Apex's infrastructure and staff. Current MCProHosting customers should expect the brand to either continue as a marketing surface or be quietly retired into Apex over time.
+Not exactly. MCProHosting was acquired by Nitrado in January 2022 and then operationally folded into Apex Hosting (also Nitrado-owned), with the migration beginning on 25 April 2024. mcprohosting.com is now a merger notice whose order buttons lead to Apex, and the site says all servers have been switched over to Apex Hosting without affecting server files or billing details. The company is no longer operated as an independent business — it is a brand within the Nitrado portfolio, running on Apex's infrastructure and staff.
 
 ### Does MCProHosting support BungeeCord and Velocity networks?
 
@@ -180,4 +179,4 @@ The historical creator roster — CaptainSparklez, SkyDoesMinecraft, iHasCupQuak
 
 ### What is the refund policy?
 
-MCProHosting offers a money-back guarantee but the window is shorter than the 7-day standard at several competitors, and exact terms vary by region and promotion. Verify the current refund terms at checkout. Apex Hosting, which now provisions new MCProHosting orders, offers a clearly stated 7-day money-back guarantee on first-time purchases — you may have a stronger refund position ordering through the Apex storefront directly.
+mcprohosting.com no longer publishes its own refund terms. New orders go through Apex Hosting, so Apex's terms apply. Apex Hosting offers a clearly stated 7-day money-back guarantee on first-time purchases — you may have a stronger refund position ordering through the Apex storefront directly.

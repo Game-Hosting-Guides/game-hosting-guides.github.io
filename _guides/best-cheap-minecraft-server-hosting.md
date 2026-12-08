@@ -31,10 +31,10 @@ We've reviewed all six providers below. This ranking is specifically about **dis
 |---|---|---|---|---|---|---|
 | 1 | [ServerPrism](/reviews/serverprism/) | $3.80/mo | 2 GB | Yes (Ryzen 9 + DDR5 ECC) | NA/EU/Asia/AU | 7 / 10 |
 | 2 | [CloudNord](/reviews/cloudnord/) | $3.99/mo | 2 GB | Yes (Ryzen 7 7700 / i9-11900K) | EU + global | 8 / 10 |
-| 3 | [BisectHosting](/reviews/bisecthosting/) | $2.99/mo | 2 GB | No (Budget tier) | 21 | 8 / 10 |
+| 3 | [BisectHosting](/reviews/bisecthosting/) | $5.99/mo | 2 GB | No | 21 | 8 / 10 |
 | 4 | [Shockbyte](/reviews/shockbyte/) | $2.50/mo | 1 GB | Yes (node varies) | 8 | 7 / 10 |
 | 5 | [Apex Hosting](/reviews/apex-hosting/) | $4.49/mo | 1 GB | No (base tier) | 18 | 8.2 / 10 |
-| 6 | [Server.pro](/reviews/server-pro/) | Free (paid from $15) | 1 GB | Yes | 9 | 6 / 10 |
+| 6 | [Server.pro](/reviews/server-pro/) | Free (paid from $15) | 2 GB | Yes | 9 | 6 / 10 |
 
 ## Methodology
 
@@ -72,13 +72,15 @@ Honest tradeoffs: if your players are scattered across North America and Asia, t
 
 ## 3. BisectHosting
 
-[BisectHosting](/reviews/bisecthosting/) is the value pick if raw RAM-per-dollar and modpack library matter most: **$2.99/mo for 2 GB**, plus 2,300+ one-click modpacks (largest in the industry) and **21 global locations**. The overall 8/10 reflects a solid brand with responsive support.
+**Update, December 2026:** BisectHosting has replaced its Budget and Premium lines with a single BisectOne plan, and the cheapest Minecraft server is now **$5.99/mo for 2 GB** — so it no longer fits under $5. We've kept it in place in this list for continuity, but if your budget is a hard $5, start with the hosts above and below it.
 
-The reason they drop in *this* ranking is hardware transparency. The Budget tier runs on "shared multi-tenant" hardware with no specific CPU SKUs published. Premium is described as "higher-clock," but again, no SKUs. That's a meaningful gap at sub-$5 where the CPU decides whether your modpack runs at 20 TPS or 12. For vanilla survival with 5–8 friends, Budget is fine. For modded or busy servers, the mystery matters.
+[BisectHosting](/reviews/bisecthosting/) is still the pick if modpack library and location count matter most: 2,300+ one-click modpacks (largest in the industry) and **21 global locations**. The overall 8/10 reflects a solid brand with responsive support.
+
+The other reason they drop in *this* ranking is hardware transparency. BisectOne is marketed on "Modern Hardware" with no CPU models published, and there is no longer a faster tier to pay for. That's a meaningful gap at the low end, where the CPU decides whether your modpack runs at 20 TPS or 12. For vanilla survival with 5–8 friends it's fine; for modded or busy servers, the mystery matters.
 
 **Best for:** small vanilla servers where price-per-GB matters more than knowing the CPU, or anyone who wants the huge modpack catalogue.
 
-**Watch out for:** Budget tier is genuinely shared and the CPU is genuinely undisclosed. Don't promise 20-player modpack performance on this plan.
+**Watch out for:** the CPU is undisclosed, the entry price is now above $5, and the refund window is only 3 days. Don't promise 20-player modpack performance on a 2 GB plan.
 
 [Read the full BisectHosting review →](/reviews/bisecthosting/)
 

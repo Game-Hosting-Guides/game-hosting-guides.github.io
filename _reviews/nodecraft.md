@@ -6,7 +6,7 @@ provider_url: "https://nodecraft.com"
 slug: nodecraft
 rating: 8.5
 date: 2026-05-24
-last_updated: 2026-08-30
+last_updated: 2026-12-08
 locations: ["Seattle", "San Jose", "Denver", "Dallas", "Houston", "Chicago", "Atlanta", "Miami", "Boston", "Toronto", "São Paulo", "London", "Paris", "Amsterdam", "Madrid", "Copenhagen", "Prague", "Zagreb", "Bucharest", "Tel Aviv", "Singapore", "Tokyo", "Melbourne", "Sydney", "Auckland"]
 starting_price_usd: 5.96
 starting_ram_gb: 2
@@ -28,20 +28,20 @@ faq:
   - question: "Is DDoS protection included?"
     answer: "Yes, on all plans at no extra cost, with 99.9% uptime advertised."
   - question: "Can I cancel anytime?"
-    answer: "Yes. Nodecraft bills month-to-month with no required annual commitment, and runs a 7-day refund window per the terms of service."
+    answer: "Yes. Nodecraft bills month-to-month with no required annual commitment (3-month and yearly terms are optional discounts), and offers a 7-day money-back guarantee on one service per account."
   - question: "Where can I run my server?"
     answer: "28+ regions across North America, South America, Europe, the Middle East and Asia-Pacific — including Auckland, Tel Aviv and São Paulo, which most competitors do not offer. You pick the region at checkout and can request a free relocation later via ticket."
 ---
 
 Nodecraft has been around since 2013 and, unlike most of the Minecraft-first competition, has spent the better part of a decade positioning itself as a polished multi-game host. The product centerpiece is NodePanel, an in-house control panel that feels more like a modern SaaS dashboard than the warmed-over Multicraft skins you see elsewhere. The other big differentiator is one-click game swapping: a single server slot you can flip between Minecraft, ARK, Rust, Valheim, Terraria and dozens more without losing your worlds or configs.
 
-The pricing model is also worth flagging up front. Nodecraft sells flat-per-server tiers (Lite or Pro at 2/4/8/16 GB), not per-player slots, which is the right call for Minecraft where RAM and CPU are what actually matter. There is no "premium for 50 players" upsell. What you pay for is hardware and the panel.
+The pricing model is also worth flagging up front. Nodecraft sells flat-per-server tiers (Lite or Pro, in 1 GB steps from 2 GB to 32 GB), not per-player slots, which is the right call for Minecraft where RAM and CPU are what actually matter. There is no "premium for 50 players" upsell. What you pay for is hardware and the panel.
 
 ## Pricing and plans
 
-Nodecraft currently runs two product lines for Minecraft, both billed monthly with no required contract. Lite is the budget line on shared CPU resources; Pro runs on faster cores with more aggressive backup policies. Prices below are as listed on nodecraft.com on 24 May 2026.
+Nodecraft currently runs two product lines for Minecraft, both billed monthly with no required contract. Lite is the budget line on shared CPU resources; Pro runs on faster cores with more aggressive backup policies. Prices below are the regular monthly rates listed on nodecraft.com on 8 December 2026 (originally reviewed 24 May 2026). Lite currently carries a first-month promo (for example $1.96 for 2 GB), and Nodecraft is A/B-testing Lite pricing, so some visitors may see a different offer.
 
-| Tier | RAM | Approx. monthly | Best for |
+| Tier | RAM | Regular monthly | Best for |
 |---|---|---|---|
 | Lite 2 GB | 2 GB | $5.96 | Vanilla 1.21+ with up to ~10 friends |
 | Lite 4 GB | 4 GB | $11.92 | Small modded packs, Paper with 10-20 players |
@@ -52,7 +52,7 @@ Nodecraft currently runs two product lines for Minecraft, both billed monthly wi
 
 Higher Pro tiers (16 GB and up) are also offered for large communities, with pricing scaling roughly linearly. Note that Lite is the cheapest entry point in the Minecraft-hosting market for shared hardware, but it is not the cheapest line overall — providers like [Shockbyte](/reviews/shockbyte/) and BisectHosting start lower per GB. What you are paying the Pro premium for is dedicated cores and the weekly automated backup rotation, which Lite does not include in the same form (Lite backs up only on hibernation).
 
-There is no free trial. Nodecraft does run a 7-day refund window per its terms, and unlike some competitors, billing is genuinely month-to-month without locking you into a year for the headline price.
+Nodecraft offers a free 24-hour trial with no credit card, or a 3-day trial if you enter payment details (one per person, while supplies last). It also has a 7-day money-back guarantee, limited to one service per account, and unlike some competitors, billing is genuinely month-to-month without locking you into a year for the headline price.
 
 ## Performance and hardware
 
@@ -132,9 +132,9 @@ The knowledgebase at nodecraft.com/support is unusually good — well-organised,
 - **Not the cheapest** — Lite undercuts the headline Pro pricing, but providers like Shockbyte still beat Lite per GB
 - **Support is not 24/7** — fine for most users, problematic if you need overnight coverage
 - **Exact CPU SKUs and per-tier storage caps not publicly disclosed**
-- **No free trial** — you commit to a paid month to evaluate
+- **Short free trial only** — 24 hours without a card or 3 days with one; beyond that you commit to a paid month
 - **Modpack library is curated rather than exhaustive** — does not match BisectHosting's catalog breadth
-- **Pro tier pricing** is roughly double Lite per GB; the premium is real but not for everyone
+- **Pro tier pricing** is roughly 1.7x Lite per GB at regular rates; the premium is real but not for everyone
 
 ## Who is Nodecraft for?
 
@@ -168,11 +168,11 @@ Yes. NodePanel ships with a one-click modpack installer covering hundreds of Cur
 Yes, on all plans at no extra cost, with 99.9% uptime advertised.
 
 **Can I cancel anytime?**
-Yes. Nodecraft bills month-to-month with no required annual commitment, and runs a 7-day refund window per the terms of service.
+Yes. Nodecraft bills month-to-month with no required annual commitment (3-month and yearly terms are optional discounts), and offers a 7-day money-back guarantee on one service per account.
 
 **Where can I run my server?**
 28+ regions across North America, South America, Europe, the Middle East and Asia-Pacific — including Auckland, Tel Aviv and São Paulo, which most competitors do not offer. You pick the region at checkout and can request a free relocation later via ticket.
 
 ---
 
-*Pricing and specifications verified against nodecraft.com on 24 May 2026. Hardware details (specific CPU SKUs, per-tier storage caps, exact support hours) are not publicly disclosed by Nodecraft and have been flagged in-text where relevant.*
+*Pricing, trial, and refund terms verified against nodecraft.com on 8 December 2026; other specifications verified 24 May 2026. Hardware details (specific CPU SKUs, per-tier storage caps, exact support hours) are not publicly disclosed by Nodecraft and have been flagged in-text where relevant.*

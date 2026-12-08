@@ -42,7 +42,7 @@ Never copy a world while the server is running. Minecraft writes region files co
 
 ## Step 2: Download the entire server directory
 
-Copy everything, not just the world. Every panel in our reviews gives you file access over SFTP: Multicraft at [Apex Hosting](/reviews/apex-hosting/) and [Shockbyte](/reviews/shockbyte/), Pterodactyl at [BisectHosting](/reviews/bisecthosting/) and (heavily customised) at [CloudNord](/reviews/cloudnord/), and NodePanel at [Nodecraft](/reviews/nodecraft/). Use any SFTP client, such as FileZilla or WinSCP.
+Copy everything, not just the world. Every panel in our reviews gives you file access over SFTP: Multicraft at [Apex Hosting](/reviews/apex-hosting/) and [Shockbyte](/reviews/shockbyte/), Starbase at [BisectHosting](/reviews/bisecthosting/), heavily customised Pterodactyl at [CloudNord](/reviews/cloudnord/), and NodePanel at [Nodecraft](/reviews/nodecraft/). Use any SFTP client, such as FileZilla or WinSCP.
 
 What you need, at minimum:
 

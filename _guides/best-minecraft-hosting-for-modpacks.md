@@ -36,7 +36,7 @@ For modded Minecraft, single-thread CPU clock matters more than RAM headroom or 
 |---|---|---|---|---|---|
 | 1 | [ServerPrism](/reviews/serverprism/) | $3.80/mo | Pterodactyl-like | Disclosed Ryzen 9-series + DDR5 ECC for memory-sensitive modpacks | 7.0 |
 | 2 | [CloudNord](/reviews/cloudnord/) | $3.99/mo | Pterodactyl (customised) | Disclosed Ryzen 7 7700 at 4.9 GHz + every major launcher supported | 8.0 |
-| 3 | [BisectHosting](/reviews/bisecthosting/) | $2.99/mo | Pterodactyl | Largest one-click library (2,300+) and explicit modded Premium tier | 8.0 |
+| 3 | [BisectHosting](/reviews/bisecthosting/) | $5.99/mo | Starbase | Largest one-click library (2,300+) and 21 locations | 8.0 |
 | 4 | [Apex Hosting](/reviews/apex-hosting/) | $4.49/mo | Custom Multicraft | Mainstream polish + Ryzen 9 7950X on the EX premium tier | 8.2 |
 
 See also: [our full Minecraft hosting comparison](/best-minecraft-server-hosting/) and [how much RAM does a Minecraft server need](/guides/minecraft-server-ram/).
@@ -69,13 +69,13 @@ Their one-click installer covers an unusually broad set of launchers: **CurseFor
 
 ## 3. BisectHosting — biggest one-click modpack library
 
-[BisectHosting](/reviews/bisecthosting/) keeps a podium spot on sheer install convenience. They ship a **2,300+ modpack library** with one-click install — the largest curated catalogue of any host in our review pool — and their Premium tier is explicitly marketed for heavy modded workloads. If a pack exists on CurseForge with any meaningful player count, BisectHosting has a tested install profile for it.
+[BisectHosting](/reviews/bisecthosting/) keeps a podium spot on sheer install convenience. They ship a **2,300+ modpack library** with one-click install — the largest curated catalogue of any host in our review pool. If a pack exists on CurseForge with any meaningful player count, BisectHosting has a tested install profile for it.
 
-The **Budget vs Premium split** is more honest than most competitors. BisectHosting openly admits Budget is shared multi-tenant and Premium is "higher-clock CPUs with lower contention." For a serious modded server, buy Premium from the start; the Budget tier exists for vanilla and light mods.
+BisectHosting has replaced its old Budget and Premium tiers with a single **BisectOne** plan priced at a flat ~$3 per GB (2 GB for $5.99, 8 GB for $23.99). That removes the trap of buying a slow Budget node for a modpack, but it also removes the option to pay for a faster one.
 
-**Best modpack RAM tier:** 6–8GB Premium for most popular packs. Step up to 10–12GB Premium past 15 concurrent players or for a 500-mod kitchen-sink pack.
+**Best modpack RAM tier:** 6–8 GB for most popular packs. Step up to 10–12 GB past 15 concurrent players or for a 500-mod kitchen-sink pack.
 
-**Watch out for:** BisectHosting does not publicly disclose its exact CPU model on either tier. When you pay for "higher-clock CPUs with lower contention," you're trusting the framing rather than a benchmarkable chip. That's the honest gap versus ServerPrism and CloudNord, both of whom name their hardware. The library and install experience are best-in-class; the hardware transparency isn't. Entry pricing starts at **$2.99/mo** on Budget, with Premium meaningfully higher; see the [full BisectHosting review](/reviews/bisecthosting/).
+**Watch out for:** BisectHosting does not publicly disclose the CPU model behind BisectOne — it's marketed only as "Modern Hardware". You're trusting the framing rather than a benchmarkable chip. That's the honest gap versus ServerPrism and CloudNord, both of whom name their hardware. The library and install experience are best-in-class; the hardware transparency isn't. Entry pricing starts at **$2.99/mo** on Budget, with Premium meaningfully higher; see the [full BisectHosting review](/reviews/bisecthosting/).
 
 ## 4. Apex Hosting — best mainstream polish
 
@@ -96,7 +96,7 @@ There's a lot of bad advice on this topic. Here are realistic numbers for the mo
 - **Create-based packs, 5–8 players:** 6GB on CloudNord or ServerPrism. Create kontraptions are CPU-bound; RAM beyond 8GB is wasted unless you push past 15 players.
 - **RLCraft, 5 players:** 6GB. Old enough to be light on RAM but still murders weak CPUs because of entity tick load.
 - **Skyblocks (FTB OceanBlock, Stoneblock 3), 5 players:** 4–6GB. Small worlds, less terrain — almost any tier on this list will run them.
-- **500-mod kitchen-sink CurseForge pack, 20 players:** 12GB+ on ServerPrism (for the ECC headroom), CloudNord, BisectHosting Premium, or Apex EX. RAM alone will not save you; the CPU has to be a named high-clock part.
+- **500-mod kitchen-sink CurseForge pack, 20 players:** 12GB+ on ServerPrism (for the ECC headroom), CloudNord, BisectHosting, or Apex EX. RAM alone will not save you; the CPU has to be a named high-clock part.
 
 The rule of thumb: **buy a disclosed high-clock CPU first, then RAM**. A 6GB plan on a named 4.9 GHz Ryzen 7 will run most modpacks better than a 12GB plan on an undisclosed "Premium" shared core.
 

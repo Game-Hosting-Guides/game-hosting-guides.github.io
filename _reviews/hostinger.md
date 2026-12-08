@@ -2,12 +2,12 @@
 title: "Hostinger Minecraft Hosting Review (2027): VPS with a Game Panel"
 description: "Independent 2027 review of Hostinger Minecraft hosting: VPS-based plans with a Game Panel, AMD EPYC hardware, pricing tiers, and tradeoffs."
 provider_name: "Hostinger"
-provider_url: "https://www.hostinger.com/game-server-hosting"
+provider_url: "https://www.hostinger.com/vps/minecraft-hosting"
 slug: hostinger
 rating: 7
 date: 2026-05-24
-last_updated: 2026-08-20
-locations: ["Phoenix, USA", "Boston, USA", "United Kingdom", "France", "Germany", "Lithuania", "India", "Indonesia", "Malaysia"]
+last_updated: 2026-12-08
+locations: ["Phoenix, USA", "Boston, USA", "Brazil", "United Kingdom", "France", "Germany", "Lithuania", "India", "Indonesia", "Malaysia"]
 starting_price_usd: 11.99
 starting_ram_gb: 4
 cpu: "AMD EPYC (7003-series reported, e.g. EPYC 7543P)"
@@ -26,7 +26,7 @@ faq:
   - question: "Does Hostinger support modpacks and plugins?"
     answer: "Yes. The one-click installer covers 2,000+ modpacks and all major server distributions (Paper, Spigot, Purpur, Forge, Fabric variants). Because you have root access, you can also install anything manually that the panel does not cover."
   - question: "Where are Hostinger's Minecraft servers located?"
-    answer: "For VPS plans, datacenters are in Phoenix and Boston (USA); United Kingdom, France, Germany, and Lithuania (Europe); and India, Indonesia, and Malaysia (Asia). There is no VPS presence in Dallas, Singapore, the Netherlands, Brazil, or Oceania."
+    answer: "For VPS plans, datacenters are in Phoenix and Boston (USA) and Brazil; United Kingdom, France, Germany, and Lithuania (Europe); and India, Indonesia, and Malaysia (Asia). There is no VPS presence in Dallas, Singapore, the Netherlands, Brazil, or Oceania."
   - question: "Does Hostinger include DDoS protection and backups?"
     answer: "Yes. All Game Panel plans include DDoS protection and free automatic weekly backups stored off-server. Daily backups are available as a paid upgrade. Hostinger does not publish DDoS absorption capacity, so it is best treated as standard upstream filtering."
   - question: "Will Hostinger support help me fix my Minecraft server?"
@@ -37,7 +37,7 @@ Hostinger is one of the most visible names in budget hosting, and over the past 
 
 That distinction matters. You get root access, the ability to run multiple game servers on one box, and significantly more raw performance per dollar than most managed hosts can offer. You also inherit the responsibilities that come with a VPS: you are the sysadmin, you handle Java updates and plugin conflicts, and Hostinger's support will not log in and fix your modpack for you. This review walks through what Hostinger offers, what the real monthly cost looks like once promotional pricing ends, and who the service is genuinely a good fit for.
 
-_Pricing and specs verified from hostinger.com on 24 May 2026._
+_Pricing and specs verified from hostinger.com on 8 December 2026 (originally reviewed 24 May 2026)._
 
 ## Pricing and plans
 
@@ -54,7 +54,7 @@ A few things worth flagging:
 
 - The promotional rate requires paying the full 24 months upfront. Game Panel 1 at $6.99/mo is $167.76 at checkout, not a $6.99 monthly charge.
 - Renewal is automatic at the higher rate. If you compare the renewal column to a competitor's standard monthly billing, the price-per-resource ratio is still good but not as dramatic as the marketing suggests.
-- All plans include a 30-day money-back guarantee and a free .cloud domain for one year.
+- All plans include a 30-day money-back guarantee and a free .cloud domain for one year. Hostinger's refund policy adds a condition for VPS plans: a refund is only granted if more than 180 days have passed since your last refund on another VPS plan, and the free domain itself is non-refundable.
 
 For a like-for-like comparison: 8 GB of RAM at $14.99/mo (renewal) is competitive with mid-tier managed hosts like [Shockbyte](/reviews/shockbyte/), and you get a full VPS rather than a sandboxed game container. The catch is the upfront commitment and the management overhead.
 
@@ -78,7 +78,7 @@ Per Hostinger's own support documentation (verified 24 May 2026), VPS plans are 
 - **Europe:** United Kingdom, France, Germany, Lithuania
 - **Asia:** India, Indonesia, Malaysia
 
-Notable omissions for game hosting: there is no Dallas, no Singapore, no Brazil, and no Netherlands VPS region (those exist for shared and cloud hosting only). Players in Australia, South America, and parts of Asia outside the listed cities will see meaningfully worse latency than a regional specialist could offer. Players in the central United States are stuck choosing between Phoenix and Boston, which is workable but not ideal.
+Notable omissions for game hosting: there is no Dallas, no Singapore, and no Netherlands VPS region (those exist for shared and cloud hosting only). Hostinger now lists a Brazil VPS location, which helps South American players. Players in Australia and parts of Asia outside the listed cities will see meaningfully worse latency than a regional specialist could offer. Players in the central United States are stuck choosing between Phoenix and Boston, which is workable but not ideal.
 
 You select your region during checkout. Migrating to a different region after deployment requires a reinstall, so pick carefully.
 
@@ -128,14 +128,14 @@ A self-service knowledge base and active community forum cover most common Minec
 - **Broad Minecraft distribution support** out of the box, including Bedrock.
 - **Free weekly backups, DDoS protection, and a dedicated IP** included on every plan.
 - **24/7 multilingual live chat** with fast response times.
-- **30-day money-back guarantee**, which is generous for a host requiring a multi-year prepay.
+- **30-day money-back guarantee**, which is generous for a host requiring a multi-year prepay (VPS refunds are limited to one per 180 days).
 
 ### Cons
 
 - **Headline pricing is misleading.** The $6.99 entry price requires 24 months upfront; the real ongoing rate is $11.99/mo and up.
 - **You are the sysadmin.** Support will not fix your modpack, debug your plugins, or tune your JVM flags.
 - **No dedicated game DDoS network.** Standard upstream filtering rather than a Path.net or OVH Game-tier shield.
-- **Limited VPS datacenter footprint** compared to specialist hosts: no Dallas, no Singapore, no Brazil, no Oceania.
+- **Limited VPS datacenter footprint** compared to specialist hosts: no Dallas, no Singapore, no Oceania.
 - **No published SLA credits** or formal performance guarantees beyond a 99.9% uptime claim.
 - **CPU model not contractually guaranteed.** EPYC is the family; the specific chip varies by node.
 
@@ -145,7 +145,7 @@ Hostinger's Minecraft hosting is a strong choice if you fit a specific profile: 
 
 It is not the right choice if you are a first-time server owner who just wants to click a button and play with friends. The Game Panel softens the learning curve, but the moment something goes wrong — a plugin breaks, a modpack crashes, your TPS tanks — you will need to debug it yourself. Non-technical buyers are better served by a fully managed host like [Apex Hosting](/reviews/apex-hosting/) or [BisectHosting](/reviews/bisecthosting/), where support will get into the server and fix things.
 
-It is also not the right choice for players in regions Hostinger does not serve well — Australia, most of South America, and Asia outside India/Indonesia/Malaysia will see better latency from regional specialists.
+It is also not the right choice for players in regions Hostinger does not serve well — Australia and Asia outside India/Indonesia/Malaysia will see better latency from regional specialists.
 
 ## Verdict
 
@@ -175,7 +175,7 @@ Yes. The one-click installer covers 2,000+ modpacks and all major server distrib
 
 ### Where are Hostinger's Minecraft servers located?
 
-For VPS plans (which Game Panel runs on), datacenters are in Phoenix and Boston (USA); United Kingdom, France, Germany, and Lithuania (Europe); and India, Indonesia, and Malaysia (Asia). There is no VPS presence in Dallas, Singapore, the Netherlands, Brazil, or Oceania, despite Hostinger having shared hosting in some of those regions.
+For VPS plans (which Game Panel runs on), datacenters are in Phoenix and Boston (USA) and Brazil; United Kingdom, France, Germany, and Lithuania (Europe); and India, Indonesia, and Malaysia (Asia). There is no VPS presence in Dallas, Singapore, the Netherlands, Brazil, or Oceania, despite Hostinger having shared hosting in some of those regions.
 
 ### Does Hostinger include DDoS protection and backups?
 

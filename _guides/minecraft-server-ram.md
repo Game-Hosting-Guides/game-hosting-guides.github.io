@@ -69,7 +69,7 @@ A modest 50-mod Fabric pack with 4-5 players runs cleanly in 4 GB. A 100-mod Cur
 
 **Garbage collection is the second variable.** Java's default GC is fine for small heaps; on a modded server with a 10 GB heap and the short-lived allocations modded Minecraft generates constantly, defaults produce long pauses that show up in-game as freezes. The community standard is Aikar's flags — a tuned G1GC configuration most decent hosts apply for you, but worth verifying in your startup command if you see pauses on a properly sized server.
 
-For modded specifically, our review of [BisectHosting Premium](/reviews/bisecthosting/) holds up: higher-clock CPUs and lower node contention matter as much as the RAM number. Buying a 12 GB Budget plan to "save money" on a modpack server is false economy — you'll spend the saving on Discord arguments about lag.
+For modded specifically, higher-clock CPUs and lower node contention matter as much as the RAM number. Buying a big RAM plan on slow, crowded hardware to "save money" on a modpack server is false economy — you'll spend the saving on Discord arguments about lag.
 
 ## RAM for proxy/network servers (BungeeCord, Velocity)
 
@@ -86,7 +86,7 @@ A few patterns that come up over and over in our review research:
 1. **Overpaying for 8 GB on a shared, slow CPU.** The most common failure mode. More RAM does not fix CPU contention. If your TPS is bad and memory usage is at 40%, more RAM will not help.
 2. **Undersizing modpack servers.** Hosts will let you buy 4 GB and install a 200-mod pack. It'll start, then crash on world load or first big base render. Check the pack's documentation for recommended server RAM and treat it as a floor, not a target.
 3. **Allocating all of the host's RAM to the JVM.** The OS needs RAM too — kernel, network buffers, the panel agent, scheduled tasks, sometimes a backup process. On a 4 GB plan, `-Xmx4G` is asking for an OOM kill. Managed hosts cap this for you; on a VPS like [Hostinger's Game Panel](/reviews/hostinger/), you leave ~512 MB to the OS yourself.
-4. **Confusing "free tier RAM" with usable RAM.** [Server.pro's](/reviews/server-pro/) free tier offers ~1 GB on shared CPU with hourly renewal — a testing environment, not production, and they're honest about it. Aternos and similar pure-free hosts sleep when nobody's online. Free RAM is rarely 24/7 RAM.
+4. **Confusing "free tier RAM" with usable RAM.** [Server.pro's](/reviews/server-pro/) free tier offers 2 GB on 2 older EPYC cores with hourly renewal — a testing environment, not production, and they're honest about it. Aternos and similar pure-free hosts sleep when nobody's online. Free RAM is rarely 24/7 RAM.
 5. **Buying for peak load you don't have.** A 20-slot server averaging 4 concurrent players doesn't need to be sized for 20. Buy for your realistic average, and use a host that upgrades in a few clicks.
 
 ## How to actually measure if you need more RAM
@@ -95,7 +95,7 @@ Don't guess from forum advice — measure your own server. Three ways:
 
 - **The server console**: Minecraft servers print "Can't keep up!" and similar tick-overrun warnings when things go wrong. Often (not always) memory-related.
 - **`/tps` and `/lag` plugins**: Spark, LagGoggles, Observable, and the built-in `/tps` on Paper give live TPS and memory breakdowns. A healthy server runs 20.0 TPS with heap utilization that climbs gradually and drops sharply after GC. A struggling one runs 15-18 TPS with a near-full heap and GC cycles long enough to feel.
-- **Your host's resource graphs**: every panel we cover — Multicraft on Shockbyte and Apex, Pterodactyl on BisectHosting, the custom panel on Server.pro — exposes per-server CPU and RAM over time. RAM plateaued near 100% with sawtooth CPU spikes = memory-constrained. CPU pegged at 100% on a single core with RAM at 40% = CPU-constrained; more RAM won't help.
+- **Your host's resource graphs**: every panel we cover — Multicraft on Shockbyte and Apex, Starbase on BisectHosting, the custom panel on Server.pro — exposes per-server CPU and RAM over time. RAM plateaued near 100% with sawtooth CPU spikes = memory-constrained. CPU pegged at 100% on a single core with RAM at 40% = CPU-constrained; more RAM won't help.
 
 The honest version: if you play comfortably and `/tps` shows ≥19.5 sustained, you have enough RAM. Don't upgrade prophylactically.
 
@@ -104,8 +104,8 @@ The honest version: if you play comfortably and `/tps` shows ≥19.5 sustained, 
 Mapping the numbers above to real plans we've reviewed:
 
 - **1-2 GB plans** ([Shockbyte](/reviews/shockbyte/) Dirt at $2.50, Apex 1 GB at $4.49): vanilla SMP under 5 players. Fine for what it is. Don't run a modpack on this.
-- **4 GB plans** (Shockbyte Wood at ~$10, Apex 4 GB at $14.99, BisectHosting Budget Wood at ~$7.99): the practical floor for any serious plugin server, and for small modpacks with ≤5 players.
-- **6-8 GB plans** (BisectHosting Premium Standard at ~$17.99-$23.99, Server.pro Tier 1 at $15): the sweet spot for mid-size modded servers and 20-30 player Paper communities. Most committed groups end up here.
-- **10-16 GB plans** ([BisectHosting Premium](/reviews/bisecthosting/) Advanced at ~$29.99-$47.99, Apex EX 16 GB at $71.99): heavy modpacks, large communities, anything where TPS dips create complaints. Pay for disclosed CPUs at this tier — it's the difference between a server that runs and one that runs well.
+- **4 GB plans** (Shockbyte Wood at ~$10, Apex 4 GB at $14.99, BisectHosting 4 GB at $11.99): the practical floor for any serious plugin server, and for small modpacks with ≤5 players.
+- **6-8 GB plans** (BisectHosting 6-8 GB at $17.99-$23.99, Server.pro Gaming 8 GB at $15): the sweet spot for mid-size modded servers and 20-30 player Paper communities. Most committed groups end up here.
+- **10-16 GB plans** ([BisectHosting](/reviews/bisecthosting/) 10-16 GB at $29.99-$47.99, Apex EX 16 GB at $71.99): heavy modpacks, large communities, anything where TPS dips create complaints. Pay for disclosed CPUs at this tier — it's the difference between a server that runs and one that runs well.
 
 For side-by-side pricing across providers at every RAM tier, our [hosting comparison page](/best-minecraft-server-hosting/) breaks down what each host charges per gigabyte and which ones disclose their CPUs. RAM is the easy number on the invoice; the rest of the spec sheet is what determines whether the server is actually good.

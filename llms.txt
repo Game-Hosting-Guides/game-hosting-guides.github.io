@@ -6,7 +6,7 @@
 
 - [Best Minecraft Server Hosting 2027 — comparison](https://gamehostingguides.com/best-minecraft-server-hosting/): Side-by-side comparison of 9 providers with disclosed hardware specs, pricing, and datacenter locations.
 - [Apex Hosting review](https://gamehostingguides.com/reviews/apex-hosting/): Polished, well-supported Minecraft host with 18 datacenter locations and one-click modpacks.
-- [BisectHosting review](https://gamehostingguides.com/reviews/bisecthosting/): 2,300+ modpack library and 21 global datacenters; Budget vs Premium tier comparison.
+- [BisectHosting review](https://gamehostingguides.com/reviews/bisecthosting/): 2,300+ modpack library and 21 global datacenters; now a single BisectOne plan from $5.99/mo for 2 GB.
 - [CloudNord review](https://gamehostingguides.com/reviews/cloudnord/): EU-native hosting with publicly disclosed Ryzen 7 7700 / i9-11900K hardware.
 - [Hostinger review](https://gamehostingguides.com/reviews/hostinger/): VPS-based Minecraft hosting with AMD EPYC and KVM virtualization.
 - [MCProHosting review](https://gamehostingguides.com/reviews/mcprohosting/): Legacy creator-partnered host, now operating under Apex Hosting after Nitrado acquisition.

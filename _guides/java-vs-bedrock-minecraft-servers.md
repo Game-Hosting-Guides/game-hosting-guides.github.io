@@ -73,7 +73,7 @@ Because Bedrock needs less RAM per player, the entry tier you can sensibly start
 Concrete examples from current reviewed pricing (fetched 24 May 2026):
 
 - A 5-friend Bedrock survival world runs fine on **Shockbyte's 1 GB "Dirt" plan at $2.50/month**. The Java equivalent for the same group wants 2 GB Sand at $5.00/month.
-- A 10-15 player Bedrock community is comfortable on **BisectHosting Budget 2 GB at $2.99/month**. The same group on Java Paper wants 4 GB Wood at ~$7.99/month.
+- A 10-15 player Bedrock community is comfortable on **BisectHosting 2 GB at $5.99/month** (checked December 2026). The same group on Java Paper wants 4 GB at $11.99/month.
 - A 20-player Bedrock world fits inside **Nodecraft's Lite 2 GB at $5.96/month**. The Java equivalent wants Lite 4 GB at $11.92/month — or Pro 4 GB at $19.98 if you are running plugins or anything tick-sensitive.
 - **Apex Hosting** charges the same per-GB on Bedrock as Java (1 GB at $4.49, 2 GB at $7.49), so the saving comes from buying a smaller tier rather than a discounted product.
 
@@ -83,10 +83,10 @@ If you are running Java + Geyser to support Bedrock clients, you pay Java prices
 
 A few common buyer profiles:
 
-- **Friends on PC who want mods.** Java, always. Forge or Fabric pack of choice, 4-8 GB on a Premium tier from any of the reviewed hosts. [BisectHosting review](/reviews/bisecthosting/) is the conventional answer here because of the 2,300+ modpack library.
+- **Friends on PC who want mods.** Java, always. Forge or Fabric pack of choice, 4-8 GB on a fast, ideally disclosed CPU from any of the reviewed hosts. [BisectHosting review](/reviews/bisecthosting/) is the conventional answer here because of the 2,300+ modpack library.
 - **A kid and their school friends, half on phones, half on Switch.** Bedrock, or Java + Geyser if anyone is on PC. If the group is entirely off-PC, native Bedrock is cheaper and simpler.
 - **A medium-sized public community that wants cross-play and plugins.** Java + Paper + Geyser + Floodgate. This is the modern default for any server that wants to be open to both audiences and still run economy plugins, claim plugins, or anti-grief tooling.
-- **A large modded community with 30+ players.** Java only — Bedrock cannot host this workload at this depth. Plan on Premium hardware (BisectHosting Premium, Nodecraft Pro, Apex EX) and 10-16 GB minimum.
+- **A large modded community with 30+ players.** Java only — Bedrock cannot host this workload at this depth. Plan on premium hardware (Nodecraft Pro, Apex EX, or a host that names a high-clock CPU) and 10-16 GB minimum.
 - **A casual server for under-13s with no admin overhead.** Bedrock on a managed host. Less RAM, less to break, and the kids are probably on tablets anyway.
 
 The audience that does **not** map cleanly is "I want mods and my friend is on PlayStation." Bedrock add-ons will not match the Java modding experience, and PlayStation historically restricts third-party server connections to Mojang's Featured Servers. The practical answer is either "Bedrock with add-ons" or "your friend buys Java for PC."

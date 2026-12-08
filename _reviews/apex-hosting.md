@@ -6,7 +6,7 @@ provider_url: "https://apexminecrafthosting.com"
 slug: apex-hosting
 rating: 8.2
 date: 2026-05-24
-last_updated: 2026-09-11
+last_updated: 2026-12-08
 locations: [Dallas, New York, Los Angeles, Miami, Chicago, Seattle, Montreal, São Paulo, London, Paris, Warsaw, Frankfurt, Istanbul, Moscow, Tel Aviv, Hong Kong, Singapore, Sydney]
 starting_price_usd: 4.49
 starting_ram_gb: 1
@@ -37,7 +37,7 @@ The short verdict: Apex is a solid, low-friction pick for buyers who would rathe
 
 ## Pricing and plans
 
-Pricing was fetched from Apex's public pricing page on 2026-05-24. All figures are USD, recurring monthly, before any promotional discount (Apex commonly runs a "25% off first invoice" promo code).
+Pricing was fetched from Apex's public pricing page on 2026-05-24 and rechecked on 2026-12-08. All figures are USD, recurring monthly, before any promotional discount. As of the December recheck, Apex sells fixed 4 GB, 6 GB, and 8 GB plans plus the 16 GB EX tier, with other sizes built on a custom RAM configurator ("starting at $1.88"); it advertises 25% off the first month with code APEX25 and 10% off quarterly billing. The 4, 6, 8, and 16 GB EX rows below were confirmed in December; the other rows are from the May catalogue and were not re-verified.
 
 | RAM | Price (USD/mo) | Player slots | Notes |
 |---|---|---|---|
@@ -47,7 +47,7 @@ Pricing was fetched from Apex's public pricing page on 2026-05-24. All figures a
 | 4 GB | $14.99 | Unlimited | Sweet spot for small modpacks |
 | 5 GB | $18.74 | Unlimited | — |
 | 6 GB | $22.49 | Unlimited | Mid-size modpack server |
-| 8 GB | $29.99 | Unlimited | Large modpack / 20–40 players |
+| 8 GB | $27.99 | Unlimited | Large modpack / 20–40 players |
 | 10 GB | $37.49 | Unlimited | Heavy modded / network node |
 | 15 GB | $79.99 | Unlimited | Top standard tier |
 | 16 GB (EX) | $71.99 | Unlimited | Premium hardware tier on Ryzen 9 7950X, NVMe, 4 dedicated vCores, free dedicated IP |
@@ -55,16 +55,16 @@ Pricing was fetched from Apex's public pricing page on 2026-05-24. All figures a
 A few observations worth flagging:
 
 - **The "Unlimited player slots" line is a marketing convention, not a technical promise.** Slot count is gated by CPU and RAM, not by an artificial cap, which is the same wording every major Minecraft host uses. Treat it as "you choose the limit in `server.properties`."
-- **The price-per-GB curve is not linear.** 2 GB at $7.49 is $3.75/GB, while 8 GB at $29.99 is $3.75/GB — flat across the middle of the range. The 15 GB plan is the outlier at $5.33/GB, which is unusual and worth questioning.
+- **The price-per-GB curve is not linear.** 2 GB at $7.49, 4 GB at $14.99, and 6 GB at $22.49 all work out to $3.75/GB, while 8 GB now drops to about $3.50/GB at $27.99. The 15 GB plan is the outlier at $5.33/GB, which is unusual and worth questioning.
 - **The EX tier is the only plan with publicly disclosed hardware.** Standard tiers do not list a CPU model on the pricing page, which is the single biggest information gap in Apex's marketing.
 
-Comparable spend at [Shockbyte](/reviews/shockbyte/) buys roughly 30–40% more RAM. Comparable spend at [BisectHosting](/reviews/bisecthosting/)'s Premium line is closer to par, sometimes slightly cheaper.
+Comparable spend at [Shockbyte](/reviews/shockbyte/) buys roughly 30–40% more RAM. Comparable spend at [BisectHosting](/reviews/bisecthosting/)'s BisectOne plan (a flat ~$3/GB, checked December 2026) is slightly cheaper at most sizes.
 
 ## Performance and hardware
 
 Apex does not publicly disclose the CPU, RAM type, or storage medium for its standard plans on the pricing page. The premium "EX" tier breaks that pattern and lists Ryzen 9 7950X processors, DDR4 RAM, NVMe storage, and 4 dedicated vCores per instance. The standard tier hardware is described in general terms ("high-performance servers", "SSD-backed") without a specific model.
 
-For a buyer who treats hardware transparency as a buying signal, this matters. Providers like [Nodecraft](/reviews/nodecraft/) and the BisectHosting Premium line publish CPU models on the plan card. Apex does not, at least not on the public-facing pricing page.
+For a buyer who treats hardware transparency as a buying signal, this matters. Providers like [CloudNord](/reviews/cloudnord/) and [Server.pro](/reviews/server-pro/) name their CPUs on the plan card. Apex does not, at least not on the public-facing pricing page.
 
 What Apex does publish:
 
