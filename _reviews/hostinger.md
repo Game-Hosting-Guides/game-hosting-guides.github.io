@@ -6,7 +6,7 @@ provider_url: "https://www.hostinger.com/vps/minecraft-hosting"
 slug: hostinger
 rating: 7
 date: 2026-05-24
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 locations: ["Phoenix, USA", "Boston, USA", "Brazil", "United Kingdom", "France", "Germany", "Lithuania", "India", "Indonesia", "Malaysia"]
 starting_price_usd: 11.99
 starting_ram_gb: 4
