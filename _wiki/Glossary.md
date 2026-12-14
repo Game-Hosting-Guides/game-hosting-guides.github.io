@@ -16,18 +16,18 @@ The version of Minecraft for mobile, console, and Windows 10/11. Written in C++,
 
 ## BungeeCord
 
-A proxy server that lets you connect multiple Minecraft servers as one network — players can switch between a lobby, survival, and minigames servers seamlessly. BungeeCord is a "proxy" that sits in front of "backend" servers, and it needs much less RAM (512 MB – 1 GB) than the backends themselves.
+A proxy server that lets you connect multiple Minecraft servers as one network: players can switch between a lobby, survival, and minigames servers seamlessly. BungeeCord is a "proxy" that sits in front of "backend" servers, and it needs much less RAM (512 MB – 1 GB) than the backends themselves.
 
 ## CPU clock speed
 
-The frequency at which a CPU core runs, measured in GHz. **For Minecraft hosting this matters far more than core count** because Minecraft's main game-loop is single-threaded — one fast core beats many slow ones. A disclosed Ryzen 7 7700 at 4.9 GHz boost will outperform an undisclosed "high-clock" budget CPU every time.
+The frequency at which a CPU core runs, measured in GHz. **For Minecraft hosting this matters far more than core count** because Minecraft's main game-loop is single-threaded: one fast core beats many slow ones. A disclosed Ryzen 7 7700 at 4.9 GHz boost will outperform an undisclosed "high-clock" budget CPU every time.
 
 ## Control panel
 
 The web UI you use to manage your server: start/stop, edit config files, upload mods, view logs. The three you'll see most often:
-- **Multicraft** — the legacy industry standard, used by Apex, Shockbyte, and many others
-- **Pterodactyl** — modern open-source panel with good UX and resource visualization
-- **Custom panels** — Nodecraft's NodePanel, BisectHosting's custom UI, etc.
+- **Multicraft**: the legacy industry standard, used by Apex, Shockbyte, and many others
+- **Pterodactyl**: modern open-source panel with good UX and resource visualization
+- **Custom panels**: Nodecraft's NodePanel, BisectHosting's custom UI, etc.
 
 ## DDoS protection
 
@@ -43,7 +43,7 @@ Error-correcting memory that detects and corrects single-bit memory errors autom
 
 ## Forge
 
-The most widely-used modding platform for Java Minecraft. Forge-modded servers need more RAM than vanilla — typically 6-10 GB for a 30-mod pack at 10-20 players. Note that Forge versions are tied to specific Minecraft versions.
+The most widely-used modding platform for Java Minecraft. Forge-modded servers need more RAM than vanilla, typically 6-10 GB for a 30-mod pack at 10-20 players. Note that Forge versions are tied to specific Minecraft versions.
 
 ## Fabric
 
@@ -83,11 +83,11 @@ An open-source server management panel used by many newer Minecraft hosts (Bisec
 
 ## RAM allocation
 
-The amount of memory your Minecraft server can use. For Java Edition, this needs to be allocated to the JVM at startup (you can't dynamically grow it). For sizing: see our [RAM guide](https://gamehostingguides.com/guides/minecraft-server-ram/) — short version: 2 GB for 5-player vanilla, 4 GB for plugin servers, 6-10 GB+ for modded.
+The amount of memory your Minecraft server can use. For Java Edition, this needs to be allocated to the JVM at startup (you can't dynamically grow it). For sizing: see our [RAM guide](https://gamehostingguides.com/guides/minecraft-server-ram/). Short version: 2 GB for 5-player vanilla, 4 GB for plugin servers, 6-10 GB+ for modded.
 
 ## Slot / player slot
 
-The maximum number of simultaneous players allowed on your server. Some hosts price by slot count (capped); others sell RAM-based plans where you can set slots yourself. Slot caps are largely artificial — RAM and CPU are the actual physical constraints.
+The maximum number of simultaneous players allowed on your server. Some hosts price by slot count (capped); others sell RAM-based plans where you can set slots yourself. Slot caps are largely artificial: RAM and CPU are the actual physical constraints.
 
 ## SLA (Service Level Agreement)
 
@@ -99,7 +99,7 @@ A Minecraft server fork that supports plugins via the Bukkit API. Predecessor to
 
 ## TPS (Ticks Per Second)
 
-Minecraft's internal game-loop rate, targeted at 20 TPS (one tick every 50 ms). Below 20 TPS the game world runs in slow motion — mobs move slower, plant growth lags, redstone fires late. TPS is the single best signal of server health. Use the `/tps` command (Paper) or a plugin like Spark to monitor.
+Minecraft's internal game-loop rate, targeted at 20 TPS (one tick every 50 ms). Below 20 TPS the game world runs in slow motion: mobs move slower, plant growth lags, redstone fires late. TPS is the single best signal of server health. Use the `/tps` command (Paper) or a plugin like Spark to monitor.
 
 ## Velocity
 
@@ -107,7 +107,7 @@ A modern proxy server, replacing [BungeeCord](#bungeecord) in many networks. Bui
 
 ## Vanilla
 
-Plain Minecraft with no mods or plugins. Vanilla servers are the lightest workload — even a 10-player vanilla server runs comfortably on 2-4 GB of RAM.
+Plain Minecraft with no mods or plugins. Vanilla servers are the lightest workload; even a 10-player vanilla server runs comfortably on 2-4 GB of RAM.
 
 ## Whitelist
 
@@ -117,8 +117,8 @@ A list of player usernames allowed to join a server. Standard practice for priva
 
 ## See also
 
-- [Best Minecraft Server Hosting 2027 — comparison](https://gamehostingguides.com/best-minecraft-server-hosting/)
+- [Best Minecraft Server Hosting 2027: comparison](https://gamehostingguides.com/best-minecraft-server-hosting/)
 - [How much RAM does a Minecraft server need?](https://gamehostingguides.com/guides/minecraft-server-ram/)
-- [Java vs Bedrock servers — hosting implications](https://gamehostingguides.com/guides/java-vs-bedrock-minecraft-servers/)
+- [Java vs Bedrock servers: hosting implications](https://gamehostingguides.com/guides/java-vs-bedrock-minecraft-servers/)
 - [Choosing a datacenter location](https://gamehostingguides.com/guides/minecraft-server-datacenter-location/)
 - [Methodology](./Methodology)

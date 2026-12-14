@@ -9,7 +9,7 @@ permalink: /
 <section class="hero">
   <span class="eyebrow">Game Hosting Guides</span>
   <h1>Independent reviews of <em>game server hosting</em>, written by people who actually run servers.</h1>
-  <p class="lede">We test Minecraft hosting providers in real-world conditions and publish the results — long-form written reviews, YouTube tests, and side-by-side comparisons with disclosed hardware specs. No recycled top-10 lists.</p>
+  <p class="lede">We test Minecraft hosting providers in real-world conditions and publish the results: long-form written reviews, YouTube tests, and side-by-side comparisons with disclosed hardware specs. No recycled top-10 lists.</p>
   <div class="hero-ctas">
     <a class="btn btn--primary" href="{{ '/guides/' | relative_url }}">Read the guides</a>
     <a class="btn btn--ghost" href="{{ site.youtube_url }}" rel="noopener" target="_blank">Watch the channel</a>
@@ -111,8 +111,8 @@ permalink: /
       <h2>Why we built this</h2>
     </div>
   </div>
-  <p class="pull">Most Minecraft hosting "reviews" are recycled affiliate copy with no specs, no testing, and no real opinions. We started Game Hosting Guides to publish reviews we'd actually trust ourselves — backed by the provider's own disclosed hardware and tested where we can.</p>
-  <p>Every review on this site covers the same criteria — performance, pricing, locations, features, support — so providers can be compared directly. When a host doesn't publish a CPU model, we say "not publicly disclosed" rather than guess. The full <a href="{{ '/about/' | relative_url }}">methodology is here</a>.</p>
+  <p class="pull">Most Minecraft hosting "reviews" are recycled affiliate copy with no specs, no testing, and no real opinions. We started Game Hosting Guides to publish reviews we'd actually trust ourselves, backed by the provider's own disclosed hardware and tested where we can.</p>
+  <p>Every review on this site covers the same criteria (performance, pricing, locations, features, support) so providers can be compared directly. When a host doesn't publish a CPU model, we say "not publicly disclosed" rather than guess. The full <a href="{{ '/about/' | relative_url }}">methodology is here</a>.</p>
   <div class="socials">
     <a href="{{ site.youtube_url }}" rel="noopener" target="_blank">▶ YouTube · @GameHostingGuides</a>
     <a href="{{ site.tiktok_url }}" rel="noopener" target="_blank">◇ TikTok · @gamehostingguides</a>

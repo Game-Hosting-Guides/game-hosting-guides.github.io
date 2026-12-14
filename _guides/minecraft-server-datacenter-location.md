@@ -10,11 +10,11 @@ reading_time: 7
 related_reviews: [bisecthosting, apex-hosting, cloudnord]
 ---
 
-If a Minecraft server feels laggy, most players blame the hardware. They are usually wrong. In nine out of ten complaints we investigate, the culprit is not low TPS or weak CPUs — it is the simple fact that the player is too far from the datacenter. Picking the right location is the single highest-impact decision you make when you buy a server, and it costs nothing extra. The short version: aim for a datacenter where your typical player sees a ping at or under 80 milliseconds. Everything past that — CPU model, RAM, NVMe storage — only matters once latency is in a sane range. This guide explains why, and how to actually choose.
+If a Minecraft server feels laggy, most players blame the hardware. They are usually wrong. In nine out of ten complaints we investigate, the culprit is not low TPS or weak CPUs; it is the simple fact that the player is too far from the datacenter. Picking the right location is the single highest-impact decision you make when you buy a server, and it costs nothing extra. The short version: aim for a datacenter where your typical player sees a ping at or under 80 milliseconds. Everything past that (CPU model, RAM, NVMe storage) only matters once latency is in a sane range. This guide explains why, and how to actually choose.
 
 ## Why latency matters more than you think
 
-Minecraft is a real-time game with a 20-tick-per-second simulation loop, which means the server produces a new world-state snapshot every 50 ms. Every block break, mob hit, projectile, and parkour jump has to make a round trip between your client and that loop. Your ping is added to that round trip on both legs. At 30 ms, you do not notice. At 80 ms, you start to feel "rubber-banding" on PvP hits and minecart edges. At 150 ms, combat feels broken regardless of how high the server's TPS reads in `/tps`. Players will swear the server is "lagging" while the host's metrics show a perfectly happy 20.0 TPS — because the lag is on the wire, not in the JVM.
+Minecraft is a real-time game with a 20-tick-per-second simulation loop, which means the server produces a new world-state snapshot every 50 ms. Every block break, mob hit, projectile, and parkour jump has to make a round trip between your client and that loop. Your ping is added to that round trip on both legs. At 30 ms, you do not notice. At 80 ms, you start to feel "rubber-banding" on PvP hits and minecart edges. At 150 ms, combat feels broken regardless of how high the server's TPS reads in `/tps`. Players will swear the server is "lagging" while the host's metrics show a perfectly happy 20.0 TPS, because the lag is on the wire, not in the JVM.
 
 The reason this gets blamed on the server is that latency and server-side stutter feel almost identical from the client. Both produce delayed feedback, both produce ghost hits in PvP, both produce mob teleporting. The difference: server stutter you can fix by paying for better hardware; latency you cannot fix at all unless you move the server closer.
 
@@ -29,7 +29,7 @@ Light moves fast, but signals through fibre, switches, and peering exchanges are
 - **Transpacific (US-West to Tokyo, Sydney to LA)**: 130–200 ms
 - **Crossing two oceans (e.g. Europe to Australia)**: 250–320 ms
 
-These are realistic floors with typical residential ISPs in 2027, not theoretical best-case values. Mobile or satellite connections add another 30–80 ms on top. If you are tempted to host a server "in the middle" between two distant groups, run the numbers first — the middle of a transpacific link is still painful for both sides.
+These are realistic floors with typical residential ISPs in 2027, not theoretical best-case values. Mobile or satellite connections add another 30–80 ms on top. If you are tempted to host a server "in the middle" between two distant groups, run the numbers first: the middle of a transpacific link is still painful for both sides.
 
 ## Pick by where your players actually live
 
@@ -39,7 +39,7 @@ Reverse this. Before you pick a region, write down where your actual players liv
 
 - All players in one country: use the nearest in-country datacenter.
 - Players spread across one continent: pick a central node. For North America, Dallas or Chicago beat both coasts for an East+West mix. For Europe, Frankfurt or Amsterdam tend to give the best average.
-- Players split across continents: see "the international community problem" below — there is no clean answer.
+- Players split across continents: see "the international community problem" below; there is no clean answer.
 
 The owner's location matters far less than people assume. You will probably notice a 60 ms ping yourself, but you only need it playable, not perfect. Optimise for the median of your players, not yourself.
 
@@ -56,7 +56,7 @@ Most reputable Minecraft hosts offer some subset of:
 - **Oceania**: Sydney
 - **Asia**: Singapore, Tokyo, Hong Kong, sometimes Seoul
 
-The size of the location list varies wildly. A few examples from providers we have reviewed: [BisectHosting](/reviews/bisecthosting/) advertises 21 global locations, [Apex Hosting](/reviews/apex-hosting/) lists 18, and [CloudNord](/reviews/cloudnord/) is a smaller EU-native operator that does not try to be global at all. Bigger lists are not automatically better — what matters is whether they have a node close to your players. A provider with three locations on the correct continent beats a provider with twelve on the wrong one.
+The size of the location list varies wildly. A few examples from providers we have reviewed: [BisectHosting](/reviews/bisecthosting/) advertises 21 global locations, [Apex Hosting](/reviews/apex-hosting/) lists 18, and [CloudNord](/reviews/cloudnord/) is a smaller EU-native operator that does not try to be global at all. Bigger lists are not automatically better; what matters is whether they have a node close to your players. A provider with three locations on the correct continent beats a provider with twelve on the wrong one.
 
 Cross-check this in our [Minecraft hosting comparison](/best-minecraft-server-hosting/), which has a Locations column for every provider we cover.
 
@@ -65,7 +65,7 @@ Cross-check this in our [Minecraft hosting comparison](/best-minecraft-server-ho
 If your community spans two or more continents, no single datacenter will give everyone good ping. The options, in order of practicality:
 
 1. **Pick the geographic median of your active players**, accepting that someone will get a worse experience. If most of your active raid roster is in Europe and a few stragglers in California log in occasionally, host in Europe. The Californians will run at ~150 ms; that is bearable for casual play. Reverse the calculus if it flips.
-2. **Use a proxy network like Velocity or BungeeCord with regional backends**, where players join the proxy nearest to them and a connected backend handles the world. This works for networks (Hypixel-style), not for a single survival world — you cannot split one world's physics across regions.
+2. **Use a proxy network like Velocity or BungeeCord with regional backends**, where players join the proxy nearest to them and a connected backend handles the world. This works for networks (Hypixel-style), not for a single survival world; you cannot split one world's physics across regions.
 3. **Run multiple parallel servers**, one per region. Cheap to do, but you lose the shared-world feeling that is the whole point for most groups.
 4. **Accept that some players will see lag.** For most small communities this is the honest answer.
 
@@ -78,7 +78,7 @@ Do not trust the marketing map. Test before you pay. The two reliable methods:
 - **`ping <ip>`** from your terminal. Reports round-trip time over ICMP. Run it for at least 30 seconds (`ping -c 30 <ip>` on Linux/macOS, `ping -n 30 <ip>` on Windows). Look at the average, not the minimum.
 - **`mtr <ip>`** (or WinMTR on Windows) shows the per-hop path and where latency or packet loss is introduced. Useful for diagnosing weird routes between your ISP and the datacenter.
 
-Most reputable providers publish a per-datacenter "looking glass" or test IP. Search the host's knowledge base for "test IP" or "looking glass" — if you cannot find one, open a sales ticket and ask. A host that will not share test IPs before purchase is one to walk away from.
+Most reputable providers publish a per-datacenter "looking glass" or test IP. Search the host's knowledge base for "test IP" or "looking glass". If you cannot find one, open a sales ticket and ask. A host that will not share test IPs before purchase is one to walk away from.
 
 When testing, ask the players who matter most to run the same `ping` against the same IP, not just yourself. Their numbers are the ones that decide.
 
@@ -99,10 +99,10 @@ These are starting points based on our review research. Always test ping yoursel
 
 - **North America**: Most of the large US-based hosts cover this well. [BisectHosting](/reviews/bisecthosting/) and [Apex Hosting](/reviews/apex-hosting/) both run multiple US-East and US-West nodes; [Shockbyte](/reviews/shockbyte/) covers the major US metros at the budget end.
 - **Europe**: [CloudNord](/reviews/cloudnord/) is EU-native and the natural pick for a European-only community. BisectHosting EU and Apex EU are solid alternatives if you want a familiar global brand with EU presence.
-- **United Kingdom**: London nodes from any of BisectHosting, Apex, or Shockbyte. Frankfurt or Amsterdam are also fine — typical UK-to-Frankfurt ping is ~25 ms.
+- **United Kingdom**: London nodes from any of BisectHosting, Apex, or Shockbyte. Frankfurt or Amsterdam are also fine; typical UK-to-Frankfurt ping is ~25 ms.
 - **Oceania**: Apex Sydney and [Shockbyte](/reviews/shockbyte/) Sydney are the two we see most often. A Singapore node is a reasonable fallback for players in South-East Asia and Western Australia.
 - **Asia**: [BisectHosting](/reviews/bisecthosting/) Singapore and Apex Hong Kong/Singapore are the broadly available options. Tokyo nodes exist but are rarer.
-- **South America**: São Paulo from BisectHosting is the only widely available option among the providers we cover. Hosting US-East as a fallback adds ~120 ms — workable for casual play.
+- **South America**: São Paulo from BisectHosting is the only widely available option among the providers we cover. Hosting US-East as a fallback adds ~120 ms, workable for casual play.
 - **Africa and the Middle East**: No major Minecraft host has on-continent capacity here as of 2026. Europe (Frankfurt) is usually the lowest-ping option, with realistic pings of 80–140 ms depending on country.
 
 ## Common location mistakes
@@ -116,4 +116,4 @@ A few traps we see repeatedly, in roughly the order of how often they bite peopl
 - **Ignoring IPv6 vs IPv4 routing differences.** In some regions (notably parts of Asia and Oceania), ISP IPv6 routing to a given datacenter is materially better or worse than the IPv4 path. If your test ping looks bad, try forcing the other protocol before you blame the host.
 - **Assuming a closer city is always lower-latency.** Network routing is not geography. A node 800 miles away with a clean peering path can beat a node 400 miles away that routes through a congested exchange. This is exactly what `mtr` is for.
 
-Get the location right and the rest of the hosting decision — RAM, CPU, panel — becomes a normal shopping exercise. Get it wrong, and no amount of premium hardware will fix the complaints you are going to get.
+Get the location right and the rest of the hosting decision (RAM, CPU, panel) becomes a normal shopping exercise. Get it wrong, and no amount of premium hardware will fix the complaints you are going to get.

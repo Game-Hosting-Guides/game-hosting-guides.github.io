@@ -13,7 +13,7 @@ lang: en_US
 # Seasonal theme: loads assets/css/<seasonal_theme>.css and shows seasonal_message
 # in a slim strip above the header. Available: halloween, winter. Delete both lines to revert.
 seasonal_theme: winter
-seasonal_message: '❄️ <strong>Season&#39;s greetings</strong> from Game Hosting Guides — planning a holiday server? <a href="/best-minecraft-server-hosting/">Compare hosts first &rarr;</a>'
+seasonal_message: '❄️ <strong>Season&#39;s greetings</strong> from Game Hosting Guides. Planning a holiday server? <a href="/best-minecraft-server-hosting/">Compare hosts first &rarr;</a>'
 timezone: UTC
 logo: /assets/img/logo.jpg
 image: /assets/img/logo.jpg
@@ -70,7 +70,7 @@ collections:
     output: true
     permalink: /guides/:name/
 
-# Social profiles — used by jekyll-seo-tag and our Organization schema include
+# Social profiles, used by jekyll-seo-tag and our Organization schema include
 twitter:
   username: gamehostingguides
   card: summary_large_image

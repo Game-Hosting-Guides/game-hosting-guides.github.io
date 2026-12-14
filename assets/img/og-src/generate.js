@@ -74,7 +74,7 @@ ${bg()}
 ${topRule()}
 ${logo(600, 143, 47, 'D')}
 <text x="600" y="243" text-anchor="middle" font-family="${SANS}" font-size="18" font-weight="600"
-  letter-spacing="4.5" fill="${C.amberStrong}">INDEPENDENT &#183; EDITORIAL &#183; HANDS-ON</text>
+  letter-spacing="4.5" fill="${C.amberStrong}">INDEPENDENT &#183; EDITORIAL &#183; TRANSPARENT</text>
 <text x="600" y="345" text-anchor="middle" font-family="${SERIF}" font-size="86" font-weight="700"
   fill="${C.ink}">Game Hosting Guides</text>
 <line x1="540" y1="388" x2="660" y2="388" stroke="${C.hairline}" stroke-width="1.5"/>
@@ -99,7 +99,7 @@ ${chip(180, 463, 150, 50, '&#9733;&#160; 9.0', 23)}
 ${chip(420, 463, 150, 50, '&#9733;&#160; 8.7', 23)}
 <text x="540" y="463" dominant-baseline="central" font-family="${SANS}" font-size="21" font-weight="600" fill="${C.muted}">#3</text>
 ${chip(660, 463, 150, 50, '&#9733;&#160; 8.5', 23)}
-${footer('Ranked from hands-on testing — performance, support &amp; value')}
+${footer('Ranked on hardware, price, support &amp; value')}
 </svg>`;
 
 /* ---------- 3. og-reviews ---------- */
@@ -107,13 +107,13 @@ svgs['og-reviews'] = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http:
 ${bg()}
 ${topRule()}
 ${header('R')}
-${kicker('HANDS-ON TESTING &#183; TRANSPARENT SCORING')}
+${kicker('DISCLOSED SPECS &#183; TRANSPARENT SCORING')}
 <text x="60" y="288" font-family="${SERIF}" font-size="76" font-weight="700" fill="${C.ink}">In-depth Minecraft</text>
 <text x="60" y="378" font-family="${SERIF}" font-size="76" font-weight="700" fill="${C.ink}">Host Reviews</text>
 ${chip(165, 463, 210, 56, '&#9733;&#160; 9.0 / 10', 25)}
 <text x="300" y="463" dominant-baseline="central" font-family="${SANS}" font-size="22" font-weight="400"
   fill="${C.muted}">Every host scored across performance, support &amp; value</text>
-${footer('Real servers, real benchmarks — no pay-to-win rankings')}
+${footer('Real specs, real pricing. No pay-to-win rankings')}
 </svg>`;
 
 /* ---------- 4. og-guides ---------- */

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Game Hosting Guides on YouTube"
-description: "Latest videos from the Game Hosting Guides YouTube channel — Minecraft hosting comparisons, performance tests, and server tips."
+description: "Latest videos from the Game Hosting Guides YouTube channel: Minecraft hosting comparisons, performance tests, and server tips."
 permalink: /videos/
 ---
 
@@ -12,7 +12,7 @@ permalink: /videos/
 
 {% assign videos = site.videos | sort: "published" | reverse %}
 {% if videos.size == 0 %}
-<p><em>No videos yet — they'll appear here automatically when uploaded.</em></p>
+<p><em>No videos yet. They'll appear here automatically when uploaded.</em></p>
 {% else %}
 <ul class="video-grid">
 {% for v in videos %}

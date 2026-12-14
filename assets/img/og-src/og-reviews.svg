@@ -10,7 +10,7 @@
     font-weight="600" letter-spacing="3.5" fill="#14130f">GAME HOSTING GUIDES</text>
   <line x1="60" y1="130" x2="1140" y2="130" stroke="#d9d4c3" stroke-width="1.5"/>
 <text x="60" y="196" font-family="Inter Variable, DejaVu Sans" font-size="17" font-weight="600"
-    letter-spacing="3" fill="#a07210">HANDS-ON TESTING &#183; TRANSPARENT SCORING</text>
+    letter-spacing="3" fill="#a07210">DISCLOSED SPECS &#183; TRANSPARENT SCORING</text>
 <text x="60" y="288" font-family="Playfair Display" font-size="76" font-weight="700" fill="#14130f">In-depth Minecraft</text>
 <text x="60" y="378" font-family="Playfair Display" font-size="76" font-weight="700" fill="#14130f">Host Reviews</text>
 
@@ -21,7 +21,7 @@
   fill="#5e5b54">Every host scored across performance, support &amp; value</text>
 
   <line x1="60" y1="540" x2="1140" y2="540" stroke="#d9d4c3" stroke-width="1.5"/>
-  <text x="60" y="581" font-family="Inter Variable, DejaVu Sans" font-size="19" font-weight="400" fill="#5e5b54">Real servers, real benchmarks — no pay-to-win rankings</text>
+  <text x="60" y="581" font-family="Inter Variable, DejaVu Sans" font-size="19" font-weight="400" fill="#5e5b54">Real specs, real pricing. No pay-to-win rankings</text>
   <text x="1140" y="581" text-anchor="end" font-family="Inter Variable, DejaVu Sans" font-size="19" font-weight="600"
     letter-spacing="1" fill="#a07210">gamehostingguides.com</text>
 </svg>

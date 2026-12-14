@@ -1,13 +1,13 @@
 ---
 layout: default
-title: "GODLIKE (godlike.host) — Sponsored Partner Listing"
-description: "Sponsored partner listing for godlike.host. Paid placement — specifications are vendor-provided and this host has not been independently tested by Game Hosting Guides."
+title: "GODLIKE (godlike.host): Sponsored Partner Listing"
+description: "Sponsored partner listing for godlike.host. Paid placement: specifications are vendor-provided and this host has not been independently tested by Game Hosting Guides."
 permalink: /partners/godlike-host/
 sponsored: true
 ---
 
 <p style="background:var(--accent-soft); border:1px solid var(--hair); border-radius:var(--radius); padding:12px 16px; font-weight:600; color:var(--accent-strong);">
-Sponsored partner listing — paid placement
+Sponsored partner listing: paid placement
 </p>
 
 # GODLIKE (godlike.host)

@@ -186,7 +186,7 @@ def upsert_video(entry: dict) -> bool:
     related = find_related_reviews(entry["title"], clean_desc)
     transcript = best_effort_transcript(video_id)
     # Off-topic meme Shorts (a short with no hosting provider mentioned) dilute
-    # the site's topic authority — keep them out of the index and sitemap.
+    # the site's topic authority, so keep them out of the index and sitemap.
     is_meme_short = entry["is_short"] and not related
 
     description_meta = (summary or entry["title"]).replace("\n", " ").strip()

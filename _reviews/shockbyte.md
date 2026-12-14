@@ -28,7 +28,7 @@ faq:
   - question: "Does Shockbyte include DDoS protection?"
     answer: "Yes, DDoS protection is included on every plan at no additional cost. The protection sits at the upstream network layer and covers the L3/L4 attack types typically aimed at Minecraft servers."
   - question: "Is Shockbyte good for beginners?"
-    answer: "For setup, yes — the Multicraft panel and one-click installers are beginner-friendly, and the knowledgebase is thorough. For support, it depends on luck; if you want guaranteed responsive help over self-service, a more managed host like Apex Hosting is a safer choice for true beginners."
+    answer: "For setup, yes: the Multicraft panel and one-click installers are beginner-friendly, and the knowledgebase is thorough. For support, it depends on luck; if you want guaranteed responsive help over self-service, a more managed host like Apex Hosting is a safer choice for true beginners."
 ---
 
 Shockbyte has been one of the most-recommended budget Minecraft hosts on Reddit and YouTube for the better part of a decade. The pitch is straightforward: very low entry pricing ($2.50/month for the smallest plan), the familiar Multicraft control panel, one-click modpack installation, and datacenters spread across North America, Europe, and Asia-Pacific. That combination has earned it a 10,000+ review footprint on Trustpilot and a permanent slot in "best Minecraft host" listicles.

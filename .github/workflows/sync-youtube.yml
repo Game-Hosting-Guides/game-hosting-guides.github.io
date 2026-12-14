@@ -33,7 +33,7 @@ jobs:
       - name: Commit and push if changed
         run: |
           if [ -z "$(git status --porcelain _videos/)" ]; then
-            echo "No video changes — nothing to commit."
+            echo "No video changes, nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"

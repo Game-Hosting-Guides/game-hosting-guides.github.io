@@ -4,9 +4,9 @@ This page documents the criteria, weights, and rules behind every review on [gam
 
 ## The headline criterion: disclosed hardware
 
-Above all other factors, **we weight hardware disclosure**. A provider that publishes its CPU model, RAM type, and storage class is signing up to deliver something specific. A provider that hides those details is keeping its options open — and in our experience, "options open" at budget pricing means whatever silicon was cheapest the day they racked the server.
+Above all other factors, **we weight hardware disclosure**. A provider that publishes its CPU model, RAM type, and storage class is signing up to deliver something specific. A provider that hides those details is keeping its options open, and in our experience, "options open" at budget pricing means whatever silicon was cheapest the day they racked the server.
 
-This is why our two highest-rated providers — [ServerPrism](https://gamehostingguides.com/reviews/serverprism/) (9.0) and [CloudNord](https://gamehostingguides.com/reviews/cloudnord/) (8.7) — are smaller than BisectHosting or Apex but publish more about what you're actually paying for.
+This is why our two highest-rated providers, [ServerPrism](https://gamehostingguides.com/reviews/serverprism/) (9.0) and [CloudNord](https://gamehostingguides.com/reviews/cloudnord/) (8.7), are smaller than BisectHosting or Apex but publish more about what you're actually paying for.
 
 ## The five dimensions
 
@@ -52,7 +52,7 @@ Every provider is scored on the same five dimensions:
 - Channels (ticket / live chat / Discord)
 - Hours (24/7 vs business hours)
 - Response time claims and their credibility
-- Third-party reputation (Trustpilot patterns, Reddit context — used as sanity check only, not primary signal)
+- Third-party reputation (Trustpilot patterns, Reddit context, used as sanity check only, not primary signal)
 
 ## What we count as a "fact"
 
@@ -97,7 +97,7 @@ If you ever see a discrepancy between an affiliate-incentivized rating elsewhere
 
 ## Updating reviews
 
-We aim to revisit each review at least quarterly. Big provider changes — major price moves, new datacenters, ownership changes (like Apex acquiring MCProHosting in 2024) — trigger immediate updates regardless of cadence.
+We aim to revisit each review at least quarterly. Big provider changes, major price moves, new datacenters, ownership changes (like Apex acquiring MCProHosting in 2024), trigger immediate updates regardless of cadence.
 
 ## How to flag a mistake
 

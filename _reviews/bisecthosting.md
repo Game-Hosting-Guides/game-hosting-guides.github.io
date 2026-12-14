@@ -20,15 +20,15 @@ faq:
   - question: "Does BisectHosting still have Budget and Premium plans?"
     answer: "No. BisectHosting now sells Minecraft hosting as a single BisectOne plan priced per GB of RAM (2 GB minimum for Minecraft, from $5.99/mo). The old Budget and Premium lines are no longer offered; extras such as a dedicated IP or BisectBoost are paid add-ons on top of BisectOne."
   - question: "How much RAM do I need for a BisectHosting Minecraft server?"
-    answer: "For vanilla: 2 GB for under 5 players, 4 GB for 10-15, 6-8 GB for 20-30. For modded servers, double those numbers — a 100-mod CurseForge pack with 10 players typically wants 8 GB, and large modpacks at 20+ players will want 12-16 GB."
+    answer: "For vanilla: 2 GB for under 5 players, 4 GB for 10-15, 6-8 GB for 20-30. For modded servers, double those numbers: a 100-mod CurseForge pack with 10 players typically wants 8 GB, and large modpacks at 20+ players will want 12-16 GB."
   - question: "Does BisectHosting support modpacks?"
-    answer: "Yes — modpack support is arguably BisectHosting's strongest feature. The panel includes one-click installation from a very large modpack library covering Forge, Fabric, CurseForge, FTB, and Technic packs, and pack updates can be applied from the panel without manual file work."
+    answer: "Yes, modpack support is arguably BisectHosting's strongest feature. The panel includes one-click installation from a very large modpack library covering Forge, Fabric, CurseForge, FTB, and Technic packs, and pack updates can be applied from the panel without manual file work."
   - question: "What control panel does BisectHosting use?"
     answer: "BisectOne servers run on Starbase, BisectHosting's own control panel, with one-click modpack installation, instance management, backups, and full console and file access."
   - question: "Where are BisectHosting's servers located?"
     answer: "BisectHosting advertises 21 global locations for BisectOne, spanning North America (US East/Central/West, Canada), South America (Brazil), Europe (UK, Germany, France, Finland, Poland), and Asia-Pacific (Singapore, Japan, Australia). This is one of the widest geographic footprints in Minecraft hosting."
   - question: "Is there a refund policy?"
-    answer: "Yes — a 3-day (72-hour) money-back guarantee for new customers or a first purchase of a new service type. That's shorter than the 7-day windows at several competitors, so test your server thoroughly in the first few days."
+    answer: "Yes, a 3-day (72-hour) money-back guarantee for new customers or a first purchase of a new service type. That's shorter than the 7-day windows at several competitors, so test your server thoroughly in the first few days."
   - question: "Does BisectHosting include DDoS protection?"
     answer: "Yes, DDoS protection is included with every BisectOne plan. There is no separate protection add-on to pay for."
   - question: "Do I get a dedicated IP?"
@@ -66,8 +66,8 @@ Two things changed for buyers with the move to BisectOne. The cheapest Minecraft
 
 ## Add-ons
 
-- **BisectBoost** — $4.99/month, added to any BisectOne plan. Adds temporary RAM boosting plus extra instance slots, storage, and backup slots, which is genuinely useful when a modpack update spikes memory. BisectBoost is non-refundable under the terms of service.
-- **Dedicated IP** — $3.99/month. No longer bundled with any plan.
+- **BisectBoost**: $4.99/month, added to any BisectOne plan. Adds temporary RAM boosting plus extra instance slots, storage, and backup slots, which is genuinely useful when a modpack update spikes memory. BisectBoost is non-refundable under the terms of service.
+- **Dedicated IP**: $3.99/month. No longer bundled with any plan.
 
 ## Performance and hardware
 
@@ -99,7 +99,7 @@ Other notable inclusions:
 - **MySQL**: Free database included.
 - **Subdomains**: Free subdomains included.
 - **Dedicated IP**: Paid add-on, $3.99/month.
-- **Game-swapping**: BisectOne is a multi-game plan, so you can switch between supported games without buying a new server — useful if your group cycles through titles.
+- **Game-swapping**: BisectOne is a multi-game plan, so you can switch between supported games without buying a new server, useful if your group cycles through titles.
 
 ## Support
 
@@ -112,7 +112,7 @@ The refund policy is short: a **3-day (72-hour) money-back guarantee** for new c
 ### Pros
 
 - One of the largest one-click modpack libraries in the industry
-- 21 global datacenters — wider than almost any direct competitor
+- 21 global datacenters, wider than almost any direct competitor
 - Simple single-plan pricing at a flat ~$3/GB, with no tier to decode
 - NVMe storage with unlimited disk space
 - Free DDoS protection, MySQL, and subdomains included
@@ -122,7 +122,7 @@ The refund policy is short: a **3-day (72-hour) money-back guarantee** for new c
 ### Cons
 
 - CPU models are not publicly disclosed, and there's no longer a faster tier to pay for
-- Entry price is now $5.99 for 2 GB — no longer a budget option
+- Entry price is now $5.99 for 2 GB, no longer a budget option
 - 3-day refund window is short, with a long list of exclusions
 - Dedicated IP is a paid add-on on every plan
 - No phone support
@@ -131,7 +131,7 @@ The refund policy is short: a **3-day (72-hour) money-back guarantee** for new c
 
 **Choose BisectHosting if** you're running modpacks and value a huge one-click library, if your players are spread across regions that most hosts don't cover (South America, Japan, Poland, Finland), or if your group switches between games and wants one multi-game plan.
 
-**Look elsewhere if** price is the deciding factor — at $5.99 for 2 GB it now sits in the mid-market alongside [Nodecraft](/reviews/nodecraft/), not with the budget hosts — or if you want to know exactly which CPU your server runs on before you buy. Our [comparison](/best-minecraft-server-hosting/) lists the hosts that do disclose their hardware.
+**Look elsewhere if** price is the deciding factor (at $5.99 for 2 GB it now sits in the mid-market alongside [Nodecraft](/reviews/nodecraft/), not with the budget hosts) or if you want to know exactly which CPU your server runs on before you buy. Our [comparison](/best-minecraft-server-hosting/) lists the hosts that do disclose their hardware.
 
 ## Verdict
 
@@ -145,11 +145,11 @@ No. BisectHosting now sells Minecraft hosting as a single BisectOne plan priced 
 
 ### How much RAM do I need for a BisectHosting Minecraft server?
 
-For vanilla survival: 2 GB is enough for under 5 players, 4 GB for 10-15, 6-8 GB for 20-30. For modded servers, double those numbers — a 100-mod CurseForge pack with 10 players typically wants 8 GB, and large modpacks at 20+ players will want 12-16 GB. Heavy redstone, large render distances, or many loaded chunks will push requirements up.
+For vanilla survival: 2 GB is enough for under 5 players, 4 GB for 10-15, 6-8 GB for 20-30. For modded servers, double those numbers: a 100-mod CurseForge pack with 10 players typically wants 8 GB, and large modpacks at 20+ players will want 12-16 GB. Heavy redstone, large render distances, or many loaded chunks will push requirements up.
 
 ### Does BisectHosting support modpacks?
 
-Yes — modpack support is arguably BisectHosting's strongest feature. The panel includes one-click installation from a very large modpack library covering Forge, Fabric, CurseForge, FTB, and Technic packs, and pack updates can be applied from the panel without manual file work.
+Yes, modpack support is arguably BisectHosting's strongest feature. The panel includes one-click installation from a very large modpack library covering Forge, Fabric, CurseForge, FTB, and Technic packs, and pack updates can be applied from the panel without manual file work.
 
 ### What control panel does BisectHosting use?
 
@@ -161,7 +161,7 @@ BisectHosting advertises 21 global locations for BisectOne, spanning North Ameri
 
 ### Is there a refund policy?
 
-Yes — a 3-day (72-hour) money-back guarantee for new customers or a first purchase of a new service type. That's shorter than the 7-day windows at several competitors, so test your server thoroughly in the first few days.
+Yes, a 3-day (72-hour) money-back guarantee for new customers or a first purchase of a new service type. That's shorter than the 7-day windows at several competitors, so test your server thoroughly in the first few days.
 
 ### Does BisectHosting include DDoS protection?
 

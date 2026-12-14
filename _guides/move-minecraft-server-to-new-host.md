@@ -12,11 +12,11 @@ faq:
   - question: "Can I move my Minecraft world to a different host?"
     answer: "Yes. A Minecraft server is just a folder of files, so moving it means copying that folder from the old host to the new one over SFTP, matching the Minecraft and server-software versions, and pointing your players at the new address. Your world, builds, inventories and plugin data all come with it if you copy the whole server directory."
   - question: "Will players lose their inventories when I switch hosts?"
-    answer: "Not if you copy the full world folder (which contains playerdata) and keep online-mode the same on both servers. Player data is stored by UUID, and online-mode=true and online-mode=false produce different UUIDs for the same player — so flipping it during a migration makes everyone look like a new player."
+    answer: "Not if you copy the full world folder (which contains playerdata) and keep online-mode the same on both servers. Player data is stored by UUID, and online-mode=true and online-mode=false produce different UUIDs for the same player, so flipping it during a migration makes everyone look like a new player."
   - question: "How long does a Minecraft server migration take?"
     answer: "For a small vanilla or plugin server, under an hour including testing. Large modded worlds with tens of gigabytes of pre-generated chunks take longer, mostly in download and upload time. Plan the cutover for your quietest time of day and keep the old server running until the new one is verified."
   - question: "When should I cancel my old Minecraft host?"
-    answer: "After the new server has been running with real players for a few days and you have an off-site copy of the final world. Refund windows on the new host are short — often 72 hours to 7 days — so do your testing on the new host first, and only then let the old plan lapse."
+    answer: "After the new server has been running with real players for a few days and you have an off-site copy of the final world. Refund windows on the new host are short (often 72 hours to 7 days), so do your testing on the new host first, and only then let the old plan lapse."
 ---
 
 Moving a Minecraft server to a new host sounds risky, but a server is just a folder of files. If you copy the **whole server directory**, keep the **same Minecraft and server-software versions**, keep **online-mode unchanged**, and leave the old server running until the new one is verified, nothing gets lost. Most failed migrations come from skipping one of those four things, not from anything difficult.

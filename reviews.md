@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Minecraft Hosting Reviews"
-description: "Every Minecraft hosting provider we've reviewed — independent, in-depth, with disclosed hardware specs. Plus our full comparison of the best hosts."
+description: "Every Minecraft hosting provider we've reviewed: independent, in-depth, with disclosed hardware specs. Plus our full comparison of the best hosts."
 permalink: /reviews/
 image: /assets/img/og-reviews.png
 ---
@@ -9,7 +9,7 @@ image: /assets/img/og-reviews.png
 <section class="hero">
   <span class="eyebrow">Reviews</span>
   <h1>Minecraft hosting reviews</h1>
-  <p class="lede">Long-form, independent reviews of every Minecraft hosting provider worth considering — written after researching the hardware, pricing, and policies each one actually publishes.</p>
+  <p class="lede">Long-form, independent reviews of every Minecraft hosting provider worth considering, written after researching the hardware, pricing, and policies each one actually publishes.</p>
 </section>
 
 <section class="section">
@@ -22,7 +22,7 @@ image: /assets/img/og-reviews.png
   <a class="featured-card" href="{{ '/best-minecraft-server-hosting/' | relative_url }}" style="display:block;">
     <span class="card-rating" style="background:transparent; color:var(--accent-strong); padding:0;">The 2027 comparison</span>
     <h3 style="font-size:1.4rem; margin-top:8px;">Best Minecraft Server Hosting (2027): Compared and Reviewed</h3>
-    <p style="color:var(--muted); margin:8px 0 0;">Our full side-by-side comparison table — every provider we've reviewed, ranked by disclosed hardware quality at every price band, with CPU specs, datacenter locations, and pricing in one place.</p>
+    <p style="color:var(--muted); margin:8px 0 0;">Our full side-by-side comparison table: every provider we've reviewed, ranked by disclosed hardware quality at every price band, with CPU specs, datacenter locations, and pricing in one place.</p>
     <p style="margin: 14px 0 0; color: var(--accent-strong); font-weight: 600;">Read the comparison &rarr;</p>
   </a>
 </section>

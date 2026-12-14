@@ -30,7 +30,7 @@
     font-family="Inter Variable, DejaVu Sans" font-size="23" font-weight="600" fill="#f5b82e">&#9733;&#160; 8.5</text>
 
   <line x1="60" y1="540" x2="1140" y2="540" stroke="#d9d4c3" stroke-width="1.5"/>
-  <text x="60" y="581" font-family="Inter Variable, DejaVu Sans" font-size="19" font-weight="400" fill="#5e5b54">Ranked from hands-on testing — performance, support &amp; value</text>
+  <text x="60" y="581" font-family="Inter Variable, DejaVu Sans" font-size="19" font-weight="400" fill="#5e5b54">Ranked on hardware, price, support &amp; value</text>
   <text x="1140" y="581" text-anchor="end" font-family="Inter Variable, DejaVu Sans" font-size="19" font-weight="600"
     letter-spacing="1" fill="#a07210">gamehostingguides.com</text>
 </svg>

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Minecraft Hosting Guides and Comparisons"
-description: "Practical guides for picking, sizing, and getting the most out of Minecraft server hosting — buying advice, comparisons, and explainers."
+description: "Practical guides for picking, sizing, and getting the most out of Minecraft server hosting: buying advice, comparisons, and explainers."
 permalink: /guides/
 image: /assets/img/og-guides.png
 ---
@@ -9,7 +9,7 @@ image: /assets/img/og-guides.png
 <section class="hero">
   <span class="eyebrow">Guides</span>
   <h1>Practical guides for Minecraft server hosting</h1>
-  <p class="lede">Explainers, comparisons, and buying advice — written to actually help you decide, not to fill an SEO bingo card.</p>
+  <p class="lede">Explainers, comparisons, and buying advice, written to actually help you decide, not to fill an SEO bingo card.</p>
 </section>
 
 {% assign guides = site.guides | sort: "date" | reverse %}

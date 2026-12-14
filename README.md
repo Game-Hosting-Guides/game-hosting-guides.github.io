@@ -1,10 +1,10 @@
-# Best Minecraft Server Hosting Reviews (2027) — Game Hosting Guides
+# Best Minecraft Server Hosting Reviews (2027): Game Hosting Guides
 
 [![Visit site](https://img.shields.io/badge/site-gamehostingguides.com-c08a14)](https://gamehostingguides.com)
 [![YouTube](https://img.shields.io/badge/YouTube-%40GameHostingGuides-red)](https://www.youtube.com/@GameHostingGuides)
 [![TikTok](https://img.shields.io/badge/TikTok-%40gamehostingguides-black)](https://www.tiktok.com/@gamehostingguides)
 
-**Independent reviews and comparisons of Minecraft and game server hosting providers.** We test hosts in real-world conditions and publish the results — long-form written reviews, YouTube videos, and side-by-side comparisons backed by disclosed hardware specs.
+**Independent reviews and comparisons of Minecraft and game server hosting providers.** We test hosts in real-world conditions and publish the results: long-form written reviews, YouTube videos, and side-by-side comparisons backed by disclosed hardware specs.
 
 This repository is the source for our website. All reviews are written in Markdown, version-controlled, and rendered into a Jekyll site at <https://gamehostingguides.com>.
 
@@ -17,8 +17,8 @@ The full comparison page with disclosed CPU specs, locations, and pricing is at:
 
 | Provider | Rating | From (USD/mo) | RAM at entry | Standout | Full review |
 |---|---|---|---|---|---|
-| **ServerPrism** | **9.0 / 10** | $3.80 | 2 GB | Disclosed Ryzen 9 + DDR5 ECC RAM + split-plan billing | [Read](https://gamehostingguides.com/reviews/serverprism/) |
-| **CloudNord** | **8.7 / 10** | $3.99 | 2 GB | Published Ryzen 7 7700 boosting to 4.9 GHz at entry tier | [Read](https://gamehostingguides.com/reviews/cloudnord/) |
+| **ServerPrism** | **9.0 / 10** | $6.58 | 2 GB | Disclosed Ryzen 9 + DDR5 ECC RAM + split-plan billing | [Read](https://gamehostingguides.com/reviews/serverprism/) |
+| **CloudNord** | **8.7 / 10** | $5.19 | 4 GB | Published Ryzen 7 7700 boosting to 4.9 GHz at entry tier | [Read](https://gamehostingguides.com/reviews/cloudnord/) |
 | Nodecraft | 8.5 / 10 | $5.96 | 2 GB | Switch between 59+ games on the same server | [Read](https://gamehostingguides.com/reviews/nodecraft/) |
 | Apex Hosting | 8.2 / 10 | $4.49 | 1 GB | 18 datacenters and one-click modpacks | [Read](https://gamehostingguides.com/reviews/apex-hosting/) |
 | BisectHosting | 8 / 10 | $5.99 | 2 GB | 2,300+ modpack library across 21 locations | [Read](https://gamehostingguides.com/reviews/bisecthosting/) |
@@ -27,25 +27,25 @@ The full comparison page with disclosed CPU specs, locations, and pricing is at:
 | MCProHosting | 6.5 / 10 | $7.99 | 1 GB | Legacy brand; orders now go through Apex Hosting | [Read](https://gamehostingguides.com/reviews/mcprohosting/) |
 | Server.pro | 6 / 10 | $0 | 2 GB | Genuinely free tier with a real upgrade path | [Read](https://gamehostingguides.com/reviews/server-pro/) |
 
-> Pricing is the cheapest publicly listed Minecraft plan as of each review's `last_updated` date. **ServerPrism and CloudNord rank ahead of larger mainstream hosts because they're the only providers in our reviews that publish their actual CPU model (Ryzen 9-series + DDR5 ECC, and Ryzen 7 7700 at 4.9 GHz respectively) at sub-$5 entry pricing — and at that price band, hardware disclosure is a leading indicator of trust.**
+> Pricing is the cheapest publicly listed Minecraft plan as of each review's `last_updated` date. **ServerPrism and CloudNord rank ahead of larger mainstream hosts because they're the only providers in our reviews that publish their actual CPU model (Ryzen 9-series + DDR5 ECC, and Ryzen 7 7700 at 4.9 GHz respectively) at budget entry pricing, and at that price band, hardware disclosure is a leading indicator of trust.**
 
 ## Reviews in this repository
 
 Every review is a single Markdown file in [`_reviews/`](./_reviews/) with full front matter (rating, locations, CPU, pricing). You can read the raw source on GitHub or the rendered version on the site.
 
-- [Apex Hosting](./_reviews/apex-hosting.md) — [rendered](https://gamehostingguides.com/reviews/apex-hosting/)
-- [BisectHosting](./_reviews/bisecthosting.md) — [rendered](https://gamehostingguides.com/reviews/bisecthosting/)
-- [CloudNord](./_reviews/cloudnord.md) — [rendered](https://gamehostingguides.com/reviews/cloudnord/)
-- [Hostinger](./_reviews/hostinger.md) — [rendered](https://gamehostingguides.com/reviews/hostinger/)
-- [MCProHosting](./_reviews/mcprohosting.md) — [rendered](https://gamehostingguides.com/reviews/mcprohosting/)
-- [Nodecraft](./_reviews/nodecraft.md) — [rendered](https://gamehostingguides.com/reviews/nodecraft/)
-- [Server.pro](./_reviews/server-pro.md) — [rendered](https://gamehostingguides.com/reviews/server-pro/)
-- [ServerPrism](./_reviews/serverprism.md) — [rendered](https://gamehostingguides.com/reviews/serverprism/)
-- [Shockbyte](./_reviews/shockbyte.md) — [rendered](https://gamehostingguides.com/reviews/shockbyte/)
+- [Apex Hosting](./_reviews/apex-hosting.md): [rendered](https://gamehostingguides.com/reviews/apex-hosting/)
+- [BisectHosting](./_reviews/bisecthosting.md): [rendered](https://gamehostingguides.com/reviews/bisecthosting/)
+- [CloudNord](./_reviews/cloudnord.md): [rendered](https://gamehostingguides.com/reviews/cloudnord/)
+- [Hostinger](./_reviews/hostinger.md): [rendered](https://gamehostingguides.com/reviews/hostinger/)
+- [MCProHosting](./_reviews/mcprohosting.md): [rendered](https://gamehostingguides.com/reviews/mcprohosting/)
+- [Nodecraft](./_reviews/nodecraft.md): [rendered](https://gamehostingguides.com/reviews/nodecraft/)
+- [Server.pro](./_reviews/server-pro.md): [rendered](https://gamehostingguides.com/reviews/server-pro/)
+- [ServerPrism](./_reviews/serverprism.md): [rendered](https://gamehostingguides.com/reviews/serverprism/)
+- [Shockbyte](./_reviews/shockbyte.md): [rendered](https://gamehostingguides.com/reviews/shockbyte/)
 
 ## Videos
 
-We publish video reviews and tests on [YouTube](https://www.youtube.com/@GameHostingGuides) and [TikTok](https://www.tiktok.com/@gamehostingguides). Each video has a companion page on the site with the embed, summary, and links to relevant reviews — see [`_videos/`](./_videos/) or [all videos on the site](https://gamehostingguides.com/videos/).
+We publish video reviews and tests on [YouTube](https://www.youtube.com/@GameHostingGuides) and [TikTok](https://www.tiktok.com/@gamehostingguides). Each video has a companion page on the site with the embed, summary, and links to relevant reviews. See [`_videos/`](./_videos/) or [all videos on the site](https://gamehostingguides.com/videos/).
 
 The YouTube channel feed is automatically synced into the site every 6 hours by [`.github/workflows/sync-youtube.yml`](./.github/workflows/sync-youtube.yml).
 
@@ -53,17 +53,17 @@ The YouTube channel feed is automatically synced into the site every 6 hours by 
 
 Each provider is evaluated on the same criteria:
 
-- **Performance** — CPU model, dedicated vs shared cores, RAM allocation, NVMe storage, network throughput
-- **Pricing** — entry-level cost per GB of RAM, contract terms, hidden fees, refund policy
-- **Features** — modpack support, plugin manager, one-click installs, backups, DDoS protection, sub-users
-- **Locations** — datacenter regions and how they map to player latency
-- **Support** — response time, channel coverage (ticket / live chat / Discord), and depth of technical answers
+- **Performance**: CPU model, dedicated vs shared cores, RAM allocation, NVMe storage, network throughput
+- **Pricing**: entry-level cost per GB of RAM, contract terms, hidden fees, refund policy
+- **Features**: modpack support, plugin manager, one-click installs, backups, DDoS protection, sub-users
+- **Locations**: datacenter regions and how they map to player latency
+- **Support**: response time, channel coverage (ticket / live chat / Discord), and depth of technical answers
 
-When a provider doesn't publish a specification (e.g., the exact CPU model on a budget tier), we write **"not publicly disclosed"** rather than guess. Some outbound links to providers are affiliate links, disclosed in [About](https://gamehostingguides.com/about/) — affiliate status never affects scoring; several listed providers have no affiliate program at all.
+When a provider doesn't publish a specification (e.g., the exact CPU model on a budget tier), we write **"not publicly disclosed"** rather than guess. Some outbound links to providers are affiliate links, disclosed in [About](https://gamehostingguides.com/about/). Affiliate status never affects scoring; several listed providers have no affiliate program at all.
 
 ## Contributing / corrections
 
-Spotted an outdated price, broken link, or factual mistake? Use the [contact form](https://gamehostingguides.com/contact/) on the site — every report goes straight to the editor and gets actioned.
+Spotted an outdated price, broken link, or factual mistake? Use the [contact form](https://gamehostingguides.com/contact/) on the site. Every report goes straight to the editor and gets actioned.
 
 ## Local development
 

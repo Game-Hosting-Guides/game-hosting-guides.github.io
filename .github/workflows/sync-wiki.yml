@@ -3,7 +3,7 @@ name: Sync Wiki
 # Pushes the contents of /_wiki/*.md in the main repo into the
 # .wiki.git repo whenever those files change on `main`. The wiki must
 # be initialized once via the GitHub UI (visit the Wiki tab and create
-# any first page) before this workflow can succeed — wiki repos do not
+# any first page) before this workflow can succeed; wiki repos do not
 # exist on the server until the first manual edit.
 
 on:
@@ -37,7 +37,7 @@ jobs:
           WIKI_URL="https://x-access-token:${GH_TOKEN}@github.com/${GH_REPO}.wiki.git"
 
           if ! git clone --depth 1 "$WIKI_URL" wiki 2>/dev/null; then
-            echo "::error::Wiki repo not initialized. Visit https://github.com/${GH_REPO}/wiki and click 'Create the first page' (any title, any content) — then re-run this workflow."
+            echo "::error::Wiki repo not initialized. Visit https://github.com/${GH_REPO}/wiki and click 'Create the first page' (any title, any content), then re-run this workflow."
             exit 1
           fi
 
