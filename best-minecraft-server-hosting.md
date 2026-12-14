@@ -41,7 +41,7 @@ faq:
 <tbody>
 {% assign reviews = site.reviews | sort: "rating" | reverse %}{% for r in reviews %}<tr>
   <td><strong>{{ r.provider_name }}</strong> <span class="rating-chip">★ {{ r.rating }}</span></td>
-  <td>${{ r.starting_price_usd }}/mo{% if r.promo_price_usd %}<span class="promo-price" title="{{ r.promo_note }}">${{ r.promo_price_usd }} with {{ r.promo_code }}</span>{% endif %}</td>
+  <td>${{ r.starting_price_usd }}/mo{% if r.promo_price_usd %}<span class="promo-price" title="{{ r.promo_note }}">${{ r.promo_price_usd }}/mo with {{ r.promo_code }}</span>{% endif %}</td>
   <td>{{ r.starting_ram_gb }} GB</td>
   <td>{{ r.cpu | truncate: 60 }}</td>
   <td>{{ r.locations | join: ", " | truncate: 80 }}</td>
@@ -74,7 +74,7 @@ faq:
     <h3>{{ r.provider_name }}</h3>
     <p>{{ r.description }}</p>
     <div class="card-meta">
-      <span><strong>From</strong> ${{ r.starting_price_usd }}/mo</span>{% if r.promo_price_usd %}<span class="promo-price-card"><strong>With {{ r.promo_code }}</strong> ${{ r.promo_price_usd }}/mo</span>{% endif %}
+      <span><strong>From</strong> ${{ r.starting_price_usd }}/mo</span>{% if r.promo_price_usd %}<span><strong>With {{ r.promo_code }}</strong> ${{ r.promo_price_usd }}/mo</span>{% endif %}
       <span><strong>RAM</strong> {{ r.starting_ram_gb }} GB</span>
     </div>
   </a>

@@ -937,13 +937,10 @@ table:has(.rating-chip) tbody td:last-child { white-space: nowrap; text-align: r
 }
 
 /* Promo price shown under a host's list price when its current code discounts
-   every renewal (set via promo_price_usd / promo_code in the review's front matter). */
+   every renewal (set via promo_price_usd / promo_code in the review's front matter).
+   Styled like the regular price; it sits on its own line in the table. */
 .promo-price {
   display: block;
   margin-top: 2px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--accent-strong);
   white-space: nowrap;
 }
-.promo-price-card { color: var(--accent-strong); }

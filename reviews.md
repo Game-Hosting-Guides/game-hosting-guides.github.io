@@ -44,7 +44,7 @@ image: /assets/img/og-reviews.png
         <div class="card-title">{{ r.provider_name }}</div>
         <p class="card-desc">{{ r.description }}</p>
         <div class="card-meta">
-          <span><strong>From</strong> ${{ r.starting_price_usd }}/mo</span>{% if r.promo_price_usd %}<span class="promo-price-card"><strong>With {{ r.promo_code }}</strong> ${{ r.promo_price_usd }}/mo</span>{% endif %}
+          <span><strong>From</strong> ${{ r.starting_price_usd }}/mo</span>{% if r.promo_price_usd %}<span><strong>With {{ r.promo_code }}</strong> ${{ r.promo_price_usd }}/mo</span>{% endif %}
           <span><strong>RAM</strong> {{ r.starting_ram_gb }} GB</span>
         </div>
       </a>
