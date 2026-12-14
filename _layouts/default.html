@@ -30,9 +30,9 @@
   }
   </script>
 
-  {% comment %} WebSite schema is emitted by jekyll-seo-tag ({% seo %}) — no hand-added duplicate. {% endcomment %}
+  {% comment %} WebSite schema is emitted by jekyll-seo-tag ({% seo %}), so there is no hand-added duplicate. {% endcomment %}
 
-  {% comment %} BreadcrumbList schema — auto-derived from URL pattern {% endcomment %}
+  {% comment %} BreadcrumbList schema, auto-derived from URL pattern {% endcomment %}
   {% unless page.url == '/' %}
   <script type="application/ld+json">
   {
@@ -69,10 +69,10 @@
         </span>
       </a>
       <nav>
-        <a href="{{ '/reviews/' | relative_url }}">Reviews</a>
-        <a href="{{ '/guides/' | relative_url }}">Guides</a>
-        <a href="{{ '/videos/' | relative_url }}">Videos</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/reviews/' | relative_url }}"{% if page.url contains '/reviews/' %} aria-current="{% if page.url == '/reviews/' %}page{% else %}true{% endif %}"{% endif %}>Reviews</a>
+        <a href="{{ '/guides/' | relative_url }}"{% if page.url contains '/guides/' %} aria-current="{% if page.url == '/guides/' %}page{% else %}true{% endif %}"{% endif %}>Guides</a>
+        <a href="{{ '/videos/' | relative_url }}"{% if page.url contains '/videos/' %} aria-current="{% if page.url == '/videos/' %}page{% else %}true{% endif %}"{% endif %}>Videos</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
         <a class="nav-cta" href="{{ site.discord_url }}">Discord</a>
       </nav>
     </div>
@@ -118,7 +118,7 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; {{ 'now' | date: '%Y' }} Game Hosting Guides. Independent reviews.</span>
-        <span>Some outbound links may be affiliate — never affects scoring.</span>
+        <span>Some outbound links may be affiliate links. They never affect scoring.</span>
       </div>
     </div>
   </footer>

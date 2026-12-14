@@ -2,21 +2,25 @@
 layout: default
 ---
 <article class="review">
-  <header class="review-header">
-    <span class="eyebrow">Review &middot; {{ page.provider_name }}</span>
-    <h1>{{ page.title }}</h1>
+  <header class="review-header review-header--scored">
+    <div class="review-header-main">
+      <span class="eyebrow">Review &middot; {{ page.provider_name }}</span>
+      <h1>{{ page.title }}</h1>
+      <p class="meta">
+        By <a href="{{ site.author.url | relative_url }}" rel="author">{{ site.author.name }}</a>
+        {% if page.last_updated %} &middot; Last updated <time datetime="{{ page.last_updated }}">{{ page.last_updated }}</time>{% endif %}
+      </p>
+    </div>
     {% if page.rating %}
-    <div class="rating">
-      <strong>{{ page.rating }} / 10</strong>
+    <div class="scorecard">
+      <div class="rating">
+        <strong>{{ page.rating }} / 10</strong>
+      </div>
     </div>
     {% endif %}
-    <p class="meta">
-      By <a href="{{ site.author.url | relative_url }}" rel="author">{{ site.author.name }}</a>
-      {% if page.last_updated %} &middot; Last updated <time datetime="{{ page.last_updated }}">{{ page.last_updated }}</time>{% endif %}
-    </p>
   </header>
 
-  <div>
+  <div class="article-body">
     {{ content }}
   </div>
 

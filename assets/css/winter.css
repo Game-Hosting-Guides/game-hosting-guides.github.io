@@ -17,6 +17,12 @@
 
   --bg-dark: #0f1c2e;         /* deep navy */
   --bg-dark-2: #172a42;
+
+  /* text on the navy surfaces (footer, review score box), cooled to match */
+  --on-dark: #e4ecf4;
+  --on-dark-muted: #b7c4d2;
+  --on-dark-faint: #94a3b5;   /* 6.6:1 on the navy */
+  --on-dark-rule: rgba(255, 255, 255, 0.14);
 }
 
 .seasonal-strip {

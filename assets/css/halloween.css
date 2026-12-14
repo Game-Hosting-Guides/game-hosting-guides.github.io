@@ -1,6 +1,6 @@
 /*
  * Seasonal theme: Halloween. Loaded only when `seasonal_theme: halloween` is
- * set in _config.yml — remove that line to switch back to the regular palette.
+ * set in _config.yml; remove that line to switch back to the regular palette.
  * Deliberately restrained: swaps the amber accent for pumpkin orange and the
  * dark surfaces for a deep aubergine, plus one slim greeting strip. No layout
  * changes, no novelty fonts.
