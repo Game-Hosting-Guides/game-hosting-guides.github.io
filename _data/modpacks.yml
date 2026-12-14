@@ -1,0 +1,313 @@
+# Modpack server hosting pilot data.
+# Researched 2026-12-14. Download counts are CurseForge lifetime totals read from
+# api.cfwidget.com on 2026-12-14. Pack versions, loaders and file lists come from the
+# CurseForge site API (www.curseforge.com/api/v1/mods/...) and the pack manifests.
+# Fields that could not be confirmed are set to "unknown" or null.
+
+packs:
+  - slug: "atm10"
+    name: "All the Mods 10 (ATM10)"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10"
+    downloads:
+      count: 23521881
+      seen: "2026-12-14"
+      source: "https://api.cfwidget.com/minecraft/modpacks/all-the-mods-10"
+    latest_version: "8.7"
+    minecraft_version: "1.21.1"
+    loader: "NeoForge"
+    mod_count:
+      approx: 500
+      source: "CurseForge summary says 'around 500 mods'; the 8.7 client manifest lists 498 projects and ServerFiles-8.7.zip contains 468 mod jars"
+    java_version: "Java 21 (stated: the official start scripts print 'Minecraft 1.21 requires Java 21' and refuse to start on older Java)"
+    server_pack:
+      available: true
+      file: "ServerFiles-8.7.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130202"
+      notes: "Listed under Additional Files of the 8.7 release. Ships startserver.sh / startserver.bat that download and install NeoForge 21.1.268 on first run."
+    ram_official:
+      quote: "-Xms4G -Xmx8G"
+      context: "Default heap set in user_jvm_args.txt of the official ServerFiles-8.7.zip (the file comment says 'A good default for a modded server is 4GB'). This is a shipped default, not a per-player recommendation. The client manifest sets recommendedRam to 8196 MB."
+      source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130202"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count"
+    summary: "All the Mods 10 is the current flagship kitchen-sink pack from the ATM team, with around 500 mods on NeoForge 1.21.1. It mixes the big tech and magic mods (Mekanism, Applied Energistics 2, Create, Ars Nouveau, Immersive Engineering and more) with a quest book and a long endgame built around the ATM Star."
+    server_notes:
+      - note: "Run it on Java 21. The official startserver scripts check the Java version and exit if they find anything older than 21."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130202"
+      - note: "The server pack defaults to 8 GB max heap (-Xmx8G in user_jvm_args.txt). Raise -Xmx in that file if you have more players or big Mekanism/AE2 bases; do not edit the NeoForge args files."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130202"
+      - note: "On first launch the scripts write view-distance=8, simulation-distance=5, allow-flight=true and max-tick-time=180000 to server.properties. Keep the low simulation distance: it limits how many chunks with machines tick around each player."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130202"
+      - note: "FTB Chunks ships in the server pack, so players can claim and force-load chunks. On a shared server, cap force-loaded chunks per player in the FTB Chunks server config, because every loaded factory chunk costs tick time."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130202"
+      - note: "spark is included, so you can run /spark profiler to find laggy machines or chunks before buying more RAM. Chunky is not included; add it if you want to pregenerate the world."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130202"
+    faq:
+      - question: "How much RAM does an ATM10 server need?"
+        answer: "The official server files default to 8 GB (-Xmx8G), which works for a few players. With around 500 mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "What Java version does an ATM10 server need?"
+        answer: "Java 21. ATM10 runs on Minecraft 1.21.1 with NeoForge, and the official start scripts refuse to run on older Java."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/all-the-mods-10"
+      - "https://www.curseforge.com/minecraft/modpacks/all-the-mods-10"
+      - "https://www.curseforge.com/api/v1/mods/925200/files/10130060/additional-files"
+      - "https://mediafilez.forgecdn.net/files/10130/202/ServerFiles-8.7.zip"
+      - "https://mediafilez.forgecdn.net/files/10130/60/All-the-Mods-10-8.7.zip"
+
+  - slug: "create-astral"
+    name: "Create: Astral"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/create-astral"
+    downloads:
+      count: 1490768
+      seen: "2026-12-14"
+      source: "https://api.cfwidget.com/minecraft/modpacks/create-astral"
+    latest_version: "v2.1.5b"
+    minecraft_version: "1.18.2"
+    loader: "Fabric"
+    mod_count:
+      approx: 200
+      source: "v2.1.5b client manifest lists 199 projects plus 6 bundled jars; the official server pack contains 174 mod jars"
+    java_version: "Java 17 (stated: the server README says 'Java version 17 is required to run the server. Any other version will result in crashes.')"
+    server_pack:
+      available: true
+      file: "Create-Astral-Server-v2.1.5b.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/create-astral/files/8718267"
+      notes: "Listed under Additional Files of v2.1.5b. The CurseForge server pack is missing vinery-1.1.4.jar (archived on CurseForge); copy it from a client install into the server mods folder."
+    ram_official:
+      quote: "At least 4 GB of RAM allocated to the server. ... 4 GB is generally enough for 1 to 4 players, however if you have it, more RAM is beneficial for smooth exploration and loading large bases effectively."
+      context: "Stated as a minimum in SERVER_README.md inside the official server pack. The bundled startmc.bat defaults to 4 GB and startmc.sh to 6 GB."
+      source: "https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/serverpack/README.md"
+    ram_recommended:
+      small: 6
+      medium: 8
+      large: 10
+    ram_basis: "pack author (4 GB minimum for 1-4 players), scaled up for larger groups by estimate from mod count"
+    summary: "Create: Astral is a Create-focused tech pack for Fabric 1.18.2 where you automate your way from a shattered-moon overworld to the Moon, Mars and Mercury. Its quest book walks you through Create, Tech Reborn and Ad Astra progression, with heavy KubeJS recipe changes, early-game trains and custom planet worldgen."
+    server_notes:
+      - note: "CurseForge server pack users must copy vinery-1.1.4.jar from their client mods folder to the server mods folder, otherwise the server errors with 'Astral Vinery requires Vinery' and quest icons go missing."
+        source: "https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/serverpack/README.md"
+      - note: "Use exactly Java 17. The pack team says any other version will crash the server."
+        source: "https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/serverpack/README.md"
+      - note: "If PipeBlocker crashes on startup (the README mentions this on Exaroton), you can remove it from the server mods folder; the team says it is no longer required."
+        source: "https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/serverpack/README.md"
+      - note: "Chunky is already in the server pack, so you can pregenerate the overworld with /chunky before players join. Big Create contraptions and trains are where server load comes from, so pregenerating keeps chunk generation off the tick loop."
+        source: "https://www.curseforge.com/minecraft/modpacks/create-astral/files/8718267"
+      - note: "The shipped server.properties uses view-distance=8 and simulation-distance=6. If a host's own start script will not launch the server, the README suggests using your own start script, since some hosts swap in their own Fabric jar."
+        source: "https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/serverpack/README.md"
+    faq:
+      - question: "How much RAM does a Create: Astral server need?"
+        answer: "The pack team says 4 GB is the minimum and is generally enough for 1 to 4 players. We recommend 6 GB for 1-5 players, 8 GB for 6-15 and 10 GB for 16-30, because large Create factories and planet travel load a lot of chunks."
+      - question: "Why does my Create: Astral server say Astral Vinery requires Vinery?"
+        answer: "The CurseForge server pack cannot include Vinery 1.1.4 because that file is archived on CurseForge. Copy vinery-1.1.4.jar from your client's mods folder into the server's mods folder and restart."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/create-astral"
+      - "https://www.curseforge.com/minecraft/modpacks/create-astral"
+      - "https://www.curseforge.com/api/v1/mods/681792/files/8718266/additional-files"
+      - "https://mediafilez.forgecdn.net/files/8718/267/Create-Astral-Server-v2.1.5b.zip"
+      - "https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/serverpack/README.md"
+
+  - slug: "prominence-2"
+    name: "Prominence II: Hasturian Era"
+    display_name: "Prominence II"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era"
+    downloads:
+      count: 13596375
+      seen: "2026-12-14"
+      source: "https://api.cfwidget.com/minecraft/modpacks/prominence-2-hasturian-era"
+      modrinth_count: 2268630
+      modrinth_source: "https://api.modrinth.com/v2/project/prominence-2-fabric"
+    latest_version: "v4.1.12"
+    minecraft_version: "1.20.1"
+    loader: "Fabric"
+    mod_count:
+      approx: 460
+      source: "Modrinth v4.1.12 mrpack index lists 393 mods plus 69 bundled jars (91 of the indexed mods are marked client-only); the CurseForge v4.1.12 manifest lists 667 projects including resource packs"
+    java_version: "Java 17 (implied by Minecraft 1.20.1; not stated in the sources checked)"
+    server_pack:
+      available: true
+      file: "Serverpack-for-v4.1.12.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era/files/10170380"
+      notes: "Official guide: on CurseForge open Files, pick the latest file, then Additional Files. Only offered on the CurseForge website, not on Modrinth, but Modrinth clients can still connect. The download is a zip inside a zip that contains HOW_TO_RUN.md."
+    ram_official:
+      quote: "We suggest at least 8 GB of RAM for a small group of 3 to 4 players, then add 1 GB of RAM for every extra player past that."
+      context: "From the official Cinderstone Studios server page, which also gives the examples '6 players is 10 GB, 10 players is 14 GB, 15 players is 19 GB'. Note that the page promotes the studio's partner host."
+      source: "https://servers.cinderstonestudios.com/create-server"
+    ram_recommended:
+      small: 9
+      medium: 19
+      large: 34
+    ram_basis: "pack author"
+    summary: "Prominence II: Hasturian Era is a story-driven RPG pack on Fabric 1.20.1 built around custom content from Cinderstone Studios. It has a quest campaign, a talent tree and character levels with mobs that scale to you, a capital city full of voiced NPCs, and endgame Mythic boss fights and artifact upgrades."
+    server_notes:
+      - note: "Get the server pack from the CurseForge website (Files, latest file, Additional Files), extract it, and follow HOW_TO_RUN.md. The pack team says the server pack is not on Modrinth and is not offered through the CurseForge app."
+        source: "https://servers.cinderstonestudios.com/create-server"
+      - note: "Plan RAM with the author's rule: 8 GB for 3-4 players plus 1 GB per extra player. Past about 15 concurrent players the team suggests a premium CPU plan plus scheduled restarts and backups."
+        source: "https://servers.cinderstonestudios.com/create-server"
+      - note: "Chunky, spark, Lithium, FerriteCore and ModernFix are in the pack, so you can pregenerate with /chunky and profile lag with /spark without adding mods."
+        source: "https://modrinth.com/modpack/prominence-2-fabric"
+      - note: "If you build a custom server from the Modrinth pack, leave out client-only mods. The Modrinth index marks 91 of the 393 indexed mods as unsupported on servers."
+        source: "https://modrinth.com/modpack/prominence-2-fabric"
+      - note: "Once the server is up you can list it for free on the official Prominence II server browser."
+        source: "https://servers.cinderstonestudios.com/"
+    faq:
+      - question: "How much RAM does a Prominence II server need?"
+        answer: "Cinderstone Studios recommends at least 8 GB for 3-4 players and 1 GB more for every extra player. That works out to about 9 GB for 5 players, 19 GB for 15 and 34 GB for 30."
+      - question: "Where do I download the Prominence II server pack?"
+        answer: "On the CurseForge website: open the pack's Files tab, pick the latest file and look under Additional Files. It is not on Modrinth, but players using Modrinth launchers can still join."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/prominence-2-hasturian-era"
+      - "https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era"
+      - "https://www.curseforge.com/api/v1/mods/466901/files/10170286/additional-files"
+      - "https://api.modrinth.com/v2/project/prominence-2-fabric"
+      - "https://modrinth.com/modpack/prominence-2-fabric"
+      - "https://servers.cinderstonestudios.com/create-server"
+      - "https://servers.cinderstonestudios.com/"
+
+  - slug: "better-mc-bmc4"
+    name: "Better MC [FORGE] BMC4"
+    display_name: "Better MC (BMC4)"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4"
+    downloads:
+      count: 19382076
+      seen: "2026-12-14"
+      source: "https://api.cfwidget.com/minecraft/modpacks/better-mc-forge-bmc4"
+      modrinth_count: 2363771
+      modrinth_source: "https://api.modrinth.com/v2/project/better-mc-forge-bmc4"
+    latest_version: "v63 HF"
+    minecraft_version: "1.20.1"
+    loader: "Forge"
+    mod_count:
+      approx: 350
+      source: "CurseForge description says '350+ Mods'; the v63 HF client manifest lists 433 projects (including resource and shader packs) and the official server pack contains 324 mod jars"
+    java_version: "Java 17 (stated: RECOMMENDED_JAVA_VERSION=17 in the server pack's variables.txt)"
+    server_pack:
+      available: true
+      file: "BMC4_ServerPack_v63hf.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4/files/9555002"
+      notes: "Listed under Additional Files of v63 HF. Built with ServerPackCreator: start.sh / start.bat, settings in variables.txt, and it can install Java automatically."
+    ram_official: null
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count"
+    summary: "Better MC (BMC4) is the most downloaded vanilla-plus pack on CurseForge. It keeps the Minecraft feel but overhauls world generation (Biomes O' Plenty, Geophilic), adds thousands of structures and dungeons, new bosses (Mowzie's Mobs, Cataclysm), an expanded Aether, and 100+ quests."
+    server_notes:
+      - note: "Server RAM is set in variables.txt (JAVA_ARGS). The official server pack ships with -Xmx4G -Xms4G, which is low for 300+ mods. Raise it before inviting a group."
+        source: "https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4/files/9555002"
+      - note: "Use Java 17. If JAVA is left as 'java' in variables.txt, the start script installs a suitable Java automatically (through Jabba) after you type 'I agree'."
+        source: "https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4/files/9555002"
+      - note: "The run.sh / run.bat files created on first start come from NeoForge's ServerStarterJar. Keep using start.sh / start.bat; deleting the run scripts makes the server reinstall."
+        source: "https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4/files/9555002"
+      - note: "With heavy worldgen and When Dungeons Arise structures, new chunks are the main source of lag. Pregenerate the world (Chunky is not in the server pack, so add it) and use the bundled spark to profile."
+        source: "https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4/files/9555002"
+    faq:
+      - question: "How much RAM does a Better MC (BMC4) server need?"
+        answer: "The pack does not publish a server figure, and its server pack defaults to only 4 GB. With 350+ mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "Does Better MC have an official server pack?"
+        answer: "Yes. Every BMC4 release has a server pack under Additional Files on CurseForge, for example BMC4_ServerPack_v63hf.zip for v63 HF."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/better-mc-forge-bmc4"
+      - "https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4"
+      - "https://www.curseforge.com/api/v1/mods/876781/files/9554990/additional-files"
+      - "https://mediafilez.forgecdn.net/files/9555/2/BMC4_ServerPack_v63hf.zip"
+      - "https://api.modrinth.com/v2/project/better-mc-forge-bmc4"
+
+  - slug: "pixelmon"
+    name: "The Pixelmon Modpack"
+    display_name: "Pixelmon"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/the-pixelmon-modpack"
+    downloads:
+      count: 20245511
+      seen: "2026-12-14"
+      source: "https://api.cfwidget.com/minecraft/modpacks/the-pixelmon-modpack"
+    latest_version: "9.4.3"
+    minecraft_version: "1.21.1"
+    loader: "NeoForge"
+    mod_count:
+      approx: 15
+      source: "9.4.3 client manifest lists 15 projects; the last official server pack (9.3.14) contains 11 mod jars"
+    java_version: "Java 21 (stated: the official 9.3.14 server pack README says 'Java 21 is required')"
+    server_pack:
+      available: "partial"
+      file: "serverpack9314.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/the-pixelmon-modpack/files/7454494"
+      notes: "The last server pack on CurseForge is for pack version 9.3.14 (January 2026). Releases from 9.3.15 through 9.4.3 have no server pack, so for current versions you install a NeoForge 1.21.1 server and add the Pixelmon server jar yourself. 9.4.4 was uploaded as a beta on 2026-12-14."
+    ram_official: null
+    ram_recommended:
+      small: 4
+      medium: 6
+      large: 8
+    ram_basis: "estimate from mod count"
+    summary: "The Pixelmon Modpack is the official ready-made pack for Pixelmon, which adds Pokemon catching, training and battles to Minecraft. It is a small pack: Pixelmon plus a few companions such as JourneyMap, the Pixelmon soundtrack, and worldgen and structure mods."
+    server_notes:
+      - note: "Pixelmon now runs on NeoForge 1.21.1, not Forge. Use Java 21."
+        source: "https://www.curseforge.com/minecraft/modpacks/the-pixelmon-modpack/files/7454494"
+      - note: "Current pack versions (9.3.15 and later) have no official server pack. Install NeoForge 1.21.1 on the server and put the Pixelmon server jar (the file ending in -server.jar) in mods; the 9.3.14 server pack shows this layout (Pixelmon-1.21.1-9.3.14-server.jar)."
+        source: "https://www.curseforge.com/minecraft/modpacks/the-pixelmon-modpack/files/7454494"
+      - note: "Players need the same Pixelmon version as the server, so update the server and clients together. (Standard for Forge-family mods; the official Pixelmon wiki could not be fetched to confirm.)"
+        source: null
+      - note: "The 9.3.14 server pack defaults to -Xmx4G. Pixelmon's server load grows with the number of Pokemon entities, so watch memory on long-running servers and raise it as player count grows."
+        source: "https://www.curseforge.com/minecraft/modpacks/the-pixelmon-modpack/files/7454494"
+    faq:
+      - question: "How much RAM does a Pixelmon server need?"
+        answer: "The last official server pack defaults to 4 GB, which is fine for a small group. We recommend 4 GB for 1-5 players, 6 GB for 6-15 and 8 GB for 16-30."
+      - question: "Is there an official Pixelmon Modpack server pack?"
+        answer: "Only for older versions. The last server pack on CurseForge is for 9.3.14. For current versions, install a NeoForge 1.21.1 server on Java 21 and add the Pixelmon server jar to the mods folder."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/the-pixelmon-modpack"
+      - "https://www.curseforge.com/minecraft/modpacks/the-pixelmon-modpack"
+      - "https://www.curseforge.com/api/v1/mods/389615/files?pageSize=10&index=0"
+      - "https://www.curseforge.com/api/v1/mods/389615/files/7454490/additional-files"
+      - "https://mediafilez.forgecdn.net/files/7454/494/serverpack9314.zip"
+
+  - slug: "rlcraft"
+    name: "RLCraft"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/rlcraft"
+    downloads:
+      count: 30797846
+      seen: "2026-12-14"
+      source: "https://api.cfwidget.com/minecraft/modpacks/rlcraft"
+    latest_version: "2.9.3"
+    minecraft_version: "1.12.2"
+    loader: "Forge"
+    mod_count:
+      approx: 180
+      source: "2.9.3 client manifest lists 187 projects; the official server pack contains 180 mod jars"
+    java_version: "Java 8 (implied by Forge 1.12.2, which does not run on newer Java; not stated outright on the pack page)"
+    server_pack:
+      available: true
+      file: "RLCraft Server Pack 1.12.2 - Release v2.9.3.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/rlcraft/files/4612990"
+      notes: "Listed under Additional Files of 2.9.3, along with an optional HARDCORE server setup and config. Includes 'FOR SERVERS ONLY - SET THESE IN SERVER.PROPERTIES.txt'."
+    ram_official: null
+    ram_recommended:
+      small: 6
+      medium: 8
+      large: 10
+    ram_basis: "estimate from mod count"
+    summary: "RLCraft is a hardcore survival RPG pack for Minecraft 1.12.2 and the most downloaded modpack of this set. It adds realistic survival (thirst, temperature, body-part damage), much tougher mobs and dragons, RPG skill levels, and lots of dungeons and structures to explore."
+    server_notes:
+      - note: "Set these in server.properties: enable-command-block=true (otherwise villagers in generated structures are missing), allow-flight=true (flying mounts and the fairy ring get players kicked otherwise), difficulty=3 and max-tick-time=-1 (large structures take a while to generate)."
+        source: "https://www.curseforge.com/minecraft/modpacks/rlcraft/files/4612990"
+      - note: "The author recommends view-distance=10, and lowering to 8 or 6 (not below 6) if many players cause lag."
+        source: "https://www.curseforge.com/minecraft/modpacks/rlcraft/files/4612990"
+      - note: "Pregenerate the world if you plan on more than 10 players. The author's example uses the Chunk Pregenerator mod: /pregen utils setPriority pregenerator, /pregen timepertick 250, /pregen gen startradius square 0 0 b10000."
+        source: "https://www.curseforge.com/minecraft/modpacks/rlcraft/files/4612990"
+      - note: "On very large, long-running servers, delete Village.dat in the world folder now and then; the author warns it can grow large enough to cause lag spikes and timeouts."
+        source: "https://www.curseforge.com/minecraft/modpacks/rlcraft/files/4612990"
+      - note: "Use Forge 14.23.5.2860 or newer (the Log4j fix). Do not add VanillaFix or BetterFPS, which the author says are incompatible. With SpongeForge, disable 'Entity Tracker Desync' and 'Outdated Chunk Data' in rlmixins.cfg."
+        source: "https://www.curseforge.com/minecraft/modpacks/rlcraft"
+    faq:
+      - question: "How much RAM does an RLCraft server need?"
+        answer: "The author only gives a client figure (allocate 3 to 4 GB instead of the default 1 GB). For a server with about 180 mods we recommend 6 GB for 1-5 players, 8 GB for 6-15 and 10 GB for 16-30."
+      - question: "Why are villages empty on my RLCraft server?"
+        answer: "Set enable-command-block=true in server.properties. The RLCraft author says structures will not generate correctly and will be missing villagers without it."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/rlcraft"
+      - "https://www.curseforge.com/minecraft/modpacks/rlcraft"
+      - "https://www.curseforge.com/api/v1/mods/285109/files/4612979/additional-files"
+      - "https://mediafilez.forgecdn.net/files/4612/990/RLCraft%20Server%20Pack%201.12.2%20-%20Release%20v2.9.3.zip"

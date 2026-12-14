@@ -1,0 +1,133 @@
+---
+layout: default
+---
+{% comment %}
+Modpack server hosting page. Pack facts come from _data/modpacks.yml (matched by page.pack),
+host prices from _data/host_plans.yml. Each host row shows the smallest verified plan with
+at least the RAM this pack needs, so the numbers differ per pack even when the order doesn't.
+{% endcomment %}
+{% assign pack = site.data.modpacks.packs | where: "slug", page.pack | first %}
+{% assign pname = pack.display_name | default: pack.name %}
+{% assign plans = site.data.host_plans %}
+{% assign need = pack.ram_recommended.medium %}
+{% assign need_large = pack.ram_recommended.large %}
+
+<article class="review modpack-page">
+  <header class="review-header review-header--guide">
+    <span class="eyebrow">Modpack hosting &middot; {{ pack.minecraft_version }} &middot; {{ pack.loader }}</span>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.description }}</p>
+    <p class="meta">
+      By <a href="{{ site.author.url | relative_url }}" rel="author">{{ site.author.name }}</a>
+      {% if page.last_updated %} &middot; Last updated <time datetime="{{ page.last_updated }}">{{ page.last_updated }}</time>{% endif %}
+    </p>
+  </header>
+
+  <div class="article-body">
+    <p><strong>The short answer:</strong> to run {{ pname }} for 6-15 players, plan on <strong>{{ need }} GB of RAM</strong>{% if pack.ram_basis == "pack author" %} (based on the pack author's guidance){% endif %}. Among the hosts we review, that costs from
+    {% assign cheapest = "" %}{% assign cheapest_host = "" %}
+    {% for slug in plans.order %}{% assign h = plans.hosts[slug] %}{% assign pick = "" %}{% for p in h.plans %}{% if pick == "" and p.ram >= need %}{% assign pick = p %}{% endif %}{% endfor %}{% if pick != "" %}{% assign v = pick.usd | plus: 0 %}{% if cheapest == "" or v < cheapest %}{% assign cheapest = v %}{% assign cheapest_host = slug %}{% assign cheapest_usd = pick.usd %}{% endif %}{% endif %}{% endfor %}
+    {% assign ch = site.reviews | where: "slug", cheapest_host | first %}
+    <strong>${{ cheapest_usd }}/mo</strong> at <a href="{{ ch.url | relative_url }}">{{ ch.provider_name }}</a>. {{ pack.summary }}</p>
+
+    <h2>{{ pname }} at a glance</h2>
+    <table class="pack-facts">
+      <tbody>
+        <tr><th scope="row">Minecraft version</th><td>{{ pack.minecraft_version }}</td></tr>
+        <tr><th scope="row">Mod loader</th><td>{{ pack.loader }}</td></tr>
+        {% if pack.mod_count.approx %}<tr><th scope="row">Mods</th><td>About {{ pack.mod_count.approx }}</td></tr>{% endif %}
+        {% if pack.java_version %}<tr><th scope="row">Java for the server</th><td>{{ pack.java_version | split: " (" | first }}</td></tr>{% endif %}
+        {% if pack.latest_version %}<tr><th scope="row">Latest pack version</th><td>{{ pack.latest_version }}</td></tr>{% endif %}
+        <tr><th scope="row">Official server pack</th><td>{% if pack.server_pack.available == true %}Yes: <a href="{{ pack.server_pack.url }}" rel="nofollow noopener" target="_blank">{{ pack.server_pack.file }}</a>{% elsif pack.server_pack.available == "partial" %}Partly: <a href="{{ pack.server_pack.url }}" rel="nofollow noopener" target="_blank">{{ pack.server_pack.file }}</a> (see setup notes){% else %}Not published{% endif %}</td></tr>
+        {% if pack.downloads.count %}<tr><th scope="row">CurseForge downloads</th><td>{{ pack.downloads.count | divided_by: 1000000.0 | round: 1 }} million (as of {{ pack.downloads.seen }})</td></tr>{% endif %}
+      </tbody>
+    </table>
+
+    <h2>How much RAM {{ pname }} needs on a server</h2>
+    <table>
+      <thead><tr><th>Players</th><th>Recommended RAM</th></tr></thead>
+      <tbody>
+        <tr><td>1-5 players</td><td>{{ pack.ram_recommended.small }} GB</td></tr>
+        <tr><td>6-15 players</td><td>{{ pack.ram_recommended.medium }} GB</td></tr>
+        <tr><td>16-30 players</td><td>{{ pack.ram_recommended.large }} GB</td></tr>
+      </tbody>
+    </table>
+    <p>{% if pack.ram_basis contains "pack author" %}Based on the pack author's published guidance{% if pack.ram_official.quote %}: "{{ pack.ram_official.quote }}"{% endif %}{% unless pack.ram_basis == "pack author" %} We scaled it up for larger groups from the pack's mod count.{% endunless %}{% else %}The pack author doesn't publish a server RAM figure, so these are our estimates from its mod count (about {{ pack.mod_count.approx }} mods), using the same logic as our <a href="/guides/minecraft-server-ram/">RAM guide</a>.{% if pack.ram_official.quote %} For reference, the official server pack ships with a default of <code>{{ pack.ram_official.quote }}</code>, which is a starting point rather than a recommendation.{% endif %}{% endif %} CPU matters as much as RAM: Minecraft's main tick loop runs on one core, so a host's per-core speed decides how smoothly a heavy pack runs.</p>
+
+    <h2>Best hosts for {{ pname }}</h2>
+    <p>Hosts are ordered by our overall review rating. The price column is each host's smallest plan with at least {{ need }} GB (for 6-15 players) and at least {{ need_large }} GB (for 16-30 players), at its regular monthly price{% if plans.checked %}, checked {{ plans.checked }}{% endif %}.</p>
+    <div class="table-scroll">
+    <table class="pack-hosts">
+      <thead><tr><th>#</th><th>Host</th><th>{{ need }} GB+ plan</th><th>{{ need_large }} GB+ plan</th><th>Modpack installer</th></tr></thead>
+      <tbody>
+      {% for slug in plans.order %}
+        {% assign h = plans.hosts[slug] %}
+        {% assign r = site.reviews | where: "slug", slug | first %}
+        {% assign pick = "" %}{% for p in h.plans %}{% if pick == "" and p.ram >= need %}{% assign pick = p %}{% endif %}{% endfor %}
+        {% assign pick_l = "" %}{% for p in h.plans %}{% if pick_l == "" and p.ram >= need_large %}{% assign pick_l = p %}{% endif %}{% endfor %}
+        <tr>
+          <td>{{ forloop.index }}</td>
+          <td><a href="{{ r.url | relative_url }}"><strong>{{ r.provider_name }}</strong></a> <span class="rating-chip">★ {{ r.rating }}</span></td>
+          <td>{% if pick != "" %}${{ pick.usd }}/mo <span class="plan-size">({% if pick.name %}{{ pick.name }}{% unless pick.name contains "GB" %}, {{ pick.ram }} GB{% endunless %}{% else %}{{ pick.ram }} GB{% endif %})</span>{% if pick.promo_usd %}<span class="promo-price">${{ pick.promo_usd }}/mo with {{ h.promo_code }}</span>{% endif %}{% else %}No verified plan this large{% endif %}</td>
+          <td>{% if pick_l != "" %}${{ pick_l.usd }}/mo <span class="plan-size">({% if pick_l.name %}{{ pick_l.name }}{% unless pick_l.name contains "GB" %}, {{ pick_l.ram }} GB{% endunless %}{% else %}{{ pick_l.ram }} GB{% endif %})</span>{% if pick_l.promo_usd %}<span class="promo-price">${{ pick_l.promo_usd }}/mo with {{ h.promo_code }}</span>{% endif %}{% else %}No verified plan this large{% endif %}</td>
+          <td>{{ h.installer_short }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="table-note">Notes:&#32;{% for slug in plans.order %}{% assign h = plans.hosts[slug] %}{% assign r = site.reviews | where: "slug", slug | first %}<strong>{{ r.provider_name }}</strong>: {{ h.note }}.&#32;{% endfor %}Every installer listed supports CurseForge packs, but libraries change, so confirm {{ pname }} is listed (or upload the server pack yourself) before you buy. Each host's refund window is in its review.</p>
+
+    <h2>Setting up a server for {{ pname }}</h2>
+    {% if pack.server_pack.notes %}<p><strong>Server pack:</strong> {{ pack.server_pack.notes }}</p>{% endif %}
+    <ul>
+      {% for n in pack.server_notes %}<li>{{ n.note }}{% if n.source %} <a class="source-link" href="{{ n.source }}" rel="nofollow noopener" target="_blank">Source</a>{% endif %}</li>{% endfor %}
+    </ul>
+    <p>Moving an existing world? Our <a href="/guides/move-minecraft-server-to-new-host/">server migration guide</a> covers copying the world, matching versions, and cutting players over. Lag after launch? See <a href="/guides/why-is-my-minecraft-server-lagging/">why your server is lagging</a>.</p>
+
+    {% if pack.faq and pack.faq.size > 0 %}
+    <h2>{{ pname }} server FAQ</h2>
+    {% for item in pack.faq %}
+    <h3>{{ item.question }}</h3>
+    <p>{{ item.answer }}</p>
+    {% endfor %}
+    {% endif %}
+
+    {% assign others = site.modpacks | where_exp: "m", "m.pack != page.pack" %}
+    {% if others.size > 0 %}
+    <h2>Other modpack hosting guides</h2>
+    <ul>
+      {% for m in others %}<li><a href="{{ m.url | relative_url }}">{{ m.title | split: " Server Hosting" | first }} server hosting</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if pack.sources and pack.sources.size > 0 %}
+    <p class="sources"><strong>Sources:</strong> {% for s in pack.sources %}<a href="{{ s }}" rel="nofollow noopener" target="_blank">{{ s | remove: "https://" | remove: "http://" | truncate: 60 }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
+    {% endif %}
+  </div>
+</article>
+
+<aside class="related-reviews">
+  <h2>Reviews referenced on this page</h2>
+  <ul>
+    {% for slug in plans.order %}{% assign r = site.reviews | where: "slug", slug | first %}
+    <li><a href="{{ r.url | relative_url }}">{{ r.provider_name }} review &middot; ★ {{ r.rating }} / 10</a></li>
+    {% endfor %}
+  </ul>
+  <p><a href="{{ '/modpack-server-hosting/' | relative_url }}">&larr; All modpack hosting guides</a> &middot; <a href="{{ '/best-minecraft-server-hosting/' | relative_url }}">Full comparison table</a></p>
+</aside>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "datePublished": "{{ page.date | date: '%Y-%m-%d' }}",
+  "dateModified": "{{ page.last_updated | default: page.date | date: '%Y-%m-%d' }}",
+  "about": { "@type": "VideoGame", "name": {{ pack.name | append: " (Minecraft modpack)" | jsonify }} },
+  "author": { "@type": "Person", "name": {{ site.author.name | default: "Wild Nature" | jsonify }}, "url": "{{ site.url }}{{ site.author.url | default: '/about/' }}" },
+  "publisher": { "@type": "Organization", "name": {{ site.publisher | default: site.title | jsonify }}, "url": "{{ site.url }}", "logo": { "@type": "ImageObject", "url": "{{ '/assets/img/logo.jpg' | absolute_url }}" } },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ page.url | absolute_url }}" }
+}
+</script>

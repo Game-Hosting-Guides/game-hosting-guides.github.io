@@ -1,0 +1,99 @@
+# Verified list prices (USD/month) used by the modpack hosting pages.
+# Checked on each host's own site in December 2026; promo_usd = price with the host's current for-life promo code.
+# Update this file when prices change; the pack pages recalculate automatically.
+checked: "2026-12-14"
+order: [serverprism, cloudnord, nodecraft, apex-hosting, bisecthosting]
+hosts:
+  serverprism:
+    installer_short: "CurseForge, Modrinth, FTB, Technic + more"
+    note: "Flat per-GB pricing, 1 vCPU per 2 GB"
+    installer: "One-click CurseForge, Modrinth, FTB, Technic, ATLauncher and VoidsWrath installs"
+    promo_code: "HOLIDAY15"
+    plans:
+      - {ram: 2, usd: "6.58", promo_usd: "5.59"}
+      - {ram: 4, usd: "13.16", promo_usd: "11.19"}
+      - {ram: 6, usd: "19.74", promo_usd: "16.78"}
+      - {ram: 8, usd: "26.32", promo_usd: "22.37"}
+      - {ram: 10, usd: "32.90", promo_usd: "27.97"}
+      - {ram: 12, usd: "39.48", promo_usd: "33.56"}
+      - {ram: 14, usd: "46.06", promo_usd: "39.15"}
+      - {ram: 16, usd: "52.64", promo_usd: "44.74"}
+      - {ram: 20, usd: "65.80", promo_usd: "55.93"}
+      - {ram: 24, usd: "78.96", promo_usd: "67.12"}
+      - {ram: 32, usd: "105.28", promo_usd: "89.49"}
+      - {ram: 48, usd: "157.92", promo_usd: "134.23"}
+      - {ram: 64, usd: "210.56", promo_usd: "178.98"}
+  cloudnord:
+    installer_short: "CurseForge, Modrinth, FTB, Technic + more"
+    note: "Four fixed plans"
+    installer: "One-click CurseForge, Modrinth, FTB, Technic, ATLauncher and VoidsWrath installs"
+    promo_code: "XMAS25"
+    plans:
+      - {ram: 4, usd: "5.19", promo_usd: "3.89", name: "Friends"}
+      - {ram: 8, usd: "10.39", promo_usd: "7.79", name: "Community"}
+      - {ram: 16, usd: "19.99", promo_usd: "14.99", name: "Pro"}
+      - {ram: 32, usd: "37.32", promo_usd: "27.99", name: "Network"}
+  nodecraft:
+    installer_short: "CurseForge, FTB, ATLauncher, Technic"
+    note: "Lite line, 1 GB steps (Pro line costs more)"
+    installer: "One-click installer covering hundreds of CurseForge, FTB, ATLauncher and Technic packs"
+    plans:
+      - {ram: 2, usd: "5.96"}
+      - {ram: 3, usd: "8.94"}
+      - {ram: 4, usd: "11.92"}
+      - {ram: 5, usd: "14.90"}
+      - {ram: 6, usd: "17.88"}
+      - {ram: 7, usd: "20.86"}
+      - {ram: 8, usd: "23.84"}
+      - {ram: 9, usd: "26.82"}
+      - {ram: 10, usd: "29.80"}
+      - {ram: 11, usd: "32.78"}
+      - {ram: 12, usd: "35.76"}
+      - {ram: 13, usd: "38.74"}
+      - {ram: 14, usd: "41.72"}
+      - {ram: 15, usd: "44.70"}
+      - {ram: 16, usd: "47.68"}
+      - {ram: 17, usd: "50.66"}
+      - {ram: 18, usd: "53.64"}
+      - {ram: 19, usd: "56.62"}
+      - {ram: 20, usd: "59.60"}
+      - {ram: 21, usd: "62.58"}
+      - {ram: 22, usd: "65.56"}
+      - {ram: 23, usd: "68.54"}
+      - {ram: 24, usd: "71.52"}
+      - {ram: 25, usd: "74.50"}
+      - {ram: 26, usd: "77.48"}
+      - {ram: 27, usd: "80.46"}
+      - {ram: 28, usd: "83.44"}
+      - {ram: 29, usd: "86.42"}
+      - {ram: 30, usd: "89.40"}
+      - {ram: 31, usd: "92.38"}
+      - {ram: 32, usd: "95.36"}
+  apex-hosting:
+    installer_short: "One-click modpacks"
+    note: "Fixed 4, 6 and 8 GB plans plus the 16 GB EX tier; other sizes use a custom builder we haven't verified"
+    installer: "One-click modpack installs"
+    plans:
+      - {ram: 4, usd: "14.99"}
+      - {ram: 6, usd: "22.49"}
+      - {ram: 8, usd: "27.99"}
+      - {ram: 16, usd: "71.99", name: "EX 16 GB"}
+  bisecthosting:
+    installer_short: "One-click modpack library"
+    note: "Single BisectOne plan, about $3 per GB"
+    installer: "One-click installs from a very large modpack library"
+    plans:
+      - {ram: 2, usd: "5.99"}
+      - {ram: 3, usd: "8.99"}
+      - {ram: 4, usd: "11.99"}
+      - {ram: 5, usd: "14.99"}
+      - {ram: 6, usd: "17.99"}
+      - {ram: 8, usd: "23.99"}
+      - {ram: 10, usd: "29.99"}
+      - {ram: 12, usd: "35.99"}
+      - {ram: 14, usd: "41.99"}
+      - {ram: 16, usd: "47.99"}
+      - {ram: 20, usd: "59.99"}
+      - {ram: 24, usd: "71.99"}
+      - {ram: 32, usd: "95.99"}
+      - {ram: 48, usd: "143.99"}
