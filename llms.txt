@@ -1,13 +1,13 @@
 # Game Hosting Guides
 
-> Independent reviews and comparisons of Minecraft and game server hosting providers. We test hosts in real-world conditions and publish results as long-form written reviews and YouTube videos.
+> Independent reviews and comparisons of Minecraft and game server hosting providers. Reviews are based on each provider's published specs, pricing, terms and documentation, with hands-on testing where noted (for example our 5-host test video), published as long-form written reviews and YouTube videos.
 
 ## Reviews
 
 - [Best Minecraft Server Hosting 2027: comparison](https://gamehostingguides.com/best-minecraft-server-hosting/): Side-by-side comparison of 9 providers with disclosed hardware specs, pricing, and datacenter locations.
 - [Apex Hosting review](https://gamehostingguides.com/reviews/apex-hosting/): Polished, well-supported Minecraft host with 18 datacenter locations and one-click modpacks.
 - [BisectHosting review](https://gamehostingguides.com/reviews/bisecthosting/): 2,300+ modpack library and 21 global datacenters; now a single BisectOne plan from $5.99/mo for 2 GB.
-- [CloudNord review](https://gamehostingguides.com/reviews/cloudnord/): EU-native hosting with publicly disclosed Ryzen 7 7700 / i9-11900K hardware.
+- [CloudNord review](https://gamehostingguides.com/reviews/cloudnord/): EU-native hosting across 19 locations with publicly disclosed CPUs (Ryzen 9 7900/7950X and EPYC 4545P on the newest nodes; Ryzen 5 5600X and Intel Xeon E-series on older ones).
 - [Hostinger review](https://gamehostingguides.com/reviews/hostinger/): VPS-based Minecraft hosting with AMD EPYC and KVM virtualization.
 - [MCProHosting review](https://gamehostingguides.com/reviews/mcprohosting/): Legacy creator-partnered host, now operating under Apex Hosting after Nitrado acquisition.
 - [Nodecraft review](https://gamehostingguides.com/reviews/nodecraft/): Polished NodePanel with one-click swap between 59+ games on the same server.
@@ -28,6 +28,17 @@
 - [How to move a Minecraft server to a new host](https://gamehostingguides.com/guides/move-minecraft-server-to-new-host/): Stop the server cleanly, copy the whole server directory over SFTP, match Minecraft/server-software versions, keep online-mode unchanged (player data is keyed by UUID), test before cutting DNS over, and keep the old host until verified.
 - [Apex Hosting vs Shockbyte](https://gamehostingguides.com/guides/apex-hosting-vs-shockbyte/): Head-to-head on price, disclosed hardware, panel, and support to pick between two of the most popular budget Minecraft hosts.
 
+## Modpack hosting
+
+- [Modpack server hosting](https://gamehostingguides.com/modpack-server-hosting/): Server requirements (RAM, Java, loader) for popular CurseForge modpacks and what each reviewed host charges at the RAM each pack needs.
+- [All the Mods 10 (ATM10) server hosting](https://gamehostingguides.com/modpack-server-hosting/atm10/): All the Mods 10 (ATM10) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Create: Astral server hosting](https://gamehostingguides.com/modpack-server-hosting/create-astral/): Create: Astral needs about 8 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Prominence II server hosting](https://gamehostingguides.com/modpack-server-hosting/prominence-2/): Prominence II needs about 19 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Better MC (BMC4) server hosting](https://gamehostingguides.com/modpack-server-hosting/better-mc-bmc4/): Better MC (BMC4) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Pixelmon server hosting](https://gamehostingguides.com/modpack-server-hosting/pixelmon/): Pixelmon needs about 6 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [RLCraft server hosting](https://gamehostingguides.com/modpack-server-hosting/rlcraft/): RLCraft needs about 8 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Top 5 Minecraft Host 2027 award](https://gamehostingguides.com/awards/): Awarded to the five highest-rated hosts in our comparison; never sold.
+
 ## Videos
 
 - [@GameHostingGuides on YouTube](https://www.youtube.com/@GameHostingGuides): Real-world hosting tests, comparisons, and server tips.
@@ -36,5 +47,5 @@
 
 ## About
 
-- [Methodology](https://gamehostingguides.com/about/): How we test, score, and disclose affiliate relationships.
+- [Methodology](https://gamehostingguides.com/about/): How we research, score, and disclose affiliate relationships.
 - [Source on GitHub](https://github.com/Game-Hosting-Guides/game-hosting-guides.github.io): Site is open-source; every review file is editable and version-controlled.

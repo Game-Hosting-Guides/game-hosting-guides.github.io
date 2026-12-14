@@ -7,7 +7,7 @@ permalink: /about/
 
 # About Game Hosting Guides
 
-Game Hosting Guides publishes independent, in-depth reviews of Minecraft and game server hosting providers. Every review is written after hands-on research into the provider's plans, infrastructure, support quality, and real-world performance.
+Game Hosting Guides publishes independent, in-depth reviews of Minecraft and game server hosting providers. Every review is based on the provider's published specs, pricing, terms and documentation, plus third-party sources, covering plans, infrastructure, and support quality, with hands-on testing where noted (for example our [5-host test video](/videos/eqa8aq2anne/)).
 
 ## The editor
 

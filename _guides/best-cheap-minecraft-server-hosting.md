@@ -10,7 +10,7 @@ reading_time: 8
 related_reviews: [serverprism, cloudnord, shockbyte, bisecthosting, apex-hosting, server-pro]
 faq:
   - question: "What's the absolute minimum I should pay for a Minecraft server in 2027?"
-    answer: "Around $2.50-$7/mo gets you a credible 1-4 GB plan, but only ServerPrism and CloudNord publish exactly what CPU you'll land on at the budget end. Below $2.50 is either a free tier, a misleading promo rate that resets, or a host you shouldn't trust."
+    answer: "Around $2.50-$7/mo gets you a credible 1-4 GB plan, but ServerPrism and CloudNord are among the most open about the hardware you'll land on at the budget end. Below $2.50 is either a free tier, a misleading promo rate that resets, or a host you shouldn't trust."
   - question: "Can I run a modpack on a $3/mo plan?"
     answer: "Realistically, no. Even lite modpacks want 4 GB and a fast core. The 1-2 GB plans here can launch small Fabric packs, but TPS will be miserable. Budget $10-15/mo for real modded play."
   - question: "Why does CPU disclosure matter so much at the budget end?"
@@ -31,8 +31,8 @@ We've reviewed all six providers below. This ranking is specifically about **dis
 
 | Rank | Provider | From | RAM | CPU disclosed? | Locations | Our rating |
 |---|---|---|---|---|---|---|
-| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | 2 GB | Yes (Ryzen 9 + DDR5 ECC) | NA/EU/Asia/AU | 7 / 10 |
-| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | 4 GB | Yes (Ryzen 7 7700 / i9-11900K) | EU + global | 8 / 10 |
+| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | 2 GB | Partly (Ryzen/EPYC/Intel Core families; DDR5/DDR4, ECC where supported) | UK/FI/US/CA/SG/IN | 7 / 10 |
+| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | 4 GB | Yes (Ryzen 9 7900/7950X, EPYC 4545P; older Ryzen 5 5600X / Xeon E) | 19 | 8 / 10 |
 | 3 | [BisectHosting](/reviews/bisecthosting/) | $5.99/mo | 2 GB | No | 21 | 8 / 10 |
 | 4 | [Shockbyte](/reviews/shockbyte/) | $2.50/mo | 1 GB | Yes (node varies) | 8 | 7 / 10 |
 | 5 | [Apex Hosting](/reviews/apex-hosting/) | $4.49/mo | 1 GB | No (base tier) | 18 | 8.2 / 10 |
@@ -46,7 +46,7 @@ We also weighted RAM at headline price, datacenter coverage, modpack/plugin supp
 
 ## 1. ServerPrism
 
-[ServerPrism](/reviews/serverprism/) takes the top slot because it offers **the best disclosed hardware in this price band, full stop**: 2 GB at $6.58/mo ($4.61/mo billed yearly, or $3.92 with HOLIDAY15) on **Ryzen 9-series CPUs with DDR5 ECC memory and PCIe Gen4 NVMe storage**. ECC RAM at a budget tier is genuinely unusual: fewer memory-corruption-related crashes on long-running worlds. Combined with a current-gen Ryzen 9, this is the kind of stack we'd expect at twice the price.
+[ServerPrism](/reviews/serverprism/) takes the top slot because it offers **some of the best-documented hardware in this price band**: 2 GB at $6.58/mo ($4.61/mo billed yearly, or $3.92 with HOLIDAY15) on **AMD Ryzen, AMD EPYC and Intel Core processors, DDR5 on the newest machines and DDR4 on the rest, with ECC where the platform supports it, and NVMe SSD storage**. ECC RAM at a budget tier is genuinely unusual: fewer memory-corruption-related crashes on long-running worlds. On the newest DDR5 machines, this is the kind of stack we'd expect at twice the price.
 
 The second reason: **you can split one plan across multiple servers, proxies, and bots**. Unique at this tier. If you start with survival and later add a Velocity proxy, lobby, or Discord bot, you carve up the resources you already have rather than buying a second plan.
 
@@ -54,21 +54,21 @@ Honest tradeoffs: ServerPrism is genuinely smaller than BisectHosting or Apex. T
 
 **Best for:** anyone who wants the most defensible hardware at this price, plus flexibility to grow into a small network.
 
-**Watch out for:** smaller modpack catalogue than BisectHosting.
+**Watch out for:** smaller modpack catalogue than BisectHosting; CPU families are published, but not the exact chip you'll land on.
 
 [Read the full ServerPrism review →](/reviews/serverprism/)
 
 ## 2. CloudNord
 
-[CloudNord](/reviews/cloudnord/) comes second because they tell you exactly what CPU you're paying for: **Ryzen 7 7700 boosting to 4.9 GHz, or Intel i9-11900K, depending on node**. At $5.19/mo for 4 GB ($3.89 with the current promo) this is the best disclosed clock speed in the guide, and clock speed is what Minecraft actually wants. The server JAR's main tick loop is single-threaded; a 4.9 GHz Ryzen 7 beats an undisclosed shared core every time, regardless of core count.
+[CloudNord](/reviews/cloudnord/) comes second because they tell you exactly what CPUs they run: **Ryzen 9 7900 and 7950X or EPYC 4545P on the newest nodes, Ryzen 5 5600X or Intel Xeon E-series on older ones**. At $5.19/mo for 4 GB ($3.89 with the current promo) that is named, high-clock silicon on the newest nodes, and clock speed is what Minecraft actually wants. The server JAR's main tick loop is single-threaded; a named high-clock Ryzen beats an undisclosed shared core every time, regardless of core count.
 
-CloudNord is **EU-native with global secondary coverage**, run from the UK. For European players this is a real edge: lowest latency on this list and a customised Pterodactyl panel that's genuinely pleasant. They also offer à la carte resource scaling, so you can add RAM without jumping a whole tier.
+CloudNord is **EU-native, run from the UK, with 19 locations across Europe, North America, Asia-Pacific and South America**. For European players this is a real edge: lowest latency on this list and a customised Pterodactyl panel that's genuinely pleasant. Their four fixed plans are priced the same in every location, with a +2 GB RAM add-on if you need a little more headroom.
 
-Honest tradeoffs: if your players are scattered across North America and Asia, the EU-first footprint hurts non-European latency. CloudNord's refund window is **3 days**. Verify performance fast. And the 8/10 is for the overall product; at the entry tier you're trading BisectHosting's RAM-per-dollar lead for CloudNord's CPU disclosure.
+Honest tradeoffs: CloudNord is EU-first by design, so if your players are scattered across North America and Asia, check which location (and which CPU generation) sits nearest them. CloudNord's refund window is **3 days**. Verify performance fast. And the 8/10 is for the overall product; at the entry tier you're trading BisectHosting's RAM-per-dollar lead for CloudNord's CPU disclosure.
 
 **Best for:** European-based servers where single-thread CPU clock is the bottleneck (modded, heavy redstone, large worlds).
 
-**Watch out for:** non-European players will eat latency; the 3-day refund window is shorter than industry norm.
+**Watch out for:** which CPU you get depends on the location, with older nodes on Ryzen 5 5600X or Xeon E-series; the 3-day refund window is shorter than industry norm.
 
 [Read the full CloudNord review →](/reviews/cloudnord/)
 
@@ -90,7 +90,7 @@ The other reason they drop in *this* ranking is hardware transparency. BisectOne
 
 [Shockbyte](/reviews/shockbyte/) is the cheapest credible host at **$2.50/mo**, and credit where it's due: they **do disclose their CPU lineup**: Ryzen 9 7950X, EPYC 4465P, EPYC 4244P, or Xeon E-2276G depending on node. That's more disclosure than BisectHosting or Apex offer at the budget tier.
 
-The reasons Shockbyte drops to #4: **you only get 1 GB at the entry price** (realistically 3–5 vanilla players before TPS wobbles), and **you don't pick which CPU node you land on**. Disclosure is partial when the spread runs from a flagship Ryzen 9 7950X down to a Xeon E-2276G, better than BisectHosting's mystery box, worse than ServerPrism's "always Ryzen 9" guarantee.
+The reasons Shockbyte drops to #4: **you only get 1 GB at the entry price** (realistically 3–5 vanilla players before TPS wobbles), and **you don't pick which CPU node you land on**. Disclosure is partial when the spread runs from a flagship Ryzen 9 7950X down to a Xeon E-2276G, better than BisectHosting's mystery box, and more specific than ServerPrism's family-level disclosure, though neither host lets you pick the chip.
 
 The 8-datacenter footprint covers the major regions plus Singapore and Sydney, which is genuinely unusual at $2.50.
 
@@ -106,7 +106,7 @@ The 8-datacenter footprint covers the major regions plus Singapore and Sydney, w
 
 Why include them? **18 datacenter locations** (the widest in this guide, including unusual ones like Tel Aviv, Moscow, Istanbul, and São Paulo), and a custom Multicraft panel with one-click modpack installs that consistently works. If your players are in a region nobody else covers, Apex may be the only credible option.
 
-But for a guide ranked on disclosure, Apex falls to #5. Paying $4.49 for undisclosed hardware when ServerPrism gives you disclosed Ryzen 9 + DDR5 ECC for $6.58 ($4.61 on yearly billing) is hard to defend on hardware grounds. You're paying for the brand, the location footprint, and the panel polish.
+But for a guide ranked on disclosure, Apex falls to #5. Paying $4.49 for undisclosed hardware when ServerPrism discloses its CPU families and DDR5/DDR4 memory with ECC where supported for $6.58 ($4.61 on yearly billing) is hard to defend on hardware grounds. You're paying for the brand, the location footprint, and the panel polish.
 
 **Best for:** players in odd geographic regions (Latin America, Middle East, Eastern Europe) where Apex is the only credible host with local nodes.
 
@@ -131,7 +131,7 @@ To their credit, **they're upfront about the tradeoffs**. The free tier has an h
 - **Paying 3 years upfront for a "60% lifetime discount."** You won't be on the same plan in 6 months. The "discount" locks you out of upgrading without losing the prepayment.
 - **Not reading the refund window.** Most offer 72 hours; CloudNord offers 3 days. Several void the refund the moment you submit a support ticket. Read the ToS before paying.
 - **Trusting "unlimited slots" claims.** Slots are limited by RAM. A 1 GB plan handles 3–5 vanilla players before TPS dies, "unlimited" or not.
-- **Ignoring the CPU spec (or its absence).** Minecraft's tick loop is single-threaded; clock speed matters more than core count. At the budget end, only ServerPrism and CloudNord guarantee what you're getting.
+- **Ignoring the CPU spec (or its absence).** Minecraft's tick loop is single-threaded; clock speed matters more than core count. At the budget end, ServerPrism and CloudNord are among the few that publish their hardware lineup.
 - **Buying the cheapest plan for a modpack server.** A 1 GB plan cannot run a modern modpack. Budget $10–15/mo or play vanilla.
 
 ## When NOT to go cheap
@@ -145,7 +145,7 @@ To their credit, **they're upfront about the tradeoffs**. The free tier has an h
 
 ### What's the absolute minimum I should pay for a Minecraft server in 2027?
 
-Around $2.50–$7/mo gets you a credible 1–4 GB plan, but only ServerPrism and CloudNord publish exactly what CPU you'll land on at the budget end. Below $2.50 is either a free tier, a misleading promo rate that resets, or a host you shouldn't trust.
+Around $2.50–$7/mo gets you a credible 1–4 GB plan, but ServerPrism and CloudNord are among the most open about the hardware you'll land on at the budget end. Below $2.50 is either a free tier, a misleading promo rate that resets, or a host you shouldn't trust.
 
 ### Can I run a modpack on a $3/mo plan?
 

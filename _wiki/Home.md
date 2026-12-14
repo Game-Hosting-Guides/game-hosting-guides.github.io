@@ -5,7 +5,7 @@ Supplementary reference material for [Game Hosting Guides](https://gamehostinggu
 ## Pages
 
 - **[Glossary](./Glossary)**: A-Z reference for Minecraft hosting terms. CPU, RAM allocation, TPS, NVMe, control panels, Forge vs Fabric, proxy vs backend, defined in plain English from a hosting perspective.
-- **[Methodology](./Methodology)**: Exactly how we test, score, and rank providers. Disclosed criteria, weighting, what we count as a "fact" vs an opinion, and our affiliate policy.
+- **[Methodology](./Methodology)**: Exactly how we research, score, and rank providers. Disclosed criteria, weighting, what we count as a "fact" vs an opinion, and our affiliate policy.
 
 ## What this wiki is for
 

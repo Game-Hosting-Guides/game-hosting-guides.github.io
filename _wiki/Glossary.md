@@ -39,7 +39,7 @@ A guarantee that a specific physical CPU core is reserved for your server only, 
 
 ## ECC RAM
 
-Error-correcting memory that detects and corrects single-bit memory errors automatically. Rare at budget Minecraft hosting prices because it costs more than consumer-grade RAM. Useful for modpack servers that have known memory-corruption-sensitive issues. [ServerPrism](https://gamehostingguides.com/reviews/serverprism/) is the only host we've reviewed at sub-$5/mo entry pricing that uses ECC RAM by default.
+Error-correcting memory that detects and corrects single-bit memory errors automatically. Rare at budget Minecraft hosting prices because it costs more than consumer-grade RAM. Useful for modpack servers that have known memory-corruption-sensitive issues. [ServerPrism](https://gamehostingguides.com/reviews/serverprism/) is the only host we've reviewed at sub-$5/mo entry pricing that uses ECC RAM where the platform supports it.
 
 ## Forge
 
@@ -63,7 +63,7 @@ A bundled collection of mods (sometimes 50-500+) distributed as a single install
 
 ## NVMe
 
-A storage protocol that runs over PCIe, dramatically faster than SATA SSDs. Modern Minecraft hosts should all be using NVMe for chunk loading and world saves. SATA SSD is acceptable for vanilla; NVMe matters more for modded servers and large worlds. PCIe Gen4 NVMe (used by [ServerPrism](https://gamehostingguides.com/reviews/serverprism/) and others) is the current state of the art.
+A storage protocol that runs over PCIe, dramatically faster than SATA SSDs. Modern Minecraft hosts should all be using NVMe for chunk loading and world saves. SATA SSD is acceptable for vanilla; NVMe matters more for modded servers and large worlds. PCIe Gen4 NVMe is the current state of the art; not every host states its NVMe generation.
 
 ## Paper
 

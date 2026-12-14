@@ -1,20 +1,20 @@
 ---
 title: "ServerPrism Review (2027): Split-Plan Minecraft Hosting from $6.58/mo"
-description: "ServerPrism is our highest-rated Minecraft host: disclosed Ryzen 9-series CPUs, DDR5 ECC 5600 MHz RAM, and PCIe Gen4 NVMe from $6.58/mo (€5.78). Rated 9.0/10."
+description: "ServerPrism is our highest-rated Minecraft host: one plan split across many servers, AMD Ryzen, AMD EPYC and Intel Core hardware on NVMe SSDs, from $6.58/mo (€5.78). Rated 9.0/10."
 provider_name: "ServerPrism"
 provider_url: "https://serverprism.com"
 slug: serverprism
 rating: 9.0
 date: 2026-05-24
 last_updated: 2026-12-14
-locations: ["Europe", "North America", "Asia", "Australia"]
+locations: ["United Kingdom", "Finland (Helsinki)", "US East", "US Central", "US West", "Canada", "Singapore", "India (Mumbai)"]
 starting_price_usd: 6.58
 promo_price_usd: 5.59
 promo_code: "HOLIDAY15"
 promo_note: "15% off for life on new servers (holiday sale, December 2026)"
 starting_ram_gb: 2
-cpu: "AMD Ryzen 9-series (DDR5 ECC 5600 MHz, PCIe Gen4 NVMe); exact SKU not publicly disclosed"
-storage: "PCIe Gen4 NVMe SSD, capacity not publicly stated"
+cpu: "AMD Ryzen, AMD EPYC and Intel Core (mixed fleet; DDR5 on the newest machines, DDR4 on the rest, ECC where the platform supports it); exact models not stated"
+storage: "NVMe SSD; PCIe generation and per-plan capacity not stated"
 ddos_protection: true
 modpack_support: true
 control_panel: "Custom ServerPrism dashboard (Pterodactyl-style, but not officially confirmed as vanilla Pterodactyl)"
@@ -23,44 +23,46 @@ faq:
   - question: "Does ServerPrism use Pterodactyl?"
     answer: "Probably, based on the dashboard's feature set and behaviour, but ServerPrism does not officially confirm this in its public marketing material. The panel is described generically as your dashboard. If exact panel compatibility matters for your workflow, ask support before purchasing."
   - question: "Where are ServerPrism's datacenters?"
-    answer: "ServerPrism lists four regions: Europe, North America, Asia (a Southeast Asian hub), and Australia. Specific cities are not published. All locations include DDoS protection by default."
+    answer: "ServerPrism lists eight locations: the United Kingdom and Finland (Helsinki) in Europe; US East, US Central, US West and Canada in North America; and Singapore and India (Mumbai) in Asia. You choose the location at checkout. There is no Australian location. All locations include DDoS protection by default."
   - question: "What CPU does ServerPrism use?"
-    answer: "ServerPrism states it uses AMD Ryzen 9-series CPUs paired with DDR5 ECC RAM at 5600 MHz and PCIe Gen4 NVMe SSDs. The exact processor model within the Ryzen 9 family is not publicly disclosed, which is the main reason this review scores 9.0 rather than 9.5."
+    answer: "ServerPrism states it uses AMD Ryzen, AMD EPYC and Intel Core processors picked for single-thread speed, with DDR5 RAM on its newest machines and DDR4 on the rest (ECC where the platform supports it), and NVMe SSD storage. Exact processor models are not stated, and the site does not say which processor family or memory type a given plan gets."
+  - question: "Does ServerPrism include backups?"
+    answer: "Yes. Every server is backed up nightly and those backups are kept for 7 days, restorable from the System Backups tab. On top of that you get one backup slot for every 2 GB of RAM across your plans."
   - question: "Can I run a Minecraft network on a single plan?"
     answer: "Yes. ServerPrism's defining feature is the ability to split one resource pool across multiple independent servers, proxies (Velocity, BungeeCord, Waterfall), databases, and Discord bots, all managed from one panel. This billing model is unique among the hosts in our review set."
   - question: "What is ServerPrism's refund policy?"
     answer: "A full refund is available within 72 hours of the initial purchase. Renewals and upgrades are excluded. There are no contracts, and accounts can be cancelled at any time."
   - question: "Is ServerPrism good for modpacks?"
-    answer: "Yes, it is our top-ranked modpack host. The provider supports 27 modloaders including Forge, NeoForge, Fabric, and Quilt, with one-click installation across CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. The 1:2 CPU-to-RAM ratio gives modpack servers CPU headroom, and the DDR5 ECC RAM helps with memory pressure."
+    answer: "Yes, it is our top-ranked modpack host. The provider supports 27 modloaders including Forge, NeoForge, Fabric, and Quilt, with one-click installation across CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. The 1:2 CPU-to-RAM ratio gives modpack servers CPU headroom, and nightly backups kept for 7 days make it easier to roll back a broken modpack update."
 ---
 
-ServerPrism is our **highest-rated Minecraft host in 2027** because it is the only provider in our reviewed set that publishes its budget-tier silicon, and that silicon is genuinely good. The 2 GB entry plan, at **€5.78 ($6.58)/mo** on monthly billing or €4.05 ($4.61)/mo billed yearly (currently $5.59 or $3.92 with the HOLIDAY15 code), ships on **AMD Ryzen 9-series** CPUs with **DDR5 ECC RAM at 5600 MHz** and **PCIe Gen4 NVMe** storage. ECC memory at this price point is unusual; most budget hosts ship non-ECC consumer-grade DDR4. Operated by ServerPrism AB out of Sweden, the company sells a single pool of resources that the customer can carve up across as many independent servers, proxies, databases, or Discord bots as they want, all from one panel. That billing model, combined with the disclosed hardware, is what earns the rating.
+ServerPrism is our **highest-rated Minecraft host in 2027** because its billing model gives you more usable flexibility per dollar than any other provider in our reviewed set. The 2 GB entry plan, at **€5.78 ($6.58)/mo** on monthly billing or €4.05 ($4.61)/mo billed yearly (currently $5.59 or $3.92 with the HOLIDAY15 code), runs on a mixed fleet of **AMD Ryzen, AMD EPYC and Intel Core** processors with **NVMe SSD** storage. Memory is DDR5 on the newest machines and DDR4 on the rest, with ECC where the platform supports it; the site does not say which of these a given plan gets. Operated by ServerPrism AB out of Sweden, the company sells a single pool of resources that the customer can carve up across as many independent servers, proxies, databases, or Discord bots as they want, all from one panel. That billing model, combined with flat per-GB pricing, broad modpack support, and published locations and backup retention, is what earns the rating.
 
-The provider loses points only on scale (a smaller fleet than [BisectHosting](/reviews/bisecthosting/) or Apex), on the fact that the exact CPU SKU within the Ryzen 9 family is not pinned, and on a handful of transparency gaps around datacenter cities and backup retention. This review's pricing was rechecked on ServerPrism's own pages on 14 December 2026; other details were fetched on 24 May 2026 from ServerPrism's own pages, supplemented with third-party sources where the marketing copy was thin. Anywhere a detail is not publicly verifiable, we say so.
+The provider loses points on scale (a smaller fleet than [BisectHosting](/reviews/bisecthosting/) or Apex, and no Australian location), on hardware disclosure that names processor families but not models or a per-plan spec, and on the lack of a contractual SLA. This review's pricing, hardware, location, backup and game-count details were rechecked on ServerPrism's own pages on 14 December 2026; other details were fetched on 24 May 2026 from ServerPrism's own pages, supplemented with third-party sources where the marketing copy was thin. Anywhere a detail is not publicly verifiable, we say so.
 
 ServerPrism is currently our #1 pick in both [Best Cheap Minecraft Server Hosting](/guides/best-cheap-minecraft-server-hosting/) and [Best Minecraft Hosting for Modpacks](/guides/best-minecraft-hosting-for-modpacks/), and this review explains why.
 
 ## Why we rate it 9.0
 
-We re-weighted our scoring in 2026 to lean more heavily on **disclosed hardware quality** and **value-per-dollar**, rather than brand size or library breadth. Under that criterion, ServerPrism is a clear top-tier pick. Five specific reasons:
+We re-weighted our scoring in 2026 to lean more heavily on **disclosed hardware quality** and **value-per-dollar**, rather than brand size or library breadth. When we first applied that weighting in May 2026, ServerPrism's published hardware spec was the headline reason for its score. That spec is no longer on its site (rechecked 14 December 2026), so the case now rests mostly on value. Six specific reasons:
 
-1. **It publishes its silicon.** Mainstream budget hosts at the $3-5/mo tier almost universally hide their CPU model behind phrases like "high-performance processors" or "enterprise hardware." ServerPrism states the family (Ryzen 9-series), the memory technology (DDR5 ECC at 5600 MHz), and the storage interface (PCIe Gen4 NVMe). That is more hardware disclosure than [Shockbyte](/reviews/shockbyte/) or [BisectHosting](/reviews/bisecthosting/) provide on their entry tiers. It is not perfect (the exact SKU is not pinned), but it is well ahead of the pack.
-2. **ECC RAM at this price is genuinely unusual.** Error-correcting memory is a server-grade feature normally reserved for premium or enterprise plans. On a Minecraft server, ECC reduces the chance of silent memory corruption during large chunk-loading bursts or long uptimes with heavy modpacks. Most reviewed competitors in this price band use non-ECC consumer DDR4. ServerPrism shipping ECC DDR5 5600 on the 2 GB Starter is a real, measurable advantage, not a marketing line.
-3. **The split-plan billing model is unique among reviewed hosts.** A single plan can be carved up across multiple game servers, proxies (Velocity, BungeeCord, Waterfall), databases, and Discord bots. No other provider in our reviews offers this. For anyone running a small network, planning to grow, or experimenting with modpacks alongside a vanilla world, that flexibility is worth real money compared to buying three separate small plans.
-4. **Modpack support is comprehensive.** One-click installs span CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. That is the widest modpack-source coverage of any host we reviewed, and the 1:2 CPU-to-RAM ratio on every tier means you actually have CPU headroom for chunkgen and mob ticking.
-5. **The reputation backs it up.** 4.9 stars across 600+ Trustpilot reviews, with the consistent theme being fast, technical, non-scripted support. A smaller review base than the giants, but a stronger average.
+1. **The split-plan billing model is unique among reviewed hosts.** A single plan can be carved up across multiple game servers, proxies (Velocity, BungeeCord, Waterfall), databases, and Discord bots. No other provider in our reviews offers this. For anyone running a small network, planning to grow, or experimenting with modpacks alongside a vanilla world, that flexibility is worth real money compared to buying three separate small plans.
+2. **Pricing is flat per GB.** Every plan size costs the same €2.89 ($3.29) per GB of RAM per month, with 1 vCPU per 2 GB, and there is no Budget versus Premium ladder. The same plan can run any of ServerPrism's 26 games and services.
+3. **Modpack support is comprehensive.** One-click installs span CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. That is the widest modpack-source coverage of any host we reviewed, and the 1:2 CPU-to-RAM ratio on every tier means you actually have CPU headroom for chunkgen and mob ticking.
+4. **Locations and backups are now published.** ServerPrism now lists eight locations (United Kingdom, Finland (Helsinki), US East, US Central, US West, Canada, Singapore and India (Mumbai)) and states its backup policy: nightly backups kept for 7 days, plus one backup slot per 2 GB of RAM. Both were gaps in our May 2026 review, and both are closed.
+5. **The 72-hour refund and no-contract terms lower the risk of trying it.** A full refund is available within 72 hours of the initial purchase, and you can cancel at any time.
+6. **It names its hardware families, though no longer a specific spec.** The site says it uses AMD Ryzen, AMD EPYC and Intel Core processors, DDR5 on the newest machines and DDR4 on the rest (ECC where the platform supports it), and NVMe SSDs. That is still more than "high-performance processors," but it describes a mixed fleet rather than what your plan gets. The two strengths we used to lead with, "publishes its budget-tier silicon" and "ECC RAM at this price," no longer apply: the site does not claim a Ryzen 9-series CPU, DDR5 ECC 5600 MHz memory, or PCIe Gen4 storage on any plan.
 
-Honest comparison: mainstream hosts at this price hide their CPU model. ServerPrism doesn't. That is the differentiator, and it is the reason this review scores 9.0 rather than the 7 we initially assigned when we weighted brand size more heavily.
+Honest comparison: the hardware-disclosure lead that originally lifted this review from the 7 we first assigned to 9.0 has largely gone. We are keeping the 9.0 because the value case (split billing, flat pricing, modpack coverage, a low-risk refund window) still holds on its own and two of the old transparency gaps have closed, but hardware is no longer the differentiator.
 
 It is **not** a 10/10 (or even a 9.5) because:
-- The exact CPU SKU within the Ryzen 9 family is not disclosed.
-- Datacenter locations are listed by region, not by city.
-- Backup retention numbers are not on the public pages.
-- There is no published, contractual SLA, only a 99.9% uptime target.
+- Hardware is described as a mixed fleet (AMD Ryzen, AMD EPYC or Intel Core; DDR5 or DDR4; ECC only where the platform supports it), with no exact models and no statement of which you get on a given plan.
+- PCIe generation and per-plan storage capacity are not stated.
+- There is no published, contractual SLA; the terms say ServerPrism does "not guarantee 100% availability."
 - The control panel is not officially named.
-- Fleet scale is smaller than BisectHosting, Apex, or Nodecraft.
+- Fleet scale is smaller than BisectHosting, Apex, or Nodecraft, and there is no Australian location.
 
-Those gaps are real, and we name them throughout the review. None of them outweigh the hardware-and-value case.
+Those gaps are real, and we name them throughout the review. A specific location list (with cities named for Helsinki and Mumbai) and backup retention, both on this list in May 2026, are now published. None of the remaining gaps outweigh the value case.
 
 ## Pricing and plans
 
@@ -93,84 +95,83 @@ A few things worth flagging up front:
 - **Refund window**: a full refund is available within 72 hours of initial purchase, which matches Shockbyte and is shorter than [BisectHosting](/reviews/bisecthosting/)'s 7-day window.
 - **No contract**: cancellation is on-demand, with no lock-in beyond the billing period.
 
-The value math is what carries the rating here. At €5.78 ($6.58)/mo for 2 GB of **DDR5 ECC** RAM on a **Ryzen 9-series** core with **PCIe Gen4 NVMe**, ServerPrism is selling, on the entry tier, the same class of hardware that other hosts charge a premium for. The vCore-per-GB ratio is fixed at 1 vCPU per 2 GB (a 16 GB plan ships with 8 vCPUs), which is generous compared to most budget hosts where CPU is the silent bottleneck. And because you are buying a single resource pool, you can run a 6 GB modded server, a 1 GB Velocity proxy, a 1 GB MariaDB instance, and a Discord bot, all from an 8 GB plan, without paying for four separate services.
+The value math is what carries the rating here. At €5.78 ($6.58)/mo for 2 GB of RAM and 1 vCPU on **NVMe** storage, the entry tier is competitively priced, though the site no longer promises DDR5 ECC memory or a Ryzen 9-series core on it, so the case rests on the CPU ratio and the split model rather than on premium hardware. The vCore-per-GB ratio is fixed at 1 vCPU per 2 GB (a 16 GB plan ships with 8 vCPUs), which is generous compared to most budget hosts where CPU is the silent bottleneck. And because you are buying a single resource pool, you can run a 6 GB modded server, a 1 GB Velocity proxy, a 1 GB MariaDB instance, and a Discord bot, all from an 8 GB plan, without paying for four separate services.
 
 ## Performance and hardware
 
-ServerPrism's hardware page is **more transparent than any other budget host in our reviewed set**, though it stops short of naming exact CPU SKUs. The provider states it uses **AMD Ryzen 9-series CPUs** selected for high single-thread performance, paired with **DDR5 ECC RAM at 5600 MHz** and **PCIe Gen4 NVMe SSDs**. We could not verify the exact processor model (e.g., 9950X versus 7950X3D) from public material; that is the single most important gap and it is the reason the rating is 9.0 rather than 9.5.
+ServerPrism's hardware section names component families rather than exact parts. The provider states it uses "AMD Ryzen, AMD EPYC and Intel Core processors picked for single-thread speed," memory that is "DDR5 on the newest machines and DDR4 on the rest, with ECC where the platform supports it" (listed as "up to 6400 MT/s"), and that "every server sits on NVMe SSDs." Exact processor models are not stated, and the site does not say which processor family, memory generation, or ECC status a given plan or location gets. Our May 2026 review reported a Ryzen 9-series, DDR5 ECC 5600 MHz and PCIe Gen4 NVMe spec; when we rechecked on 14 December 2026, that spec was no longer on the site.
 
-Even with that caveat, three points carry the hardware case:
+Three points on what the current description means:
 
-- **Single-thread focus is the right call** for Minecraft. The game's main tick loop is single-threaded, and a high-clock Ryzen 9 will outperform a 32-core EPYC at the same price point for vanilla, Paper, Spigot, and most modpacks. Naming the "Ryzen 9-series" family at all is meaningful; competitors at this price point usually do not.
-- **DDR5 ECC at 5600 MHz is the real story**. ECC is server-grade memory. It detects and corrects single-bit errors that, on consumer non-ECC RAM, can silently corrupt chunk data or crash the JVM during heavy GC pressure. Almost no other host in our reviewed set ships ECC on its entry tier. ServerPrism does. This is the kind of spec you would normally only see on a dedicated server costing 5-10x more per month.
-- **PCIe Gen4 NVMe** is now table stakes among Ryzen-era hosts, but ServerPrism deserves credit for not falling back to SATA SSDs on the entry tier, which still happens at some budget providers.
+- **Single-thread focus is still the right call** for Minecraft. The game's main tick loop is single-threaded, and ServerPrism says its processors are picked for single-thread speed. Because the fleet mixes Ryzen, EPYC and Intel Core machines, though, single-thread performance may differ between machines, and the site does not say which you will land on. If it matters, ask support which processor serves your chosen location.
+- **ECC is no longer a stated entry-tier feature.** ECC memory detects and corrects single-bit errors that can otherwise corrupt chunk data or crash the JVM. ServerPrism now says ECC is used only "where the platform supports it," and that older machines run DDR4, so the entry-tier ECC advantage we credited in May 2026 no longer applies as a published claim.
+- **NVMe on every server** is the right baseline, and ServerPrism deserves credit for not falling back to SATA SSDs, which still happens at some budget providers. The PCIe generation is not stated.
 
 Storage capacity per tier is not publicly stated, which is mildly frustrating. ServerPrism's marketing language uses "unmetered" for bandwidth, but does not put a number on disk space, and the home page does not surface a per-tier breakdown. In practice, the 2 GB Starter has been described in third-party reviews as adequate for a small SMP plus a couple of small backups, but if you are planning to run All The Mods or a large modpack with regular world backups, ask before you buy.
 
 ## Datacenter locations
 
-ServerPrism lists four regional zones rather than specific cities:
+ServerPrism lists eight locations across three regions, and you choose the location at checkout:
 
-- **Europe**
-- **North America**
-- **Asia** (described as a Southeast Asian hub)
-- **Australia**
+- **Europe**: United Kingdom; Finland (Helsinki)
+- **North America**: US East, US Central, US West, and Canada (described on the site as "East coast, west coast, Texas and Canada")
+- **Asia**: Singapore; India (Mumbai)
 
-This is a noticeable gap compared to competitors. [Shockbyte](/reviews/shockbyte/) and [BisectHosting](/reviews/bisecthosting/) both publish specific city locations (Amsterdam, Singapore, Sydney, Dallas, and so on), which lets you predict latency before you commit. ServerPrism's vagueness probably reflects the fact that they are running on a smaller number of upstream nodes per region, but it does mean the only way to know your real ping is to deploy a server and test.
+This closes a gap we flagged in May 2026, when only regions were listed. Helsinki, Singapore and Mumbai are named as cities; the UK, US and Canadian locations are named by country or coast rather than city, so a quick ping test is still worthwhile there. [Shockbyte](/reviews/shockbyte/) and [BisectHosting](/reviews/bisecthosting/) publish longer city lists (Amsterdam, Singapore, Sydney, Dallas, and so on), but ServerPrism's list is now specific enough to plan latency before you commit. The site also states that its Helsinki location runs on 100% renewable electricity.
 
-That said, having all four regions covered at this price point is unusual for a smaller host. Many community-scale providers in the same price range only operate in EU and US East. If your player base is in Australia or Southeast Asia, that alone may make ServerPrism worth a look.
+There is **no Australian location**. Our May 2026 review listed Australia as a region; it is not on ServerPrism's current site. If your players are in Australia or Oceania, look elsewhere. For South and Southeast Asia, Singapore and Mumbai cover the region, and having three continents and eight locations is still broad for a smaller host; many community-scale providers in the same price range only operate in EU and US East.
 
 ## Features
 
 The feature set is where ServerPrism's "single flexible plan" model pays off:
 
 - **Resource splitting** (unique to ServerPrism in our reviews): one plan can be divided into multiple independent servers, proxies, databases, and Discord bots. Run a 6 GB modded server, a 2 GB lobby proxy, and a 1 GB database from an 8 GB plan, all billed as one line item.
-- **Game and runtime switching**: switch between Minecraft, Rust, FiveM, Palworld, Terraria, ARK, CS2, and 1,000+ other games at any time without buying a new plan. Files are preserved when switching back.
+- **Game and runtime switching**: switch between Minecraft, Rust, FiveM, Palworld, Terraria, ARK, CS2, and the rest of ServerPrism's 26 games and services at any time without buying a new plan. Files are preserved when switching back.
 - **Modloader coverage**: 27 supported modloaders and proxies, including Vanilla, Paper, Purpur, Spigot, Fabric, Forge, NeoForge, Quilt, Velocity, BungeeCord, and Waterfall.
 - **Modpack library**: comprehensive one-click installation across **CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath**, the widest source coverage of any reviewed host.
 - **Network presets**: 11 ready-made game-mode presets (Lobby, SkyBlock, BedWars, Survival, Creative, and more) for spinning up a multi-server network without manual configuration.
 - **DDoS protection**: always-on, included on every plan, with Layer 3/4/7 filtering at the network edge.
-- **Automatic backups**: listed as available but not detailed on the public pages (retention period and snapshot frequency are not stated).
+- **Automatic backups**: every server is backed up nightly and those backups are kept for 7 days, restorable yourself from the System Backups tab. On top of that you get one backup slot for every 2 GB of RAM across your plans, usable on any of your servers. Some reinstallable files (logs, caches, archives) are excluded, per the terms of service.
 - **Live resource monitoring**: dashboard widgets refresh roughly every 10 seconds, which is faster than the default Pterodactyl polling interval.
 
 The control panel is not publicly named. The dashboard screenshots and feature descriptions are consistent with a Pterodactyl-based panel (containerised servers, multi-server views, in-browser console and file manager), but ServerPrism does not confirm this in writing. We are calling it a "custom ServerPrism dashboard" because that is what the marketing material does. If running on stock Pterodactyl matters to you for plugin or addon compatibility reasons, ask support before committing.
 
-Notable omissions from the public material: no explicit mention of in-panel SFTP, no published backup retention numbers, and no clearly documented subdomain or DNS service. These features likely exist (they are standard on any Pterodactyl-style panel), but the marketing copy does not surface them.
+Several omissions we noted in May 2026 are now covered on the public pages: SFTP access is mentioned alongside the in-browser file manager, backup retention is published (see above), and the FAQ says every server can have up to two free subdomains, with your own domain supported and a dedicated IP available as a paid add-on.
 
 ## Support
 
-Smaller hosts often differentiate on support, and ServerPrism's Trustpilot reputation suggests this is genuinely a strength. The provider lists 24/7 support via live chat and tickets, with a "real admins, no scripts, no bots" pitch. Customer reviews on Trustpilot (**4.9 stars across 600+ reviews** as of May 2026) repeatedly mention sub-20-minute reply times and substantive answers from staff who clearly know game-server administration rather than reading from a runbook.
+Smaller hosts often differentiate on support, and ServerPrism's review-site ratings suggest this is genuinely a strength. The provider lists 24/7 support via live chat and tickets, with a "real admins, no scripts, no bots" pitch. Its site currently shows **5.0/5 on Google, 9.4/10 on WHTop, and 4.9/5 on HostAdvice** (checked 14 December 2026); it no longer shows a Trustpilot rating. When we first reviewed it in May 2026, customer reviews on Trustpilot (4.9 stars across 600+ reviews at the time) repeatedly mentioned sub-20-minute reply times and substantive answers from staff who clearly know game-server administration rather than reading from a runbook.
 
 A representative pattern from recent reviews: users buying their first server get pre-sales questions answered quickly, and follow-up support after purchase tends to be the same person rather than a tier-1 handoff. That is structurally different from how [BisectHosting](/reviews/bisecthosting/) or larger providers run their support desks, and it is the kind of differentiator that only really shows up at the community scale ServerPrism operates at.
 
 Caveats worth keeping honest:
 
-- 600+ Trustpilot reviews is a small sample compared to Shockbyte's 10,000+. The average is high, but the absolute base is smaller, so individual incidents can move the dial more.
-- No published SLA for response times or uptime credits. The "99.9% uptime" claim on the marketing page is not backed by a contractual SLA we could find.
+- The 600+ Trustpilot reviews we counted in May 2026 were a small sample compared to Shockbyte's 10,000+. The averages are high, but the absolute base is smaller, so individual incidents can move the dial more.
+- No published SLA for response times or uptime credits. The terms of service say ServerPrism strives "to maintain high uptime" but does "not guarantee 100% availability," and we found no contractual SLA.
 - Support is English-first; we did not find documentation of multilingual support coverage despite the Swedish corporate registration.
 
 ## Pros and cons
 
 ### Pros
 
-- **Disclosed hardware on the entry tier**: Ryzen 9-series family, DDR5 ECC at 5600 MHz, PCIe Gen4 NVMe: more transparency than any other reviewed budget host.
-- **ECC RAM at this price is genuinely unusual** and a real reliability advantage over the non-ECC DDR4 commonly used at this price point.
+- **Named hardware families**: AMD Ryzen, AMD EPYC and Intel Core processors, DDR5 or DDR4 memory, and NVMe SSDs on every server. Less specific than the spec we reported in May 2026, but more than "high-performance processors."
+- **Published backup policy**: nightly backups kept for 7 days, plus one backup slot per 2 GB of RAM.
 - **Flexible resource splitting** lets you run a network, modded server, proxy, and database from one plan without paying per service. Unique among reviewed hosts.
 - **Comprehensive modpack library**: CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath, all one-click: the widest coverage in our review set.
-- **Wide geographic coverage** for a smaller host: Europe, North America, Asia, and Australia all included.
-- **27 modloaders** with the ability to switch between them freely.
-- **Trustpilot reputation is genuinely strong** at 4.9 stars across 600+ reviews, with consistent praise for fast, technical support.
+- **Wide, published geographic coverage** for a smaller host: United Kingdom, Finland (Helsinki), US East, US Central, US West, Canada, Singapore, and India (Mumbai).
+- **27 modloaders** with the ability to switch between them freely, and one plan can run any of 26 games and services.
+- **Strong review-site ratings**: 5.0/5 on Google, 9.4/10 on WHTop, and 4.9/5 on HostAdvice as shown on its site (December 2026), with consistent praise for fast, technical support.
 - **No contracts**, cancel any time, with a 72-hour full-refund window.
 - **Native EUR, GBP, and USD pricing**, with VAT included where it applies.
 
 ### Cons
 
-- **Less infrastructure than the big names**. Compared to [BisectHosting](/reviews/bisecthosting/), Apex, or Nodecraft, ServerPrism operates a smaller fleet with fewer published datacenter cities. If you need a specific city for latency reasons, you may not get it.
-- **Exact CPU SKU is not publicly disclosed**. "Ryzen 9-series" is broad and could mean anything from a 7900 to a 9950X3D.
-- **Datacenter locations are listed by region, not by city**, which makes pre-purchase latency planning difficult.
-- **Backup retention and storage capacity per tier are not on the public pages**. You have to ask.
+- **Less infrastructure than the big names**. Compared to [BisectHosting](/reviews/bisecthosting/), Apex, or Nodecraft, ServerPrism operates a smaller fleet with fewer datacenter locations. If you need a specific city for latency reasons, you may not get it.
+- **Hardware is a mixed fleet with no per-plan spec**. The site names AMD Ryzen, AMD EPYC and Intel Core processors and DDR5 or DDR4 memory (ECC only where the platform supports it), but not exact models or which of them your plan gets.
+- **No Australian location**. For players in Australia or Oceania, the nearest listed location is Singapore.
+- **Storage capacity per tier and PCIe generation are not stated on the public pages**. You have to ask.
 - **Control panel is not officially named**. It looks like Pterodactyl, but the marketing copy keeps it generic.
-- **No published SLA**. The 99.9% uptime claim is a target, not a contractual commitment.
+- **No published SLA**. The terms say ServerPrism does not guarantee 100% availability, and there is no contractual uptime commitment.
 - **The promo price and the list price differ a lot.** The list price is €5.78 ($6.58)/mo; the lowest advertised figures need yearly billing plus a promo code.
 
 ## Who is ServerPrism for?
@@ -179,15 +180,15 @@ ServerPrism is a good fit for three groups in particular.
 
 First, **community network operators** who want to run a lobby, three or four game-mode servers, a proxy, and a database without juggling separate billing for each one. The single-plan-split-many-ways model is genuinely cheaper than buying five separate small servers from a tiered host, and the included Velocity/BungeeCord/Waterfall proxy options make it straightforward.
 
-Second, **modpack players in mid-range RAM tiers (6-16 GB)** who do not want to pay the premium upcharge that competitors like BisectHosting apply for Premium versus Budget plans. ServerPrism's 1:2 CPU-to-RAM ratio means you actually have headroom for the chunkgen and mob ticking that heavy modpacks demand, and the ECC RAM is meaningful insurance during long uptimes. This is why we list ServerPrism #1 in our [best Minecraft hosting for modpacks](/guides/best-minecraft-hosting-for-modpacks/) guide.
+Second, **modpack players in mid-range RAM tiers (6-16 GB)** who do not want to pay the premium upcharge that competitors like BisectHosting apply for Premium versus Budget plans. ServerPrism's 1:2 CPU-to-RAM ratio means you actually have headroom for the chunkgen and mob ticking that heavy modpacks demand, and nightly backups kept for 7 days give you a rollback point after a bad modpack update. This is why we list ServerPrism #1 in our [best Minecraft hosting for modpacks](/guides/best-minecraft-hosting-for-modpacks/) guide.
 
-Third, **budget-conscious buyers who refuse to compromise on hardware**. If you want to spend under $7/mo but you also want to know what silicon you are renting, ServerPrism is currently the only reviewed host that gives you both. See our [best cheap Minecraft server hosting](/guides/best-cheap-minecraft-server-hosting/) ranking for the full comparison.
+Third, **budget-conscious buyers who want room to grow**. If you want to spend under $7/mo on a server you can later resize, split, or switch to another game without buying a new plan, ServerPrism's flat per-GB pricing makes that straightforward. If knowing the exact processor model is your priority, ServerPrism no longer stands out: it names processor families, not models. See our [best cheap Minecraft server hosting](/guides/best-cheap-minecraft-server-hosting/) ranking for the full comparison.
 
-It is a worse fit if you need a specific datacenter city for latency reasons, if you require a contractual SLA with uptime credits, or if brand size and very large support-volume samples (10,000+ Trustpilot reviews) are non-negotiable.
+It is a worse fit if your players are in Australia or Oceania, if you need a datacenter city it does not list, if you require a contractual SLA with uptime credits, or if brand size and very large support-volume samples (10,000+ Trustpilot reviews) are non-negotiable.
 
 ## Verdict
 
-ServerPrism earns a **9.0/10** in our current evaluation, and is currently our highest-rated Minecraft host. The reason is concentrated: at €5.78 ($6.58)/mo, or €4.05 ($4.61)/mo on yearly billing, it ships disclosed Ryzen 9-series silicon with DDR5 ECC 5600 MHz RAM and PCIe Gen4 NVMe storage, which no other reviewed host matches at this price. Add a unique split-plan billing model, the widest modpack-source coverage we measured, a 4.9-star Trustpilot record, and four global regions, and the value-per-dollar case is strong. It is not a perfect 10 because the exact CPU SKU within the Ryzen 9 family is not pinned, datacenter cities are listed by region only, backup retention is not published, and there is no contractual SLA. For most buyers (community network operators, modpack players, and anyone who cares what hardware they are renting) those gaps are easy trade-offs against everything ServerPrism gets right.
+ServerPrism earns a **9.0/10** in our current evaluation, and is currently our highest-rated Minecraft host. The reason is now mostly value: at €5.78 ($6.58)/mo, or €4.05 ($4.61)/mo on yearly billing, you get a resource pool you can split across servers, proxies, databases and bots, at the same per-GB price on every plan size, with the widest modpack-source coverage we measured and a 72-hour full-refund window. Eight published locations across Europe, North America and Asia and a published backup policy (nightly backups kept for 7 days, plus one slot per 2 GB of RAM) close two gaps from our May 2026 review. The hardware case is weaker than it was: ServerPrism names AMD Ryzen, AMD EPYC and Intel Core processors, DDR5 or DDR4 memory, and NVMe SSDs, but no longer claims the Ryzen 9-series, DDR5 ECC 5600 MHz and PCIe Gen4 spec that we previously credited, and it does not say which hardware a given plan gets. It is not a perfect 10 because of that mixed-fleet disclosure, the lack of a contractual SLA, an unnamed control panel, and a smaller footprint with no Australian location. For most buyers (community network operators, modpack players, and anyone who values flexible billing) those gaps are reasonable trade-offs against everything ServerPrism gets right.
 
 ## Frequently asked questions
 
@@ -195,10 +196,13 @@ ServerPrism earns a **9.0/10** in our current evaluation, and is currently our h
 Probably, based on the dashboard's feature set and behaviour, but ServerPrism does not officially confirm this in its public marketing material. The panel is described generically as "your dashboard." If exact panel compatibility matters for your workflow, ask support before purchasing.
 
 **Where are ServerPrism's datacenters?**
-ServerPrism lists four regions: Europe, North America, Asia (a Southeast Asian hub), and Australia. Specific cities are not published. All locations include DDoS protection by default.
+ServerPrism lists eight locations: the United Kingdom and Finland (Helsinki) in Europe; US East, US Central, US West and Canada in North America; and Singapore and India (Mumbai) in Asia. You choose the location at checkout. There is no Australian location. All locations include DDoS protection by default.
 
 **What CPU does ServerPrism use?**
-ServerPrism states it uses AMD Ryzen 9-series CPUs paired with DDR5 ECC RAM at 5600 MHz and PCIe Gen4 NVMe SSDs. The exact processor model within the Ryzen 9 family is not publicly disclosed, which is the main reason this review scores 9.0 rather than 9.5.
+ServerPrism states it uses AMD Ryzen, AMD EPYC and Intel Core processors picked for single-thread speed, with DDR5 RAM on its newest machines and DDR4 on the rest (ECC where the platform supports it), and NVMe SSD storage. Exact processor models are not stated, and the site does not say which processor family or memory type a given plan gets.
+
+**Does ServerPrism include backups?**
+Yes. Every server is backed up nightly and those backups are kept for 7 days, restorable from the System Backups tab. On top of that you get one backup slot for every 2 GB of RAM across your plans.
 
 **Can I run a Minecraft network on a single plan?**
 Yes. ServerPrism's defining feature is the ability to split one resource pool across multiple independent servers, proxies (Velocity, BungeeCord, Waterfall), databases, and Discord bots, all managed from one panel. This billing model is unique among the hosts in our review set.
@@ -207,4 +211,4 @@ Yes. ServerPrism's defining feature is the ability to split one resource pool ac
 A full refund is available within 72 hours of the initial purchase. Renewals and upgrades are excluded. There are no contracts, and accounts can be cancelled at any time.
 
 **Is ServerPrism good for modpacks?**
-Yes, it is our top-ranked modpack host. The provider supports 27 modloaders including Forge, NeoForge, Fabric, and Quilt, with one-click installation across CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. The 1:2 CPU-to-RAM ratio gives modpack servers CPU headroom, and the DDR5 ECC RAM helps with the memory pressure heavy modpacks generate over long uptimes.
+Yes, it is our top-ranked modpack host. The provider supports 27 modloaders including Forge, NeoForge, Fabric, and Quilt, with one-click installation across CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. The 1:2 CPU-to-RAM ratio gives modpack servers CPU headroom, and nightly backups kept for 7 days make it easier to roll back a broken modpack update.

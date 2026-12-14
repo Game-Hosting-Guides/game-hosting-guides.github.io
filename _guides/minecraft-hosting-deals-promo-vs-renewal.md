@@ -68,7 +68,7 @@ The catch is timing: the refund window is days long and the commitment is twelve
 
 A discount doesn't fix a slow CPU. Minecraft's main server tick is single-threaded, so the clock speed of one core sets your TPS ceiling far more than the RAM number does (our [RAM guide](/guides/minecraft-server-ram/) explains why). A sale on an 8 GB plan running on an undisclosed, contended CPU is a deal on lag.
 
-Prefer hosts that name their CPU. In our reviews, [CloudNord](/reviews/cloudnord/) publishes its exact chip (Ryzen 7 7700, 4.9 GHz boost) and [ServerPrism](/reviews/serverprism/) names its Ryzen 9-series platform, while several larger hosts don't disclose which CPU you'll land on at checkout. If a holiday deal doesn't tell you the hardware, ask support before you pay, and look at our [cheap hosting picks](/guides/best-cheap-minecraft-server-hosting/) for hosts that disclose it under $5.
+Prefer hosts that name their CPU. In our reviews, [CloudNord](/reviews/cloudnord/) publishes its exact chips (Ryzen 9 7900 and 7950X and EPYC 4545P on its newest nodes) and [ServerPrism](/reviews/serverprism/) names its CPU families (AMD Ryzen, AMD EPYC and Intel Core), while several larger hosts don't disclose which CPU you'll land on at checkout. If a holiday deal doesn't tell you the hardware, ask support before you pay, and look at our [cheap hosting picks](/guides/best-cheap-minecraft-server-hosting/) for hosts that disclose it under $5.
 
 ## The five-minute pre-checkout checklist
 

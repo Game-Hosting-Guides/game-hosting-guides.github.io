@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Independent Minecraft & Game Server Hosting Reviews"
-description: "We test and review Minecraft and game server hosting providers in real-world conditions. Long-form written reviews, YouTube videos, and transparent comparisons."
+description: "We research and review Minecraft and game server hosting providers using their published specs, pricing, and terms. Long-form written reviews, YouTube videos, and transparent comparisons."
 image: /assets/img/og-comparison.png
 permalink: /
 ---
@@ -9,7 +9,7 @@ permalink: /
 <section class="hero">
   <span class="eyebrow">Game Hosting Guides</span>
   <h1>Independent reviews of <em>game server hosting</em>, written by people who actually run servers.</h1>
-  <p class="lede">We test Minecraft hosting providers in real-world conditions and publish the results: long-form written reviews, YouTube tests, and side-by-side comparisons with disclosed hardware specs. No recycled top-10 lists.</p>
+  <p class="lede">We review Minecraft hosting providers from their published specs, pricing, terms and documentation, with hands-on testing where noted, and publish the results: long-form written reviews, YouTube tests, and side-by-side comparisons with disclosed hardware specs. No recycled top-10 lists.</p>
   <div class="hero-ctas">
     <a class="btn btn--primary" href="{{ '/guides/' | relative_url }}">Read the guides</a>
     <a class="btn btn--ghost" href="{{ site.youtube_url }}" rel="noopener" target="_blank">Watch the channel</a>

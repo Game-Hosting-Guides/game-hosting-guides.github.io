@@ -64,7 +64,7 @@ Comparable spend at [Shockbyte](/reviews/shockbyte/) buys roughly 30–40% more 
 
 Apex does not publicly disclose the CPU, RAM type, or storage medium for its standard plans on the pricing page. The premium "EX" tier breaks that pattern and lists Ryzen 9 7950X processors, DDR4 RAM, NVMe storage, and 4 dedicated vCores per instance. The standard tier hardware is described in general terms ("high-performance servers", "SSD-backed") without a specific model.
 
-For a buyer who treats hardware transparency as a buying signal, this matters. Providers like [CloudNord](/reviews/cloudnord/) and [Server.pro](/reviews/server-pro/) name their CPUs on the plan card. Apex does not, at least not on the public-facing pricing page.
+For a buyer who treats hardware transparency as a buying signal, this matters. Providers like [CloudNord](/reviews/cloudnord/) and [Server.pro](/reviews/server-pro/) name their CPUs on their own sites. Apex does not, at least not on the public-facing pricing page.
 
 What Apex does publish:
 

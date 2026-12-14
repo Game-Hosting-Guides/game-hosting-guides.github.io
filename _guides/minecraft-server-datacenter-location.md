@@ -20,7 +20,7 @@ The reason this gets blamed on the server is that latency and server-side stutte
 
 ## How latency maps to distance
 
-Light moves fast, but signals through fibre, switches, and peering exchanges are slower than a back-of-envelope calculation suggests. Rough numbers we see consistently in testing:
+Light moves fast, but signals through fibre, switches, and peering exchanges are slower than a back-of-envelope calculation suggests. Rough numbers you can expect in practice:
 
 - **Same metro area (under ~100 mi / 160 km)**: 5–15 ms
 - **Same country or region (e.g. US-East to US-Central, Paris to Frankfurt)**: 20–40 ms
@@ -56,7 +56,7 @@ Most reputable Minecraft hosts offer some subset of:
 - **Oceania**: Sydney
 - **Asia**: Singapore, Tokyo, Hong Kong, sometimes Seoul
 
-The size of the location list varies wildly. A few examples from providers we have reviewed: [BisectHosting](/reviews/bisecthosting/) advertises 21 global locations, [Apex Hosting](/reviews/apex-hosting/) lists 18, and [CloudNord](/reviews/cloudnord/) is a smaller EU-native operator that does not try to be global at all. Bigger lists are not automatically better; what matters is whether they have a node close to your players. A provider with three locations on the correct continent beats a provider with twelve on the wrong one.
+The size of the location list varies wildly. A few examples from providers we have reviewed: [BisectHosting](/reviews/bisecthosting/) advertises 21 global locations, [Apex Hosting](/reviews/apex-hosting/) lists 18, and [CloudNord](/reviews/cloudnord/), a smaller EU-native operator, now lists 19 across Europe, North America, Asia-Pacific and South America. Bigger lists are not automatically better; what matters is whether they have a node close to your players. A provider with three locations on the correct continent beats a provider with twelve on the wrong one.
 
 Cross-check this in our [Minecraft hosting comparison](/best-minecraft-server-hosting/), which has a Locations column for every provider we cover.
 

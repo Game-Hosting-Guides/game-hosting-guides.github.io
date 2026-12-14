@@ -4,7 +4,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-%40GameHostingGuides-red)](https://www.youtube.com/@GameHostingGuides)
 [![TikTok](https://img.shields.io/badge/TikTok-%40gamehostingguides-black)](https://www.tiktok.com/@gamehostingguides)
 
-**Independent reviews and comparisons of Minecraft and game server hosting providers.** We test hosts in real-world conditions and publish the results: long-form written reviews, YouTube videos, and side-by-side comparisons backed by disclosed hardware specs.
+**Independent reviews and comparisons of Minecraft and game server hosting providers.** We research hosts from their published specs, pricing, terms and documentation (with hands-on testing where noted, such as our 5-host test video) and publish the results: long-form written reviews, YouTube videos, and side-by-side comparisons backed by disclosed hardware specs.
 
 This repository is the source for our website. All reviews are written in Markdown, version-controlled, and rendered into a Jekyll site at <https://gamehostingguides.com>.
 
@@ -17,8 +17,8 @@ The full comparison page with disclosed CPU specs, locations, and pricing is at:
 
 | Provider | Rating | From (USD/mo) | RAM at entry | Standout | Full review |
 |---|---|---|---|---|---|
-| **ServerPrism** | **9.0 / 10** | $6.58 ($5.59 with HOLIDAY15) | 2 GB | Disclosed Ryzen 9 + DDR5 ECC RAM + split-plan billing | [Read](https://gamehostingguides.com/reviews/serverprism/) |
-| **CloudNord** | **8.7 / 10** | $5.19 ($3.89 with XMAS25) | 4 GB | Published Ryzen 7 7700 boosting to 4.9 GHz at entry tier | [Read](https://gamehostingguides.com/reviews/cloudnord/) |
+| **ServerPrism** | **9.0 / 10** | $6.58 ($5.59 with HOLIDAY15) | 2 GB | Disclosed AMD Ryzen/EPYC/Intel Core, DDR5/DDR4 with ECC where supported, + split-plan billing | [Read](https://gamehostingguides.com/reviews/serverprism/) |
+| **CloudNord** | **8.7 / 10** | $5.19 ($3.89 with XMAS25) | 4 GB | Published Ryzen 9 7900/7950X and EPYC 4545P on newest nodes at entry tier | [Read](https://gamehostingguides.com/reviews/cloudnord/) |
 | Nodecraft | 8.5 / 10 | $5.96 | 2 GB | Switch between 59+ games on the same server | [Read](https://gamehostingguides.com/reviews/nodecraft/) |
 | Apex Hosting | 8.2 / 10 | $4.49 | 1 GB | 18 datacenters and one-click modpacks | [Read](https://gamehostingguides.com/reviews/apex-hosting/) |
 | BisectHosting | 8 / 10 | $5.99 | 2 GB | 2,300+ modpack library across 21 locations | [Read](https://gamehostingguides.com/reviews/bisecthosting/) |
@@ -27,7 +27,7 @@ The full comparison page with disclosed CPU specs, locations, and pricing is at:
 | MCProHosting | 6.5 / 10 | $7.99 | 1 GB | Legacy brand; orders now go through Apex Hosting | [Read](https://gamehostingguides.com/reviews/mcprohosting/) |
 | Server.pro | 6 / 10 | $0 | 2 GB | Genuinely free tier with a real upgrade path | [Read](https://gamehostingguides.com/reviews/server-pro/) |
 
-> Pricing is the cheapest publicly listed Minecraft plan as of each review's `last_updated` date. **ServerPrism and CloudNord rank ahead of larger mainstream hosts because they're the only providers in our reviews that publish their actual CPU model (Ryzen 9-series + DDR5 ECC, and Ryzen 7 7700 at 4.9 GHz respectively) at budget entry pricing, and at that price band, hardware disclosure is a leading indicator of trust.**
+> Pricing is the cheapest publicly listed Minecraft plan as of each review's `last_updated` date. **ServerPrism and CloudNord rank ahead of larger mainstream hosts because they publish more about their hardware than any other provider in our reviews at budget entry pricing (CPU families plus DDR5/DDR4 memory with ECC where supported, and named Ryzen 9 7900/7950X and EPYC 4545P CPUs on the newest nodes, respectively), and at that price band, hardware disclosure is a leading indicator of trust.**
 
 ## Reviews in this repository
 

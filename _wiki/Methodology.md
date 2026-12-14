@@ -1,6 +1,6 @@
-# How We Test and Score Minecraft Hosts
+# How We Research and Score Minecraft Hosts
 
-This page documents the criteria, weights, and rules behind every review on [gamehostingguides.com](https://gamehostingguides.com/reviews/). If a provider scores 9.0 in one of our reviews and 6.0 in another, this page explains why.
+This page documents the criteria, weights, and rules behind every review on [gamehostingguides.com](https://gamehostingguides.com/reviews/). If a provider scores 9.0 in one of our reviews and 6.0 in another, this page explains why. Reviews are based on each provider's published specs, pricing, terms and documentation, plus third-party sources, with hands-on testing only where a review or video says so (for example our [5-host test video](https://gamehostingguides.com/videos/eqa8aq2anne/)).
 
 ## The headline criterion: disclosed hardware
 

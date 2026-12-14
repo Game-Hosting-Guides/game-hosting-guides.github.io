@@ -32,7 +32,7 @@ Sponsored partner listing: paid placement
 
 ## How this differs from our reviews
 
-Our [reviewed hosts](/reviews/) are each verified on a live server and scored against a [published methodology](/about/#how-we-review). A sponsored partner listing is advertising: it carries no score, no ranked position, and no testing claim. We publish it clearly labeled so readers can tell the difference.
+Our [reviewed hosts](/reviews/) are each researched from the provider's published specs, pricing, terms and documentation and scored against a [published methodology](/about/#how-we-review). A sponsored partner listing is advertising: it carries no score, no ranked position, and no testing claim. We publish it clearly labeled so readers can tell the difference.
 
 Company: GODLIKE DIGITAL SOLUTIONS S.R.L.
 

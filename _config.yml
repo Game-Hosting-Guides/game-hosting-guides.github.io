@@ -1,5 +1,5 @@
 title: "Game Hosting Guides"
-description: "Independent, in-depth reviews and comparisons of Minecraft and game server hosting providers. Real-world tests, transparent pricing, and disclosed hardware specs."
+description: "Independent, in-depth reviews and comparisons of Minecraft and game server hosting providers. Researched from published specs and pricing, with disclosed hardware details."
 url: "https://gamehostingguides.com"
 baseurl: ""
 author:
@@ -58,6 +58,12 @@ defaults:
     values:
       layout: guide
       image: /assets/img/og-guides.png
+  - scope:
+      path: ""
+      type: modpacks
+    values:
+      layout: modpack
+      image: /assets/img/og-guides.png
 
 collections:
   reviews:
@@ -69,6 +75,9 @@ collections:
   guides:
     output: true
     permalink: /guides/:name/
+  modpacks:
+    output: true
+    permalink: /modpack-server-hosting/:name/
 
 # Social profiles, used by jekyll-seo-tag and our Organization schema include
 twitter:
