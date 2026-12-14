@@ -31,8 +31,8 @@ We've reviewed all six providers below. This ranking is specifically about **dis
 
 | Rank | Provider | From | RAM | CPU disclosed? | Locations | Our rating |
 |---|---|---|---|---|---|---|
-| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | 2 GB | Partly (Ryzen/EPYC/Intel Core families; DDR5/DDR4, ECC where supported) | UK/FI/US/CA/SG/IN | 7 / 10 |
-| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | 4 GB | Yes (Ryzen 9 7900/7950X, EPYC 4545P; older Ryzen 5 5600X / Xeon E) | 19 | 8 / 10 |
+| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | 2 GB | Partly (Ryzen/EPYC/Intel Core families; DDR5/DDR4, ECC where supported) | UK/FI/US/CA/SG/IN | 9.0 / 10 |
+| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | 4 GB | Yes (Ryzen 9 7900/7950X, EPYC 4545P; older Ryzen 5 5600X / Xeon E) | 19 | 8.7 / 10 |
 | 3 | [BisectHosting](/reviews/bisecthosting/) | $5.99/mo | 2 GB | No | 21 | 8 / 10 |
 | 4 | [Shockbyte](/reviews/shockbyte/) | $2.50/mo | 1 GB | Yes (node varies) | 8 | 7 / 10 |
 | 5 | [Apex Hosting](/reviews/apex-hosting/) | $4.49/mo | 1 GB | No (base tier) | 18 | 8.2 / 10 |
@@ -50,7 +50,7 @@ We also weighted RAM at headline price, datacenter coverage, modpack/plugin supp
 
 The second reason: **you can split one plan across multiple servers, proxies, and bots**. Unique at this tier. If you start with survival and later add a Velocity proxy, lobby, or Discord bot, you carve up the resources you already have rather than buying a second plan.
 
-Honest tradeoffs: ServerPrism is genuinely smaller than BisectHosting or Apex. They're a Swedish company with EUR-native pricing converted to USD, so the dollar price can wobble with the exchange rate. The 4.9-star Trustpilot score and our 7/10 rating reflect a host that does fundamentals well but lacks the modpack-catalogue breadth of the giants. And the split-plan flexibility doesn't conjure RAM: 2 GB sliced three ways is still 2 GB.
+Honest tradeoffs: ServerPrism is genuinely smaller than BisectHosting or Apex. They're a Swedish company, though they now list official prices in EUR, GBP, and USD. Our 9.0/10 rating reflects a host that does fundamentals well and prices simply, though it lacks the modpack-catalogue breadth of the giants. And the split-plan flexibility doesn't conjure RAM: 2 GB sliced three ways is still 2 GB.
 
 **Best for:** anyone who wants the most defensible hardware at this price, plus flexibility to grow into a small network.
 
@@ -64,7 +64,7 @@ Honest tradeoffs: ServerPrism is genuinely smaller than BisectHosting or Apex. T
 
 CloudNord is **EU-native, run from the UK, with 19 locations across Europe, North America, Asia-Pacific and South America**. For European players this is a real edge: lowest latency on this list and a customised Pterodactyl panel that's genuinely pleasant. Their four fixed plans are priced the same in every location, with a +2 GB RAM add-on if you need a little more headroom.
 
-Honest tradeoffs: CloudNord is EU-first by design, so if your players are scattered across North America and Asia, check which location (and which CPU generation) sits nearest them. CloudNord's refund window is **3 days**. Verify performance fast. And the 8/10 is for the overall product; at the entry tier you're trading BisectHosting's RAM-per-dollar lead for CloudNord's CPU disclosure.
+Honest tradeoffs: CloudNord is EU-first by design, so if your players are scattered across North America and Asia, check which location (and which CPU generation) sits nearest them. CloudNord's refund window is **3 days**. Verify performance fast. And the 8.7/10 is for the overall product; at the entry tier you're trading BisectHosting's RAM-per-dollar lead for CloudNord's CPU disclosure.
 
 **Best for:** European-based servers where single-thread CPU clock is the bottleneck (modded, heavy redstone, large worlds).
 

@@ -36,8 +36,8 @@ For modded Minecraft, single-thread CPU clock matters more than RAM headroom or 
 
 | Rank | Provider | From | Panel | Best for | Rating |
 |---|---|---|---|---|---|
-| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | Pterodactyl-like | Disclosed DDR5/DDR4 with ECC where supported, for memory-sensitive modpacks | 7.0 |
-| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | Pterodactyl (customised) | Named Ryzen 9 7900/7950X and EPYC 4545P on newest nodes + every major launcher supported | 8.0 |
+| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | Pterodactyl-like | Disclosed DDR5/DDR4 with ECC where supported, for memory-sensitive modpacks | 9.0 |
+| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | Pterodactyl (customised) | Named Ryzen 9 7900/7950X and EPYC 4545P on newest nodes + every major launcher supported | 8.7 |
 | 3 | [BisectHosting](/reviews/bisecthosting/) | $5.99/mo | Starbase | Largest one-click library (2,300+) and 21 locations | 8.0 |
 | 4 | [Apex Hosting](/reviews/apex-hosting/) | $4.49/mo | Custom Multicraft | Mainstream polish + Ryzen 9 7950X on the EX premium tier | 8.2 |
 
