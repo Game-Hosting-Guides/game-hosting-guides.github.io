@@ -25,14 +25,14 @@ What's worth paying for at this price: a **disclosed CPU model**, a **datacenter
 
 We've reviewed all six providers below. This ranking is specifically about **disclosed value at the budget end**, not raw RAM-per-dollar. Our [full Minecraft hosting comparison](/best-minecraft-server-hosting/) covers the broader picture.
 
-**Update, December 2026:** several hosts on this list have raised their entry prices since we first published it. ServerPrism now lists $6.58/mo for 2 GB ($4.61/mo billed yearly) and CloudNord $5.19/mo for 4 GB ($3.89 with its current promo), so at monthly list prices our top two picks are no longer under $5. The ranking is based on hardware disclosure, so we've kept it and updated the prices below.
+**Update, December 2026:** several hosts on this list have raised their entry prices since we first published it. ServerPrism now lists $6.58/mo for 2 GB ($4.61/mo billed yearly; $5.59 monthly or $3.92 yearly with its HOLIDAY15 code) and CloudNord $5.19/mo for 4 GB ($3.89 with its XMAS25 code), so at monthly list prices our top two picks are no longer under $5, though both current codes (15% and 25% off for life, respectively) bring them back under it. The ranking is based on hardware disclosure, so we've kept it and updated the prices below.
 
 ## Our top picks at a glance
 
 | Rank | Provider | From | RAM | CPU disclosed? | Locations | Our rating |
 |---|---|---|---|---|---|---|
-| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo | 2 GB | Yes (Ryzen 9 + DDR5 ECC) | NA/EU/Asia/AU | 7 / 10 |
-| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo | 4 GB | Yes (Ryzen 7 7700 / i9-11900K) | EU + global | 8 / 10 |
+| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | 2 GB | Yes (Ryzen 9 + DDR5 ECC) | NA/EU/Asia/AU | 7 / 10 |
+| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | 4 GB | Yes (Ryzen 7 7700 / i9-11900K) | EU + global | 8 / 10 |
 | 3 | [BisectHosting](/reviews/bisecthosting/) | $5.99/mo | 2 GB | No | 21 | 8 / 10 |
 | 4 | [Shockbyte](/reviews/shockbyte/) | $2.50/mo | 1 GB | Yes (node varies) | 8 | 7 / 10 |
 | 5 | [Apex Hosting](/reviews/apex-hosting/) | $4.49/mo | 1 GB | No (base tier) | 18 | 8.2 / 10 |
@@ -46,7 +46,7 @@ We also weighted RAM at headline price, datacenter coverage, modpack/plugin supp
 
 ## 1. ServerPrism
 
-[ServerPrism](/reviews/serverprism/) takes the top slot because it offers **the best disclosed hardware in this price band, full stop**: 2 GB at $6.58/mo ($4.61/mo billed yearly) on **Ryzen 9-series CPUs with DDR5 ECC memory and PCIe Gen4 NVMe storage**. ECC RAM at a budget tier is genuinely unusual: fewer memory-corruption-related crashes on long-running worlds. Combined with a current-gen Ryzen 9, this is the kind of stack we'd expect at twice the price.
+[ServerPrism](/reviews/serverprism/) takes the top slot because it offers **the best disclosed hardware in this price band, full stop**: 2 GB at $6.58/mo ($4.61/mo billed yearly, or $3.92 with HOLIDAY15) on **Ryzen 9-series CPUs with DDR5 ECC memory and PCIe Gen4 NVMe storage**. ECC RAM at a budget tier is genuinely unusual: fewer memory-corruption-related crashes on long-running worlds. Combined with a current-gen Ryzen 9, this is the kind of stack we'd expect at twice the price.
 
 The second reason: **you can split one plan across multiple servers, proxies, and bots**. Unique at this tier. If you start with survival and later add a Velocity proxy, lobby, or Discord bot, you carve up the resources you already have rather than buying a second plan.
 

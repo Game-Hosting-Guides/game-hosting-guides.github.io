@@ -17,8 +17,8 @@ The full comparison page with disclosed CPU specs, locations, and pricing is at:
 
 | Provider | Rating | From (USD/mo) | RAM at entry | Standout | Full review |
 |---|---|---|---|---|---|
-| **ServerPrism** | **9.0 / 10** | $6.58 | 2 GB | Disclosed Ryzen 9 + DDR5 ECC RAM + split-plan billing | [Read](https://gamehostingguides.com/reviews/serverprism/) |
-| **CloudNord** | **8.7 / 10** | $5.19 | 4 GB | Published Ryzen 7 7700 boosting to 4.9 GHz at entry tier | [Read](https://gamehostingguides.com/reviews/cloudnord/) |
+| **ServerPrism** | **9.0 / 10** | $6.58 ($5.59 with HOLIDAY15) | 2 GB | Disclosed Ryzen 9 + DDR5 ECC RAM + split-plan billing | [Read](https://gamehostingguides.com/reviews/serverprism/) |
+| **CloudNord** | **8.7 / 10** | $5.19 ($3.89 with XMAS25) | 4 GB | Published Ryzen 7 7700 boosting to 4.9 GHz at entry tier | [Read](https://gamehostingguides.com/reviews/cloudnord/) |
 | Nodecraft | 8.5 / 10 | $5.96 | 2 GB | Switch between 59+ games on the same server | [Read](https://gamehostingguides.com/reviews/nodecraft/) |
 | Apex Hosting | 8.2 / 10 | $4.49 | 1 GB | 18 datacenters and one-click modpacks | [Read](https://gamehostingguides.com/reviews/apex-hosting/) |
 | BisectHosting | 8 / 10 | $5.99 | 2 GB | 2,300+ modpack library across 21 locations | [Read](https://gamehostingguides.com/reviews/bisecthosting/) |

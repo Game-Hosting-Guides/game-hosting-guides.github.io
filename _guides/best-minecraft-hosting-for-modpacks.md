@@ -34,8 +34,8 @@ For modded Minecraft, single-thread CPU clock matters more than RAM headroom or 
 
 | Rank | Provider | From | Panel | Best for | Rating |
 |---|---|---|---|---|---|
-| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo | Pterodactyl-like | Disclosed Ryzen 9-series + DDR5 ECC for memory-sensitive modpacks | 7.0 |
-| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo | Pterodactyl (customised) | Disclosed Ryzen 7 7700 at 4.9 GHz + every major launcher supported | 8.0 |
+| 1 | [ServerPrism](/reviews/serverprism/) | $6.58/mo ($5.59 with HOLIDAY15) | Pterodactyl-like | Disclosed Ryzen 9-series + DDR5 ECC for memory-sensitive modpacks | 7.0 |
+| 2 | [CloudNord](/reviews/cloudnord/) | $5.19/mo ($3.89 with XMAS25) | Pterodactyl (customised) | Disclosed Ryzen 7 7700 at 4.9 GHz + every major launcher supported | 8.0 |
 | 3 | [BisectHosting](/reviews/bisecthosting/) | $5.99/mo | Starbase | Largest one-click library (2,300+) and 21 locations | 8.0 |
 | 4 | [Apex Hosting](/reviews/apex-hosting/) | $4.49/mo | Custom Multicraft | Mainstream polish + Ryzen 9 7950X on the EX premium tier | 8.2 |
 
@@ -55,7 +55,7 @@ ServerPrism's **split-plan model** also matters: modpack server, database, and D
 
 **Best modpack RAM tier:** 6–8GB for most popular packs (ATM9, Create-based packs with 8 players). 10–12GB for Better Minecraft, kitchen-sink packs, or networks with multiple sub-services.
 
-**Watch out for:** the one-click modpack library is meaningfully smaller than BisectHosting's. The panel covers the major installers, but if you specifically want a 2,300-pack catalogue, this isn't the host. The hardware advantage is real; the install-time convenience advantage isn't. Entry pricing starts at **$6.58/mo** for 2 GB ($4.61/mo billed yearly); the [full ServerPrism review](/reviews/serverprism/) breaks down the split-plan ladder.
+**Watch out for:** the one-click modpack library is meaningfully smaller than BisectHosting's. The panel covers the major installers, but if you specifically want a 2,300-pack catalogue, this isn't the host. The hardware advantage is real; the install-time convenience advantage isn't. Entry pricing starts at **$6.58/mo** for 2 GB ($4.61/mo billed yearly; $5.59 or $3.92 with the HOLIDAY15 code); the [full ServerPrism review](/reviews/serverprism/) breaks down the split-plan ladder.
 
 ## 2. CloudNord: best published CPU clock for the price
 
@@ -65,7 +65,7 @@ Their one-click installer covers an unusually broad set of launchers: **CurseFor
 
 **Best modpack RAM tier:** 6–8GB for most popular packs. Because the 4.9 GHz CPU is doing real work for you, you don't need to over-spec RAM to compensate for a weak core, a common trap on cheaper hosts.
 
-**Watch out for:** CloudNord is smaller-scale than BisectHosting or Apex. The panel is solid, but if your idea of comfort is "the biggest brand on Reddit," that's not them. Entry pricing is **$5.19/mo** for 4 GB ($3.89 with the current promo); see the [full CloudNord review](/reviews/cloudnord/).
+**Watch out for:** CloudNord is smaller-scale than BisectHosting or Apex. The panel is solid, but if your idea of comfort is "the biggest brand on Reddit," that's not them. Entry pricing is **$5.19/mo** for 4 GB ($3.89 with the XMAS25 code, 25% off for life); see the [full CloudNord review](/reviews/cloudnord/).
 
 ## 3. BisectHosting: biggest one-click modpack library
 

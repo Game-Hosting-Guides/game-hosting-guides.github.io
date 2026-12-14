@@ -9,6 +9,9 @@ date: 2026-05-24
 last_updated: 2026-12-14
 locations: ["London, UK", "Amsterdam, NL", "Nuremberg, DE", "New York, US", "Los Angeles, US", "Toronto, CA", "São Paulo, BR", "Mumbai, IN", "Singapore", "Sydney, AU"]
 starting_price_usd: 5.19
+promo_price_usd: 3.89
+promo_code: "XMAS25"
+promo_note: "25% off for life, applied automatically at checkout (Christmas sale, December 2026)"
 starting_ram_gb: 4
 cpu: "AMD Ryzen 7 7700 (4.9 GHz boost) or Intel Core i9-11900K, depending on node"
 storage: "NVMe SSD, 20-160 GB per plan (100 GiB soft cap by default)"

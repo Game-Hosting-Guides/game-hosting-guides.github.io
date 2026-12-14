@@ -30,7 +30,7 @@ faq:
   <div><span class="num">{{ page.last_updated | date: "%b %Y" }}</span><span class="label">Last updated</span></div>
 </div>
 
-> **Methodology:** every provider listed here has a [full review](#full-reviews). Pricing reflects the cheapest publicly listed Minecraft plan in USD as of the review's `last_updated` date. CPU and RAM allocation type (dedicated vs shared) is taken from the provider's own published specifications; when undisclosed, we say so rather than guess.
+> **Methodology:** every provider listed here has a [full review](#full-reviews). Pricing reflects the cheapest publicly listed Minecraft plan in USD as of the review's `last_updated` date. Where a host's current promo code discounts every renewal (not just the first invoice), we also show that price; these codes are time-limited. CPU and RAM allocation type (dedicated vs shared) is taken from the provider's own published specifications; when undisclosed, we say so rather than guess.
 
 ## Comparison table
 
@@ -41,7 +41,7 @@ faq:
 <tbody>
 {% assign reviews = site.reviews | sort: "rating" | reverse %}{% for r in reviews %}<tr>
   <td><strong>{{ r.provider_name }}</strong> <span class="rating-chip">★ {{ r.rating }}</span></td>
-  <td>${{ r.starting_price_usd }}/mo</td>
+  <td>${{ r.starting_price_usd }}/mo{% if r.promo_price_usd %}<span class="promo-price" title="{{ r.promo_note }}">${{ r.promo_price_usd }} with {{ r.promo_code }}</span>{% endif %}</td>
   <td>{{ r.starting_ram_gb }} GB</td>
   <td>{{ r.cpu | truncate: 60 }}</td>
   <td>{{ r.locations | join: ", " | truncate: 80 }}</td>
@@ -74,7 +74,7 @@ faq:
     <h3>{{ r.provider_name }}</h3>
     <p>{{ r.description }}</p>
     <div class="card-meta">
-      <span><strong>From</strong> ${{ r.starting_price_usd }}/mo</span>
+      <span><strong>From</strong> ${{ r.starting_price_usd }}/mo</span>{% if r.promo_price_usd %}<span class="promo-price-card"><strong>With {{ r.promo_code }}</strong> ${{ r.promo_price_usd }}/mo</span>{% endif %}
       <span><strong>RAM</strong> {{ r.starting_ram_gb }} GB</span>
     </div>
   </a>

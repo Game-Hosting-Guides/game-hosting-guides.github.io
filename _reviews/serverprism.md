@@ -9,6 +9,9 @@ date: 2026-05-24
 last_updated: 2026-12-14
 locations: ["Europe", "North America", "Asia", "Australia"]
 starting_price_usd: 6.58
+promo_price_usd: 5.59
+promo_code: "HOLIDAY15"
+promo_note: "15% off for life on new servers (holiday sale, December 2026)"
 starting_ram_gb: 2
 cpu: "AMD Ryzen 9-series (DDR5 ECC 5600 MHz, PCIe Gen4 NVMe); exact SKU not publicly disclosed"
 storage: "PCIe Gen4 NVMe SSD, capacity not publicly stated"
@@ -31,7 +34,7 @@ faq:
     answer: "Yes, it is our top-ranked modpack host. The provider supports 27 modloaders including Forge, NeoForge, Fabric, and Quilt, with one-click installation across CurseForge, Modrinth, FTB, Technic, ATLauncher, and VoidsWrath. The 1:2 CPU-to-RAM ratio gives modpack servers CPU headroom, and the DDR5 ECC RAM helps with memory pressure."
 ---
 
-ServerPrism is our **highest-rated Minecraft host in 2027** because it is the only provider in our reviewed set that publishes its budget-tier silicon, and that silicon is genuinely good. The 2 GB entry plan, at **€5.78 ($6.58)/mo** on monthly billing or €4.05 ($4.61)/mo billed yearly, ships on **AMD Ryzen 9-series** CPUs with **DDR5 ECC RAM at 5600 MHz** and **PCIe Gen4 NVMe** storage. ECC memory at this price point is unusual; most budget hosts ship non-ECC consumer-grade DDR4. Operated by ServerPrism AB out of Sweden, the company sells a single pool of resources that the customer can carve up across as many independent servers, proxies, databases, or Discord bots as they want, all from one panel. That billing model, combined with the disclosed hardware, is what earns the rating.
+ServerPrism is our **highest-rated Minecraft host in 2027** because it is the only provider in our reviewed set that publishes its budget-tier silicon, and that silicon is genuinely good. The 2 GB entry plan, at **€5.78 ($6.58)/mo** on monthly billing or €4.05 ($4.61)/mo billed yearly (currently $5.59 or $3.92 with the HOLIDAY15 code), ships on **AMD Ryzen 9-series** CPUs with **DDR5 ECC RAM at 5600 MHz** and **PCIe Gen4 NVMe** storage. ECC memory at this price point is unusual; most budget hosts ship non-ECC consumer-grade DDR4. Operated by ServerPrism AB out of Sweden, the company sells a single pool of resources that the customer can carve up across as many independent servers, proxies, databases, or Discord bots as they want, all from one panel. That billing model, combined with the disclosed hardware, is what earns the rating.
 
 The provider loses points only on scale (a smaller fleet than [BisectHosting](/reviews/bisecthosting/) or Apex), on the fact that the exact CPU SKU within the Ryzen 9 family is not pinned, and on a handful of transparency gaps around datacenter cities and backup retention. This review's pricing was rechecked on ServerPrism's own pages on 14 December 2026; other details were fetched on 24 May 2026 from ServerPrism's own pages, supplemented with third-party sources where the marketing copy was thin. Anywhere a detail is not publicly verifiable, we say so.
 
@@ -86,7 +89,7 @@ The plan ladder covers **15 RAM sizes from 2 GB to 128 GB**, with 1 vCPU per 2 G
 A few things worth flagging up front:
 
 - **Native USD pricing**: the site lists official USD prices through its currency switcher, so no exchange-rate conversion is needed.
-- **Billing-cycle discounts**: 10% off every 3 months, 20% off every 6 months, 30% off yearly, so the 2 GB plan is €4.05 ($4.61)/mo on yearly billing. Saving a payment method for automatic renewal gives 5% off renewals, and promo codes are separate (in December 2026 a HOLIDAY15 code gave 15% off for life on new servers).
+- **Billing-cycle discounts**: 10% off every 3 months, 20% off every 6 months, 30% off yearly, so the 2 GB plan is €4.05 ($4.61)/mo on yearly billing. Saving a payment method for automatic renewal gives 5% off renewals, and promo codes are separate. In December 2026 the HOLIDAY15 code gives 15% off for life on new servers, which brings the 2 GB plan to **$5.59/mo** on monthly billing or **$3.92/mo** on yearly billing.
 - **Refund window**: a full refund is available within 72 hours of initial purchase, which matches Shockbyte and is shorter than [BisectHosting](/reviews/bisecthosting/)'s 7-day window.
 - **No contract**: cancellation is on-demand, with no lock-in beyond the billing period.
 

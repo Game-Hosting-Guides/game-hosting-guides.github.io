@@ -858,7 +858,8 @@ table:has(.rating-chip) tbody td:last-child { white-space: nowrap; text-align: r
   .scorecard .rating { flex-direction: row; align-items: baseline; gap: 10px; }
   .scorecard .rating::before { margin: 0; }
   .scorecard .rating strong { font-size: 1.7rem; }
-  @media (max-width: 760px) {
+}
+@media (max-width: 760px) {
   body { font-size: 16px; }
   .wrap { padding: 0 18px; }
   .content { padding: 28px 18px 64px; }
@@ -934,3 +935,15 @@ table:has(.rating-chip) tbody td:last-child { white-space: nowrap; text-align: r
   nav a { font-size: 0.82rem; padding: 6px 7px; }
   nav .nav-cta { font-size: 0.78rem; padding: 6px 11px; }
 }
+
+/* Promo price shown under a host's list price when its current code discounts
+   every renewal (set via promo_price_usd / promo_code in the review's front matter). */
+.promo-price {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-strong);
+  white-space: nowrap;
+}
+.promo-price-card { color: var(--accent-strong); }
