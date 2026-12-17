@@ -1,19 +1,23 @@
 ---
 title: "How To Setup ANY Modded Minecraft Server in Under a Minute"
-description: "Setting up a Minecraft modpack server is way easier than most people think.  In this video, I’ll show you how to quickly create a modpack server using S…"
+description: "Read more about this video:  Compare the best Minecraft server hosting providers:  Setting up a Minecraft modpack server is way easier than most people…"
 video_id: "xXVR9_1dx3Y"
 video_url: "https://www.youtube.com/shorts/xXVR9_1dx3Y"
 video_type: "short"
 thumbnail: "https://i1.ytimg.com/vi/xXVR9_1dx3Y/hqdefault.jpg"
 image: "https://i1.ytimg.com/vi/xXVR9_1dx3Y/hqdefault.jpg"
 published: "2026-05-28"
-last_updated: "2026-11-29"
+last_updated: "2026-12-17"
 channel_name: "Game Hosting Guides"
 channel_url: "https://www.youtube.com/@GameHostingGuides"
 mentioned_providers: ["ServerPrism"]
 ---
 
 ## The 30-second version
+
+Read more about this video:
+
+Compare the best Minecraft server hosting providers:
 
 Setting up a Minecraft modpack server is way easier than most people think.
 

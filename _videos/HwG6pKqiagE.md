@@ -1,19 +1,21 @@
 ---
 title: "Minecraft Self-Hosting vs Paid Hosting"
-description: "Minecraft Self-Hosting vs Paid Hosting  In this quick GameHostingGuide, we compare the two main ways to host a Minecraft server with the latest Wilderne…"
+description: "Compare the best Minecraft server hosting providers:  Minecraft Self-Hosting vs Paid Hosting  In this quick GameHostingGuide, we compare the two main wa…"
 video_id: "HwG6pKqiagE"
 video_url: "https://www.youtube.com/shorts/HwG6pKqiagE"
 video_type: "short"
 thumbnail: "https://i1.ytimg.com/vi/HwG6pKqiagE/hqdefault.jpg"
 image: "https://i1.ytimg.com/vi/HwG6pKqiagE/hqdefault.jpg"
 published: "2026-09-22"
-last_updated: "2026-11-30"
+last_updated: "2026-12-17"
 channel_name: "Game Hosting Guides"
 channel_url: "https://www.youtube.com/@GameHostingGuides"
 mentioned_providers: ["ServerPrism", "Server.pro"]
 ---
 
 ## The 30-second version
+
+Compare the best Minecraft server hosting providers:
 
 Minecraft Self-Hosting vs Paid Hosting
 
