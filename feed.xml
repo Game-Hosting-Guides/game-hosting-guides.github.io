@@ -1,0 +1,55 @@
+---
+layout: null
+permalink: /feed.xml
+sitemap: false
+---
+{%- comment -%}
+Atom feed of the site's content. jekyll-feed only covers _posts, and this site
+publishes everything as collections, so this template merges reviews, guides,
+modpack pages, and (indexable) videos. Entries are ordered by first-published
+date, newest first; <updated> carries each item's last_updated date.
+{%- endcomment -%}
+{%- assign all = site.reviews | concat: site.guides | concat: site.modpacks | concat: site.videos -%}
+{%- assign keys = "" | split: "" -%}
+{%- for d in all -%}
+  {%- if d.noindex -%}{%- continue -%}{%- endif -%}
+  {%- assign pub = d.date | default: d.published | date: "%Y-%m-%d" -%}
+  {%- if d.collection == "videos" -%}{%- assign pub = d.published | date: "%Y-%m-%d" -%}{%- endif -%}
+  {%- assign key = pub | append: "::" | append: d.url -%}
+  {%- assign keys = keys | push: key -%}
+{%- endfor -%}
+{%- assign keys = keys | sort | reverse -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>{{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ '/' | absolute_url }}" rel="alternate" type="text/html"/>
+  <id>{{ '/feed.xml' | absolute_url }}</id>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <icon>{{ '/assets/img/logo.jpg' | absolute_url }}</icon>
+  <author><name>{{ site.author.name | xml_escape }}</name><uri>{{ site.author.url | absolute_url }}</uri></author>
+{%- for key in keys limit: 40 %}
+  {%- assign url = key | split: "::" | last -%}
+  {%- assign d = all | where: "url", url | first -%}
+  {%- assign pub = key | split: "::" | first -%}
+  {%- assign upd = d.last_updated | default: pub | date: "%Y-%m-%d" -%}
+  {%- if upd < pub -%}{%- assign upd = pub -%}{%- endif -%}
+  {%- case d.collection -%}
+    {%- when "reviews" -%}{%- assign cat = "Review" -%}
+    {%- when "guides" -%}{%- assign cat = "Guide" -%}
+    {%- when "modpacks" -%}{%- assign cat = "Modpack hosting" -%}
+    {%- else -%}{%- assign cat = "Video" -%}
+  {%- endcase %}
+  <entry>
+    <title type="html">{{ d.title | xml_escape }}</title>
+    <link href="{{ d.url | absolute_url }}" rel="alternate" type="text/html"/>
+    <id>{{ d.url | absolute_url }}</id>
+    <published>{{ pub }}T00:00:00+00:00</published>
+    <updated>{{ upd }}T00:00:00+00:00</updated>
+    <category term="{{ cat }}"/>
+    <summary type="html">{{ d.description | default: d.excerpt | strip_html | xml_escape }}</summary>
+    <author><name>{{ site.author.name | xml_escape }}</name></author>
+  </entry>
+{%- endfor %}
+</feed>
