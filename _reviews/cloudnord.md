@@ -154,7 +154,6 @@ Trustpilot sentiment as of May 2026 is strongly positive, with reviewers repeate
 ### Cons
 
 - **3-day refund window** (from server creation; a valid reason is required) is shorter than industry norm (Apex offers 7 days). The single biggest gap in the offer.
-- **GBP-default pricing** means headline USD/EUR figures move with FX; not ideal if you want a predictable bill.
 - **Pterodactyl learning curve** is steeper than Multicraft if you are migrating from Apex or Shockbyte.
 - **Smaller than BisectHosting / Apex / Nodecraft**: smaller knowledge base, smaller support team.
 - **Thin coverage outside Europe and North America**: three Asia-Pacific locations, one in South America, and no Australian location listed.

@@ -11,7 +11,7 @@ locations: ["Seattle", "San Jose", "Denver", "Dallas", "Houston", "Chicago", "At
 starting_price_usd: 5.96
 starting_ram_gb: 2
 cpu: "AMD Ryzen 9 and AMD EPYC (specific SKUs not publicly disclosed)"
-storage: "SSD (capacity not publicly disclosed per tier)"
+storage: "NVMe SSD (capacity not publicly disclosed per tier)"
 ddos_protection: true
 modpack_support: true
 control_panel: "NodePanel"

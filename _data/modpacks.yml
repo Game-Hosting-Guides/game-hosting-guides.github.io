@@ -311,3 +311,788 @@ packs:
       - "https://www.curseforge.com/minecraft/modpacks/rlcraft"
       - "https://www.curseforge.com/api/v1/mods/285109/files/4612979/additional-files"
       - "https://mediafilez.forgecdn.net/files/4612/990/RLCraft%20Server%20Pack%201.12.2%20-%20Release%20v2.9.3.zip"
+
+# Modpack server hosting data, batch A.
+# Researched 2026-12-21. Download counts are CurseForge lifetime totals read from
+# api.cfwidget.com on 2026-12-21. Pack versions, loaders and file lists come from the
+# CurseForge site API (www.curseforge.com/api/v1/mods/<id>/files...), the pack manifests,
+# the official server packs (read over HTTP with range requests) and, for FTB StoneBlock 4,
+# the FTB modpacks API. Fields that could not be confirmed are set to "unknown" or null.
+# Candidates checked and not picked (lower CurseForge downloads): FTB Skies 2 (622,476),
+# Monifactory (474,698), FTB StoneBlock 3 (1,495,304; superseded by StoneBlock 4), FTB Skies (69,104).
+
+  - slug: "skyfactory-4"
+    name: "SkyFactory 4"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/skyfactory-4"
+    downloads:
+      count: 14321698
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/skyfactory-4"
+    latest_version: "4.2.4"
+    minecraft_version: "1.12.2"
+    loader: "Forge"
+    mod_count:
+      approx: 200
+      source: "4.2.4 client manifest lists 202 projects; the official server pack contains 202 mod jars"
+    java_version: "Java 8 (implied by Forge 1.12.2, which does not run on newer Java; not stated in the server pack or on the pack page)"
+    server_pack:
+      available: true
+      file: "SkyFactory-4_Server_4_2_4.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/skyfactory-4/files/3565687"
+      notes: "Listed under Additional Files of 4.2.4 (December 2021, still the latest release). Includes Forge 14.23.5.2860 installer, Install.sh / Install.bat, ServerStart.sh / ServerStart.bat, settings.sh / settings.bat for RAM and Java options, README.txt, UPDATE-GUIDE.txt and a multiplayer instructions PDF."
+    ram_official:
+      quote: "Recommended Min Memory is 4GB (You can run it on 2GB but it's not ideal)"
+      context: "From README.txt in the official server pack, which also warns that the server 'does use a fair amount of RAM' and is taxing on the CPU, especially with many users. The shipped settings.sh / settings.bat default to MIN_RAM=1024M and MAX_RAM=4096M."
+      source: "https://www.curseforge.com/minecraft/modpacks/skyfactory-4/files/3565687"
+    ram_recommended:
+      small: 8
+      medium: 10
+      large: 12
+    ram_basis: "pack author (4 GB minimum), scaled up for groups by estimate from mod count"
+    summary: "SkyFactory 4 is Darkosto's classic skyblock pack for Forge 1.12.2. You start on a tree in the void and grow resources with Sky Orchards resource trees instead of sieving, then automate with Applied Energistics 2, Mekanism, Thermal, Industrial Foregoing and more. It has 30+ world types, advancement-based goals and an optional prestige system that unlocks mods and items."
+    server_notes:
+      - note: "Run Install.sh (or Install.bat) once to install Forge, accept the EULA in eula.txt, then start with ServerStart.sh / ServerStart.bat. Set RAM in settings.sh / settings.bat (MAX_RAM defaults to 4096M)."
+        source: "https://www.curseforge.com/minecraft/modpacks/skyfactory-4/files/3565687"
+      - note: "Pick the world type before the first start. The shipped server.properties uses level-type=DEFAULT with generator-settings={\"Topography-Preset\":\"Sky Factory 4\"}; the wiki lists the settings for every other world type (Skygrid, CompactSky, Stone Factory and more)."
+        source: "https://github.com/Darkosto/SkyFactory4Issues/wiki/Multiplayer-Instructions"
+      - note: "Players do not get their own island automatically. Use /topography island new <player> or /topography island home <player> (or a command block) to create islands, and Together Forever for teams."
+        source: "https://github.com/Darkosto/SkyFactory4Issues/wiki/Multiplayer-Instructions"
+      - note: "Prestige is off on servers unless you set B:\"Prestige Enabled Default\"=true in config/prestige.cfg, and you must redo that change after every server update. When all players vote to close the Parabox loop the server has to restart, and the shipped ServerStart.sh does not restart on its own, so use your host's auto-restart."
+        source: "https://github.com/Darkosto/SkyFactory4Issues/wiki/Multiplayer-Instructions"
+      - note: "When updating, back up the world and prestige folders, delete config, mods, oresources, resources and scripts, copy in the new server files and rerun the install script. The pack team notes the ATLauncher server files are not the same as the CurseForge ones."
+        source: "https://www.curseforge.com/minecraft/modpacks/skyfactory-4/files/3565687"
+      - note: "The shipped server.properties sets allow-flight=true, enable-command-block=true, spawn-protection=0, view-distance=10 and max-tick-time=60000. spark is not in the pack; Clumps is."
+        source: "https://www.curseforge.com/minecraft/modpacks/skyfactory-4/files/3565687"
+    faq:
+      - question: "How much RAM does a SkyFactory 4 server need?"
+        answer: "The pack's server README recommends at least 4 GB, and the start scripts default to 4 GB. Skyblock players automate heavily, so with about 200 mods we recommend 8 GB for 1-5 players, 10 GB for 6-15 and 12 GB for 16-30."
+      - question: "How do I enable prestige on a SkyFactory 4 server?"
+        answer: "Set B:\"Prestige Enabled Default\"=true in config/prestige.cfg before players join. Prestige is per player, is not shared with single player, and the setting must be reapplied after each server update."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/skyfactory-4"
+      - "https://www.curseforge.com/minecraft/modpacks/skyfactory-4"
+      - "https://www.curseforge.com/api/v1/mods/296062/files/3565683/additional-files"
+      - "https://mediafilez.forgecdn.net/files/3565/687/SkyFactory-4_Server_4_2_4.zip"
+      - "https://mediafilez.forgecdn.net/files/3565/683/SkyFactory%204-4.2.4.zip"
+      - "https://github.com/Darkosto/SkyFactory4Issues/wiki/Multiplayer-Instructions"
+
+  - slug: "atm9"
+    name: "All the Mods 9 (ATM9)"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9"
+    downloads:
+      count: 13726410
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/all-the-mods-9"
+    latest_version: "1.1.1"
+    minecraft_version: "1.20.1"
+    loader: "Forge"
+    mod_count:
+      approx: 430
+      source: "CurseForge description says 'over 400 mods'; the 1.1.1 client manifest lists 435 projects and Server-Files-1.1.1.zip contains 418 mod jars"
+    java_version: "Java 17 (stated: the official start scripts print 'Minecraft 1.20.1 requires Java 17' and exit if Java is older than 17)"
+    server_pack:
+      available: true
+      file: "Server-Files-1.1.1.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9/files/7097957"
+      notes: "Listed under Additional Files of 1.1.1 (October 2025). The zip unpacks into a Server-Files-1.1.1 folder with startserver.sh / startserver.bat, user_jvm_args.txt and the Forge 47.4.0 installer, which the scripts run on first start."
+    ram_official:
+      quote: "-Xms4G -Xmx8G"
+      context: "Default heap set in user_jvm_args.txt of the official Server-Files-1.1.1.zip (the file comment says 'A good default for a modded server is 4GB'). This is a shipped default, not a per-player recommendation."
+      source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9/files/7097957"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count"
+    summary: "All the Mods 9 is the ATM team's kitchen-sink pack for Forge 1.20.1, with over 400 mods and a quest book. It packs the big tech and magic mods (Mekanism, Applied Energistics 2, Create, GregTech CEu, Ars Nouveau, Botania and more) and ends with crafting the ATM Star, with the Gregstar as an optional extra challenge."
+    server_notes:
+      - note: "Run it on Java 17. The official startserver scripts check the Java version and exit if it is older than 17. Set ATM9_JAVA to point at a specific Java install."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9/files/7097957"
+      - note: "The server pack defaults to 8 GB max heap (-Xmx8G in user_jvm_args.txt). Raise -Xmx there for more players or large Mekanism/AE2 bases."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9/files/7097957"
+      - note: "On first launch the scripts write allow-flight=true and max-tick-time=180000 to server.properties and restart the server automatically after a crash or stop (set ATM9_RESTART=false to turn that off)."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9/files/7097957"
+      - note: "FTB Chunks and FTB Ranks ship in the server pack, so players can claim and force-load chunks. Cap force-loaded chunks per player on a shared server, because every loaded factory chunk costs tick time."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9/files/7097957"
+      - note: "spark, ModernFix, FerriteCore and Clumps are included, so you can profile lag with /spark profiler. Chunky is not included; add it if you want to pregenerate the world."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9/files/7097957"
+    faq:
+      - question: "How much RAM does an ATM9 server need?"
+        answer: "The official server files default to 8 GB (-Xmx8G), which works for a few players. With over 400 mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "What Java version does an ATM9 server need?"
+        answer: "Java 17. ATM9 runs on Minecraft 1.20.1 with Forge, and the official start scripts refuse to run on anything older than Java 17."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/all-the-mods-9"
+      - "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9"
+      - "https://www.curseforge.com/api/v1/mods/715572/files/7097953/additional-files"
+      - "https://mediafilez.forgecdn.net/files/7097/957/Server-Files-1.1.1.zip"
+      - "https://mediafilez.forgecdn.net/files/7097/953/All%20the%20Mods%209-1.1.1.zip"
+
+  - slug: "craftoria"
+    name: "Craftoria"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/craftoria"
+    downloads:
+      count: 3229909
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/craftoria"
+    latest_version: "1.37.0"
+    minecraft_version: "1.21.1"
+    loader: "NeoForge"
+    mod_count:
+      approx: 500
+      source: "The 1.37.0 client manifest lists 560 projects, but that includes shader and resource packs; the server setup config skips 27 client-only projects. The exact server mod jar count was not confirmed because the server pack downloads the mods on first run."
+    java_version: "Java 21 (stated: the server pack README says '*** Java 21 or Java 25 is required ***')"
+    server_pack:
+      available: true
+      file: "Craftoria-Server-1.37.0.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/craftoria/files/8874371"
+      notes: "Listed under Additional Files of 1.37.0 (September 2026). It is a small ServerStarter bundle (README.md, server-setup-config.yaml, startserver.sh / startserver.bat): on first run it downloads ServerStarter 2.4.1 from GitHub, the client pack from the CurseForge CDN and NeoForge 21.1.249, so the machine needs internet access."
+    ram_official:
+      quote: "maxRam: 5G / minRam: 3G"
+      context: "Shipped launch defaults in server-setup-config.yaml of the official server pack. This is a default heap, not a per-player recommendation."
+      source: "https://www.curseforge.com/minecraft/modpacks/craftoria/files/8874371"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count"
+    summary: "Craftoria is Team AOF's large NeoForge 1.21.1 pack mixing tech, magic, exploration and building, with 1000+ quests guiding progression. It includes Create and many Create addons, Mekanism, Applied Energistics 2 and a wide spread of magic, worldgen and decoration mods."
+    server_notes:
+      - note: "Use Java 21 or Java 25, as the server README requires. Run startserver.sh (or .bat), answer 'true' to the EULA prompt, and let it download the pack and NeoForge on first start."
+        source: "https://www.curseforge.com/minecraft/modpacks/craftoria/files/8874371"
+      - note: "RAM is set in server-setup-config.yaml (launch: maxRam 5G, minRam 3G). 5 GB is low for a pack this size, so raise maxRam before inviting a group. autoRestart is false by default; set it to true if your host does not restart crashed servers."
+        source: "https://www.curseforge.com/minecraft/modpacks/craftoria/files/8874371"
+      - note: "The server setup already skips client-only mods such as Iris, Sodium/Embeddium, Entity Model/Texture Features and Fancy Menu, so do not copy a client mods folder onto the server."
+        source: "https://www.curseforge.com/minecraft/modpacks/craftoria/files/8874371"
+      - note: "spark, ModernFix, FerriteCore, Clumps, Concurrent Chunk Management Engine and FTB Chunks are in the pack, so you can profile lag with /spark and let players claim chunks. Chunky is not in the mod list; add it to pregenerate."
+        source: "https://mediafilez.forgecdn.net/files/8874/369/Craftoria-1.37.0.zip"
+      - note: "The pack page names BisectHosting as its official server partner. That is a sponsorship, not a requirement; any host that runs NeoForge 1.21.1 on Java 21 works."
+        source: "https://www.curseforge.com/minecraft/modpacks/craftoria"
+    faq:
+      - question: "How much RAM does a Craftoria server need?"
+        answer: "The official server config only defaults to 5 GB. With roughly 500 mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "What Java version does a Craftoria server need?"
+        answer: "Java 21 or Java 25. Craftoria runs on Minecraft 1.21.1 with NeoForge, and the server README says one of those two is required."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/craftoria"
+      - "https://www.curseforge.com/minecraft/modpacks/craftoria"
+      - "https://www.curseforge.com/api/v1/mods/1039252/files/8874369/additional-files"
+      - "https://mediafilez.forgecdn.net/files/8874/371/Craftoria-Server-1.37.0.zip"
+      - "https://mediafilez.forgecdn.net/files/8874/369/Craftoria-1.37.0.zip"
+
+  - slug: "atm9-to-the-sky"
+    name: "All the Mods 9 - To the Sky - atm9sky"
+    display_name: "All the Mods 9: To the Sky"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky"
+    downloads:
+      count: 3135440
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/all-the-mods-9-to-the-sky"
+    latest_version: "1.1.9"
+    minecraft_version: "1.20.1"
+    loader: "Forge"
+    mod_count:
+      approx: 310
+      source: "1.1.9 client manifest lists 318 projects; ServerFiles-1.1.9.zip contains 306 mod jars"
+    java_version: "Java 17 (stated: the official start scripts print 'Minecraft 1.20.1 requires Java 17' and exit if Java is older than 17)"
+    server_pack:
+      available: true
+      file: "ServerFiles-1.1.9.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky/files/7976946"
+      notes: "Listed under Additional Files of 1.1.9 (April 2026). Ships startserver.sh / startserver.bat, the Forge 47.4.10 installer and default-server.properties. Unlike ATM9, it does not include a user_jvm_args.txt with a heap setting."
+    ram_official:
+      quote: "\"recommendedRam\": 8192"
+      context: "Set in the 1.1.9 client manifest, which the CurseForge app uses for the client instance. The server pack itself sets no heap size, so there is no official server figure."
+      source: "https://mediafilez.forgecdn.net/files/7976/938/All%20the%20Mods%209%20-%20To%20the%20Sky%20-%20atm9sky-1.1.9.zip"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count (300+ mods, automation-heavy skyblock)"
+    summary: "All the Mods 9: To the Sky is the third ATM skyblock pack, on Forge 1.20.1 with about 300 mods. You start with only a tree in the void, sieve and grow resources with Ex Deorum and the in-house Ex Machinis automation addon, then build up through Mekanism, Applied Energistics 2, Create, Botania, Ars Nouveau and the rest of the ATM tech and magic lineup."
+    server_notes:
+      - note: "Run it on Java 17. The startserver scripts check the version, install Forge on first run, and restart the server automatically unless you set ATM9_RESTART=false."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky/files/7976946"
+      - note: "Set the heap yourself. The scripts launch with @user_jvm_args.txt, but this server pack does not ship that file with -Xmx, so add a line like -Xmx10G to user_jvm_args.txt (created by the Forge installer) before starting."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky/files/7976946"
+      - note: "The pack ships default-server.properties with level-type=skyblockbuilder:skyblock, view-distance=10, simulation-distance=8, allow-flight=true and max-tick-time=180000, applied by the bundled Default Server Properties mod. If your host pre-creates server.properties, make sure level-type=skyblockbuilder:skyblock is set before the world first generates, or you will not get a skyblock world."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky/files/7976946"
+      - note: "Skyblock Builder handles islands and teams, and Forgiving Void is included so falling into the void does not kill players. FTB Chunks and FTB Ranks are also in the server pack."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky/files/7976946"
+      - note: "spark, ModernFix, FerriteCore, Clumps, Smooth Chunk and Pipez Lag Fix are included. Use /spark profiler to find laggy sieve and machine setups before adding RAM."
+        source: "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky/files/7976946"
+    faq:
+      - question: "How much RAM does an ATM9: To the Sky server need?"
+        answer: "The server files set no heap size, and the client manifest recommends 8 GB. For about 300 mods and heavy skyblock automation we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "Why is my ATM9: To the Sky server generating a normal world?"
+        answer: "server.properties needs level-type=skyblockbuilder:skyblock before the world is created. The pack ships this in default-server.properties; if your host made its own server.properties, set it there, delete the world folder and restart."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/all-the-mods-9-to-the-sky"
+      - "https://www.curseforge.com/minecraft/modpacks/all-the-mods-9-to-the-sky"
+      - "https://www.curseforge.com/api/v1/mods/967745/files/7976938/additional-files"
+      - "https://mediafilez.forgecdn.net/files/7976/946/ServerFiles-1.1.9.zip"
+      - "https://mediafilez.forgecdn.net/files/7976/938/All%20the%20Mods%209%20-%20To%20the%20Sky%20-%20atm9sky-1.1.9.zip"
+
+  - slug: "ftb-stoneblock-4"
+    name: "FTB StoneBlock 4"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/ftb-stoneblock-4"
+    downloads:
+      count: 3133937
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/ftb-stoneblock-4"
+    latest_version: "1.26.0"
+    minecraft_version: "1.21.1"
+    loader: "NeoForge"
+    mod_count:
+      approx: 410
+      source: "FTB modpacks API for version 1.26.0 lists 412 mod jars, 23 of them client-only (so about 389 on the server)"
+    java_version: "Java 21 (stated: the FTB modpacks API lists the 1.26.0 runtime target as Java 21.0.4)"
+    server_pack:
+      available: true
+      file: "ftb-stoneblock-4-1.26.0-server.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/ftb-stoneblock-4/files/10374352"
+      notes: "Listed under Additional Files of 1.26.0 (2026-12-17). It is only the FTB Server Installer scripts (install.sh / install.bat for pack ID 130, version ID 100682): they download the FTB Server Installer from GitHub, which then downloads the mods, NeoForge 21.1.268 and, by default, a Java runtime."
+    ram_official:
+      quote: "minimum: 6144, recommended: 8192"
+      context: "Memory specs (in MB) published for version 1.26.0 in the FTB modpacks API, which the FTB App uses for instance memory. Not stated as a server or per-player figure."
+      source: "https://api.feed-the-beast.com/v1/modpacks/public/modpack/130/100682"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count (about 390 server-side mods, automation-heavy)"
+    summary: "FTB StoneBlock 4 is the latest in FTB's underground survival series, on NeoForge 1.21.1. You start in solid stone in the Garden of Stone, sift resources with a brush and villager-powered Unearthers, clear handcrafted Vaults, follow quest-giving Echoes and upgrade the World Engine multiblock to unlock new crafting tiers, with Mekanism, Applied Energistics 2, Create, Ars Nouveau and other big mods along the way."
+    server_notes:
+      - note: "The CurseForge server file contains only installer scripts. Run install.sh (or install.bat), then run the downloaded ftb-server-installer_130_100682 binary to install the server. It needs internet access to GitHub and FTB's servers."
+        source: "https://www.curseforge.com/minecraft/modpacks/ftb-stoneblock-4/files/10374352"
+      - note: "The FTB Server Installer downloads a copy of Java by default; pass -no-java to use your host's Java 21 instead. Use -auto for an unattended install on a headless server."
+        source: "https://github.com/FTBTeam/FTB-Server-Installer"
+      - note: "FTB Chunks ships in the pack, so players can claim and force-load chunks. On a shared server, cap force-loaded chunks per player in the FTB Chunks server config, because every loaded automation chunk costs tick time."
+        source: "https://api.feed-the-beast.com/v1/modpacks/public/modpack/130/100682"
+      - note: "spark, ModernFix and FerriteCore are included, so you can profile lag with /spark profiler. Chunky is not in the mod list."
+        source: "https://api.feed-the-beast.com/v1/modpacks/public/modpack/130/100682"
+      - note: "The pack page also offers FTB Worlds servers from the in-game Multiplayer tab and managed BisectHosting instances. Those are optional; a self-hosted or third-party NeoForge 1.21.1 server works too."
+        source: "https://www.curseforge.com/minecraft/modpacks/ftb-stoneblock-4"
+    faq:
+      - question: "How much RAM does an FTB StoneBlock 4 server need?"
+        answer: "FTB lists 6 GB minimum and 8 GB recommended for the pack, but that figure is used by the FTB App and is not a server sizing guide. With about 390 server-side mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "Why is the StoneBlock 4 server pack only a few kilobytes?"
+        answer: "FTB ships installer scripts instead of the full server. Run install.sh or install.bat, then the FTB Server Installer it downloads; that fetches the mods, NeoForge and Java for you."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/ftb-stoneblock-4"
+      - "https://www.curseforge.com/minecraft/modpacks/ftb-stoneblock-4"
+      - "https://www.curseforge.com/api/v1/mods/1373378/files/10374351/additional-files"
+      - "https://mediafilez.forgecdn.net/files/10374/352/ftb-stoneblock-4-1.26.0-server.zip"
+      - "https://api.feed-the-beast.com/v1/modpacks/public/modpack/130"
+      - "https://api.feed-the-beast.com/v1/modpacks/public/modpack/130/100682"
+      - "https://github.com/FTBTeam/FTB-Server-Installer"
+
+# Modpack server hosting data, batch B.
+# Researched 2026-12-21. Download counts are CurseForge lifetime totals read from
+# api.cfwidget.com on 2026-12-21. Pack versions, loaders and file lists come from the
+# CurseForge site API (www.curseforge.com/api/v1/mods/...), the pack manifests and the
+# official server packs (read over HTTP range requests).
+# Candidates ranked by CurseForge downloads: DawnCraft 10,661,873; Vault Hunters 3rd Edition
+# 5,974,932; RAD2 4,828,495; Better MC BMC5 3,183,017; Fear Nightfall 2,966,801;
+# RLCraft Dregora 2,147,623 (not chosen); Medieval MC (largest edition, MMC4) 1,009,356 (not chosen).
+# Fields that could not be confirmed are set to "unknown" or null.
+
+  - slug: "dawncraft"
+    name: "DawnCraft - Echoes of Legends"
+    display_name: "DawnCraft"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/dawn-craft"
+    downloads:
+      count: 10661873
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/dawn-craft"
+    latest_version: "2.0.16_hf"
+    minecraft_version: "1.18.2"
+    loader: "Forge"
+    mod_count:
+      approx: 300
+      source: "CurseForge description says 'Over 200 Custom Picked Mods'; the 2.0.16_hf client manifest lists 305 projects and the official server pack contains 251 mod jars"
+    java_version: "Java 17 (stated: the server pack README says 'Install JDK-17+' and the pack page says 'Make sure you have Java 18 or 17 installed, otherwise it could cause crashes')"
+    server_pack:
+      available: true
+      file: "DawnCraft 2.0.16_hf Serverpack.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/dawn-craft/files/7243901"
+      notes: "Listed under Additional Files of 2.0.16_hf (released 2025-11-20; no newer pack version since). Built with ServerPackCreator: start.sh / start.ps1 install Forge 1.18.2-40.2.17, and RAM is set in variables.txt. A README.txt with setup and performance notes is included."
+    ram_official:
+      quote: "Allocate at least 6GB Ram to DawnCraft, 8-12 is recommended. Anything above might be a bit overboard."
+      context: "From the CurseForge pack page and aimed at the client launcher, not a per-player server figure. The server README's example JVM flags use -Xms8G -Xmx8G, while variables.txt in the server pack ships with only -Xmx4G -Xms4G."
+      source: "https://www.curseforge.com/minecraft/modpacks/dawn-craft"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 14
+    ram_basis: "estimate from mod count"
+    summary: "DawnCraft - Echoes of Legends is a souls-like RPG pack for Forge 1.18.2 with about 300 mods. It is built on Epic Fight combat and adds dozens of bosses with their own attack patterns, hundreds of new mobs and structures (Alex's Mobs, Mowzie's Mobs and more), a full FTB quest line plus villager and NPC quests, and a reputation system."
+    server_notes:
+      - note: "The server pack defaults to only 4 GB (JAVA_ARGS=\"-Xmx4G -Xms4G\" in variables.txt). Raise it in variables.txt, not in user_jvm_args.txt; the start script overwrites user_jvm_args.txt from variables.txt. The README's own example uses 8 GB."
+        source: "https://www.curseforge.com/minecraft/modpacks/dawn-craft/files/7243901"
+      - note: "The pack team recommends pregenerating the world because the pack has many worldgen mods. Chunky is already in the server pack, so you can run /chunky before players join."
+        source: "https://www.curseforge.com/minecraft/modpacks/dawn-craft/files/7243901"
+      - note: "The README says to set view distance and simulation distance to 6, and to drop simulation distance to 3-4 if the server peaks on RAM or CPU."
+        source: "https://www.curseforge.com/minecraft/modpacks/dawn-craft/files/7243901"
+      - note: "If your host already backs up the world, the README says to delete the SimpleBackups mod to avoid small lag spikes. (The README also mentions tuning itshallnottick, but that mod is not in the 2.0.16_hf server pack; doespotatotick is.)"
+        source: "https://www.curseforge.com/minecraft/modpacks/dawn-craft/files/7243901"
+      - note: "Do not remove Dawncraft_Resources or Dawncraft_Datapack (the datapack lives in global_packs/required_data); the pack author says bugs will occur. When updating from 1.x to 2.x, the README recommends starting a new world."
+        source: "https://www.curseforge.com/minecraft/modpacks/dawn-craft"
+      - note: "spark, ModernFix and FerriteCore ship in the server pack, so you can profile lag with /spark without adding mods. ClaimChunk is included for land claims."
+        source: "https://www.curseforge.com/minecraft/modpacks/dawn-craft/files/7243901"
+    faq:
+      - question: "How much RAM does a DawnCraft server need?"
+        answer: "The pack page asks for at least 6 GB with 8-12 GB recommended (a client figure), and the server pack ships with only 4 GB. With about 250 server-side mods and heavy worldgen we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 14 GB for 16-30."
+      - question: "What Java version does a DawnCraft server need?"
+        answer: "Java 17. DawnCraft runs on Forge 1.18.2, and the server README says to install JDK 17 or newer. The pack page warns that other versions can cause crashes."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/dawn-craft"
+      - "https://www.curseforge.com/minecraft/modpacks/dawn-craft"
+      - "https://www.curseforge.com/api/v1/mods/829758/files?pageSize=8&index=0"
+      - "https://www.curseforge.com/api/v1/mods/829758/files/7243862/additional-files"
+      - "https://mediafilez.forgecdn.net/files/7243/901/DawnCraft%202.0.16_hf%20Serverpack.zip"
+      - "https://mediafilez.forgecdn.net/files/7243/862/DawnCraft%20-%202.0.16_hf.zip"
+
+  - slug: "vault-hunters-3"
+    name: "Vault Hunters Third Edition"
+    display_name: "Vault Hunters 3"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/vault-hunters-1-18-2"
+    downloads:
+      count: 5974932
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/vault-hunters-1-18-2"
+    latest_version: "3.22.3"
+    minecraft_version: "1.18.2"
+    loader: "Forge"
+    mod_count:
+      approx: 165
+      source: "3.22.3 client manifest lists 163 projects; the official server files contain the same 163 mod jars (the setup script deletes 3 client-only mods on start)"
+    java_version: "Java 17 (stated: the official wiki says 'Java Version : Java 17 (required)', and the bundled vh-setup scripts only look for a Java 17 install)"
+    server_pack:
+      available: true
+      file: "Vault-Hunters-3rd-Edition-3.22.3-server-files.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/vault-hunters-1-18-2/files/10203048"
+      notes: "Listed under Additional Files of 3.22.3 (released 2026-12-10). The CurseForge API reports hasServerPack=false for 3.22.3 to 3.22.1, so the file is a plain additional file rather than a flagged server pack. Ships vh-setup-unix.sh, vh-setup.bat and vh-setup-powershell.ps1, which install Forge 1.18.2-40.3.11 and start the server. The scripts do not download Java; you need Java 17 installed."
+    ram_official:
+      quote: "2-3 players : -Xms6G -Xmx10G ... 4-5 players : -Xms8G -Xmx14G ... 6+ players : -Xms10G -Xmx16G or higher"
+      context: "Memory Allocation Guidelines on the official Vault Hunters wiki server page. The same page lists minimum requirements of '6 GB base + 2 GB per concurrent player' and recommended '8 GB base + 2 GB per player', and promotes the team's partner host. The server files ship with no -Xmx set."
+      source: "https://wiki.vaulthunters.gg/Server_Install"
+    ram_recommended:
+      small: 14
+      medium: 16
+      large: 24
+    ram_basis: "pack author (wiki: 14 GB for 4-5 players, 16 GB or higher for 6+); the 16-30 player figure is our estimate, since the wiki gives no number past 'or higher' and its 2 GB-per-player formula would put 30 players above 60 GB"
+    summary: "Vault Hunters Third Edition is an action RPG pack for Forge 1.18.2 from Iskall85's Team Iskallia. You build a Vault Altar to open portals into the Vault, a procedurally generated dungeon dimension, level up talents and abilities, research mods such as Create, Mekanism, AE2 and Botania to unlock them, and hunt 25 artifacts to reach the final boss. It also has a Sky Vaults skyblock mode."
+    server_notes:
+      - note: "The server files ship with no memory setting. Create a user_jvm_args.txt next to the vh-setup script with lines such as -Xms8G and -Xmx14G; the script reads every line starting with '-' from that file."
+        source: "https://www.curseforge.com/minecraft/modpacks/vault-hunters-1-18-2/files/10203048"
+      - note: "The vh-setup scripts write eula=true to eula.txt for you on every start, so running them means you accept the Minecraft EULA. On first run they ask whether to use Sky Vaults and write allow-flight=true and the level-type to server.properties."
+        source: "https://www.curseforge.com/minecraft/modpacks/vault-hunters-1-18-2/files/10203048"
+      - note: "For Sky Vaults, set level-type=the_vault:sky_vaults and turn off Terralith (the setup script renames it to .disabled for you). The wiki says some server jars need the Sky Vaults world generated in single-player first and copied over, and that enable-command-block=true should stay on for quest and vault mechanics."
+        source: "https://wiki.vaulthunters.gg/Server_Install"
+      - note: "Simple Voice Chat is in the pack. Open UDP port 24454 (the port set in config/voicechat/voicechat-server.properties) in your firewall or host panel, or voice chat will not connect."
+        source: "https://modrepo.de/minecraft/voicechat/wiki/server_setup_self_hosted"
+      - note: "The wiki recommends automatic restarts every 6-12 hours. spark, ModernFix, FerriteCore and SimpleBackups are already in the server files; set VH3_RESTART=\"true\" at the top of vh-setup-unix.sh to auto-restart after a crash."
+        source: "https://wiki.vaulthunters.gg/Server_Install"
+    faq:
+      - question: "How much RAM does a Vault Hunters 3 server need?"
+        answer: "The official wiki suggests -Xmx10G for 2-3 players, 14G for 4-5 and 16G or more for 6 or more. We recommend 14 GB for 1-5 players, 16 GB for 6-15 and at least 24 GB for 16-30."
+      - question: "Where is the Vault Hunters server pack?"
+        answer: "On the CurseForge website: open Files, pick the latest release (3.22.3) and download the server-files zip under Additional Files. Recent releases do not flag it as an official server pack, so download it from the website rather than looking for it in the CurseForge app."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/vault-hunters-1-18-2"
+      - "https://www.curseforge.com/minecraft/modpacks/vault-hunters-1-18-2"
+      - "https://www.curseforge.com/api/v1/mods/711537/files?pageSize=8&index=0"
+      - "https://www.curseforge.com/api/v1/mods/711537/files/10203028/additional-files"
+      - "https://mediafilez.forgecdn.net/files/10203/48/Vault-Hunters-3rd-Edition-3.22.3-server-files.zip"
+      - "https://mediafilez.forgecdn.net/files/10203/28/Vault-Hunters-Official-Pack-3rd-Ed.-3.22.3.zip"
+      - "https://wiki.vaulthunters.gg/Server_Install"
+      - "https://modrepo.de/minecraft/voicechat/wiki/server_setup_self_hosted"
+
+  - slug: "rad2"
+    name: "Roguelike Adventures and Dungeons 2"
+    display_name: "Roguelike Adventures and Dungeons 2 (RAD2)"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2"
+    downloads:
+      count: 4828495
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2"
+    latest_version: "1.18"
+    minecraft_version: "1.16.5"
+    loader: "Forge"
+    mod_count:
+      approx: 290
+      source: "CurseForge description says 'over 250 mods'; the 1.18 client manifest lists 291 projects and the official server pack contains 258 mod jars"
+    java_version: "Java 8 (stated: the server pack README says 'Minecraft 1.16.5 server requires JAVA 8 64-Bit', and the pack's GitHub wiki says the server pack requires Java 8)"
+    server_pack:
+      available: true
+      file: "RAD2-Serverpack-1.18.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2/files/9025552"
+      notes: "Listed under Additional Files of pack version 1.18 (released 2026-10-01). Forge 1.16.5-36.2.39 and the vanilla server jar are pre-installed; everything sits inside a RAD2-Serverpack-1.18 folder in the zip. Start with LaunchServer.sh or LaunchServer.bat."
+    ram_official:
+      quote: "select plan(at least 6GB)"
+      context: "From the CurseForge pack page, in a promotion for the author's partner host, so it is a minimum plan size rather than a per-player figure. The shipped LaunchServer.sh uses -Xms8000m -Xmx10000m, while LaunchServer.bat uses only -Xmx4G."
+      source: "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 14
+    ram_basis: "estimate from mod count"
+    summary: "Roguelike Adventures and Dungeons 2 (RAD2) is an exploration RPG pack for Forge 1.16.5 with about 290 mods. It has skill leveling, scaling mobs, 1500+ quests with a coin shop, Ice and Fire dragons, 100+ biomes and dimensions such as the Twilight Forest, Undergarden, Blue Skies and Atum, plus Normal, Expert, Master and a reworked Hardcore difficulty."
+    server_notes:
+      - note: "Use Java 8, 64-bit, as the README and wiki require. If you have several Java versions, the RAD2 wiki shows how to put the full path to Java 8 in place of 'java' in the LaunchServer file."
+        source: "https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Java-Version-(W.I.P)"
+      - note: "The two start scripts disagree on memory: LaunchServer.sh uses -Xms8000m -Xmx10000m and LaunchServer.bat only -Xmx4G. On Windows, edit the .bat and raise -Xmx before inviting a group."
+        source: "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2/files/9025552"
+      - note: "eula.txt ships with eula=false; change it to true after reading the EULA. The shipped server.properties has max-players=5, view-distance=7, allow-flight=true and max-tick-time=480000, so raise max-players for bigger groups."
+        source: "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2/files/9025552"
+      - note: "Startup is slow. The README says the server is joinable once '[Server thread/INFO] [co.gi.al.ic.IceAndFire/]' appears in the console."
+        source: "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2/files/9025552"
+      - note: "FTB Backups and ClaimChunk ship in the server pack. Chunky and spark are not included, so add them if you want to pregenerate the world or profile lag."
+        source: "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2/files/9025552"
+    faq:
+      - question: "How much RAM does a RAD2 server need?"
+        answer: "The author points to a 6 GB plan as the minimum, and the Linux start script uses up to 10 GB. With about 260 server-side mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 14 GB for 16-30."
+      - question: "What Java version does RAD2 need?"
+        answer: "Java 8 (64-bit). RAD2 is on Minecraft 1.16.5, and the official server README says Java 8 is required."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2"
+      - "https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2"
+      - "https://www.curseforge.com/api/v1/mods/572778/files?pageSize=8&index=0"
+      - "https://www.curseforge.com/api/v1/mods/572778/files/9025483/additional-files"
+      - "https://mediafilez.forgecdn.net/files/9025/552/RAD2-Serverpack-1.18.zip"
+      - "https://mediafilez.forgecdn.net/files/9025/483/RAD2-1.16.5-1.18.zip"
+      - "https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Java-Version-(W.I.P)"
+
+  - slug: "better-mc-bmc5"
+    name: "Better MC [NEOFORGE] BMC5"
+    display_name: "Better MC (BMC5)"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/better-mc-neoforge-bmc5"
+    downloads:
+      count: 3183017
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/better-mc-neoforge-bmc5"
+      modrinth_count: 347819
+      modrinth_source: "https://api.modrinth.com/v2/project/better-mc-neoforge-bmc5"
+    latest_version: "v54"
+    minecraft_version: "1.21.1"
+    loader: "NeoForge"
+    mod_count:
+      approx: 320
+      source: "CurseForge description says '320+ Mods'; the v54 client manifest lists 378 projects (including resource and shader packs); the latest server pack (v53) contains 289 enabled mod jars plus 61 client-side mods shipped as .disabled"
+    java_version: "Java 21 (stated: RECOMMENDED_JAVA_VERSION=21 in the v53 server pack's variables.txt)"
+    server_pack:
+      available: "partial"
+      file: "BMC5Neo_ServerPack_v53.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/better-mc-neoforge-bmc5/files/8835262"
+      notes: "The latest release, v54 (2026-10-29), has no server pack. The newest one is for v53 (2026-09-08), under Additional Files. Built with ServerPackCreator: start.sh / start.bat, settings in variables.txt, NeoForge 21.1.250 installed through NeoForge's ServerStarterJar, and it can install Java automatically."
+    ram_official: null
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count"
+    summary: "Better MC (BMC5) is the NeoForge 1.21.1 edition of the Better MC vanilla-plus pack, with 320+ mods. It overhauls world generation (Oh The Biomes We've Gone, Geophilic), adds hundreds of dungeons and structures, new bosses and mobs (Alex's Mobs, Friends & Foes), rideable dragons, waystones, Xaero's Minimap and backported 1.21.2+ content."
+    server_notes:
+      - note: "v54 has no server pack. Either run v53 on both server and clients, or build a v54 server from the client pack yourself; players must be on the same pack version as the server."
+        source: "https://www.curseforge.com/api/v1/mods/462042/files?pageSize=8&index=0"
+      - note: "Server RAM is set in variables.txt (JAVA_ARGS). The server pack ships with -Xmx4G -Xms4G, which is low for 300+ mods. The client manifest's recommendedRam is 10720 MB."
+        source: "https://www.curseforge.com/minecraft/modpacks/better-mc-neoforge-bmc5/files/8835262"
+      - note: "Use Java 21. If JAVA is left as 'java' in variables.txt, the start script installs a suitable Java automatically (HOW-TO-RUN.md). Keep using start.sh / start.bat; the run.sh / run.bat files created by the ServerStarterJar are safe to ignore, and deleting them makes the server reinstall."
+        source: "https://www.curseforge.com/minecraft/modpacks/better-mc-neoforge-bmc5/files/8835262"
+      - note: "C2ME, Lithium, ModernFix, FerriteCore and spark are in the server pack, which helps with the heavy worldgen. Chunky is not, so add it if you want to pregenerate. Open Parties and Claims is included for land claims."
+        source: "https://www.curseforge.com/minecraft/modpacks/better-mc-neoforge-bmc5/files/8835262"
+    faq:
+      - question: "How much RAM does a Better MC (BMC5) server need?"
+        answer: "The pack does not publish a server figure, and its server pack defaults to only 4 GB. With 320+ mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "Is there a BMC5 server pack for the latest version?"
+        answer: "Not for v54. The newest server pack on CurseForge is BMC5Neo_ServerPack_v53.zip for v53, so either play v53 or set up a v54 server manually on NeoForge 1.21.1 and Java 21."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/better-mc-neoforge-bmc5"
+      - "https://www.curseforge.com/minecraft/modpacks/better-mc-neoforge-bmc5"
+      - "https://www.curseforge.com/api/v1/mods/462042/files?pageSize=8&index=0"
+      - "https://www.curseforge.com/api/v1/mods/462042/files/8835241/additional-files"
+      - "https://mediafilez.forgecdn.net/files/8835/262/BMC5Neo_ServerPack_v53.zip"
+      - "https://mediafilez.forgecdn.net/files/9359/712/Better-MC-BMC5-v54.zip"
+      - "https://api.modrinth.com/v2/project/better-mc-neoforge-bmc5"
+
+  - slug: "fear-nightfall"
+    name: "Fear Nightfall: Remains of Chaos"
+    display_name: "Fear Nightfall"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/fear-nightfall"
+    downloads:
+      count: 2966801
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/fear-nightfall"
+    latest_version: "v2"
+    minecraft_version: "1.20.1"
+    loader: "Forge"
+    mod_count:
+      approx: 250
+      source: "v2 client manifest lists 336 projects (including resource and shader packs) plus 1 bundled jar; the official server pack downloads 246 mod jars on first start and bundles 1 more"
+    java_version: "Java 21 (from the official run scripts, which download and use Oracle GraalVM JDK 21 unless you point java.txt at your own Java; Minecraft 1.20.1 itself needs Java 17 or newer)"
+    server_pack:
+      available: true
+      file: "Fear-Nightfall-Remains-of-Chaos-v2-server.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/fear-nightfall/files/10464261"
+      notes: "Listed under Additional Files of v2 (released 2026-12-20). It is a small installer pack: on first start run.sh / run.bat download GraalVM 21, then download the mods listed in packraven/downloads.txt from CurseForge's CDN (checking each SHA-1), then install Forge 1.20.1-47.4.20. Setup steps are in 'PLEASE READ - IMPORTANT!.txt'."
+    ram_official:
+      quote: "-Xmx6G"
+      context: "Default heap set in user_jvm_args.txt of the official v2 server pack. This is a shipped default, not a per-player recommendation. The client manifest sets recommendedRam to 8000 MB."
+      source: "https://www.curseforge.com/minecraft/modpacks/fear-nightfall/files/10464261"
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 14
+    ram_basis: "estimate from mod count"
+    summary: "Fear Nightfall: Remains of Chaos is a hard horror pack for Forge 1.20.1, made for co-op, with a campaign and a lot of custom content. Around 250 server-side mods add horror mobs and events (Born in Chaos, The Hordes, Cave Dweller and others), dark dimensions and structures, plus survival tweaks like ragdolls, sound physics and proximity voice chat."
+    server_notes:
+      - note: "The server needs outbound internet on first start: the run script downloads Java, about 250 mods and the Forge/Minecraft server. On a host, upload the folder contents and set the startup command to 'sh run.sh'. If your host cannot run run.sh, start the server once on your own computer, then upload everything including the downloaded mods and select Forge 47.4.20 for 1.20.1 in the host panel."
+        source: "https://www.curseforge.com/minecraft/modpacks/fear-nightfall/files/10464261"
+      - note: "Memory is set with the -Xmx line in user_jvm_args.txt (shipped as -Xmx6G). To use your own Java instead of the auto-downloaded GraalVM 21, put the full path to its java executable in a file named java.txt."
+        source: "https://www.curseforge.com/minecraft/modpacks/fear-nightfall/files/10464261"
+      - note: "Simple Voice Chat is in the pack. Open UDP port 24454 (the port set in config/voicechat/voicechat-server.properties) in your firewall or host panel, or voice chat will not connect."
+        source: "https://modrepo.de/minecraft/voicechat/wiki/server_setup_self_hosted"
+      - note: "The shipped server.properties sets allow-flight=true and max-tick-time=60000. You still have to accept the Minecraft EULA on first start."
+        source: "https://www.curseforge.com/minecraft/modpacks/fear-nightfall/files/10464261"
+      - note: "spark, ModernFix, FerriteCore, Radium and ServerCore are included. Chunky is not, so add it if you want to pregenerate. Open Parties and Claims is included for land claims."
+        source: "https://www.curseforge.com/minecraft/modpacks/fear-nightfall/files/10464261"
+    faq:
+      - question: "How much RAM does a Fear Nightfall server need?"
+        answer: "The official server pack defaults to 6 GB (-Xmx6G), which is tight. With about 250 server-side mods we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 14 GB for 16-30."
+      - question: "Why is the Fear Nightfall server pack so small?"
+        answer: "The v2 server pack does not include the mods. The run script downloads them from CurseForge's CDN on first start, so the server needs internet access the first time it runs."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/fear-nightfall"
+      - "https://www.curseforge.com/minecraft/modpacks/fear-nightfall"
+      - "https://www.curseforge.com/api/v1/mods/887839/files?pageSize=8&index=0"
+      - "https://www.curseforge.com/api/v1/mods/887839/files/10464260/additional-files"
+      - "https://mediafilez.forgecdn.net/files/10464/261/Fear-Nightfall-Remains-of-Chaos-v2-server.zip"
+      - "https://mediafilez.forgecdn.net/files/10464/260/Fear-Nightfall-Remains-of-Chaos-v2.zip"
+      - "https://modrepo.de/minecraft/voicechat/wiki/server_setup_self_hosted"
+
+# Modpack server hosting data, batch C.
+# Researched 2026-12-21. Download counts are CurseForge lifetime totals read from
+# api.cfwidget.com on 2026-12-21. Pack versions, loaders and file lists come from the
+# CurseForge site API (www.curseforge.com/api/v1/mods/...), the Modrinth API and the pack
+# manifests / server packs (read directly over HTTP).
+# Candidate ranking by CurseForge downloads: COBBLEVERSE 5,814,543; Cisco's Fantasy Medieval
+# RPG [Ultimate] 5,296,093; Cobblemon Official Modpack [Fabric] 3,882,308; Create: Perfect World
+# 1,841,916. Not chosen: Cisco's [Dragonfyre] 1,047,392; Cobblemon Official Modpack [NeoForge]
+# 876,048; Create: Arcane Engineering 729,768; Cisco's [Lite] 646,562; Enigmatica 10 180,308;
+# Enigmatica 9 176,646.
+# Fields that could not be confirmed are set to "unknown" or null.
+
+  - slug: "cobbleverse"
+    name: "COBBLEVERSE - Pokemon Adventure [Cobblemon]"
+    display_name: "COBBLEVERSE"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/cobbleverse-cobblemon"
+    downloads:
+      count: 5814543
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/cobbleverse-cobblemon"
+      modrinth_count: 7665364
+      modrinth_source: "https://api.modrinth.com/v2/project/cobbleverse"
+    latest_version: "1.8.1"
+    minecraft_version: "1.21.1"
+    loader: "Fabric"
+    mod_count:
+      approx: 140
+      source: "The CurseForge 1.8.1 manifest lists 142 projects plus 8 bundled jars; the Modrinth 1.8.1 mrpack index lists 136 mods (43 marked unsupported on servers, so 93 server-side) plus 1 bundled jar"
+    java_version: "Java 21 (implied by Minecraft 1.21.1; not stated in the sources checked)"
+    server_pack:
+      available: false
+      file: null
+      url: null
+      notes: "No server files on CurseForge for 1.8.1 (no Additional Files). The pack page instead points to 1-click installs at Apex Hosting and Nitrado. To build a server yourself, use the Modrinth mrpack: install Fabric loader 0.19.5 for 1.21.1, add the 93 mods not marked server-unsupported, the bundled overrides/mods jar, and the top-level datapacks folder."
+    ram_official:
+      quote: "For the best COBBLEVERSE multiplayer experience, we recommend choosing a plan with at least 6 GB of RAM. The ideal amount will depend on how many players you expect to have online at the same time."
+      context: "From the Server Hosting section of the CurseForge description, which promotes the pack's partner host (Apex Hosting). The same page says the team develops on a 16 GB plan, and that single-player needs at least 4 GB (6 GB recommended). The client manifest sets recommendedRam to 6144 MB."
+      source: "https://www.curseforge.com/minecraft/modpacks/cobbleverse-cobblemon"
+    ram_recommended:
+      small: 6
+      medium: 8
+      large: 10
+    ram_basis: "pack author (at least 6 GB for multiplayer), scaled up for larger groups by estimate from mod count"
+    summary: "COBBLEVERSE is a Pokemon adventure pack built on Cobblemon 1.8.4 for Fabric 1.21.1. It has all 1,025 Pokemon, Mega Evolutions, Gyms, Elite Four and Champions for Kanto through Sinnoh, custom structures and dimensions, raids, Pokemon Centers and Poke Marts, and a custom soundtrack. Vanilla mobs and hunger are off by default."
+    server_notes:
+      - note: "There is no official server pack on CurseForge. Either use a host with a 1-click COBBLEVERSE install, or build the server from the Modrinth mrpack, leaving out the 43 mods it marks as unsupported on servers."
+        source: "https://modrinth.com/modpack/cobbleverse"
+      - note: "Much of the pack's content is in datapacks, not mods: the instance-level datapacks folder holds COBBLEVERSE-DP, COBBLEVERSE-Loot-DP, COBBLEVERSE-RCT-DP, PokeCenterPCs-DP, 'No Hunger' and 'No Ender Dragon'. The Global Packs mod loads that folder into every new world, so copy it to the server root next to mods before the world is created."
+        source: "https://modrinth.com/mod/globalpacks"
+      - note: "Players must run the same pack version as the server. COBBLEVERSE 1.8.1 ships Cobblemon 1.8.4 and many add-ons pinned to it (Mega Showdown, TimCore, Capture XP, CobbleCuisine), so update the server and all clients together."
+        source: "https://modrinth.com/modpack/cobbleverse"
+      - note: "Performance mods are already in the server-side set: C2ME (an alpha build), Lithium, FerriteCore, ModernFix and Krypton. spark and Chunky are not included; add them if you want to profile lag or pregenerate."
+        source: "https://modrinth.com/modpack/cobbleverse"
+      - note: "Vanilla hostile and passive mobs are removed by MobsBeGone (villagers are kept for trading), and hunger is turned off by the 'No Hunger' datapack. The pack says these can be re-enabled from the in-game Book."
+        source: "https://www.curseforge.com/minecraft/modpacks/cobbleverse-cobblemon"
+    faq:
+      - question: "How much RAM does a COBBLEVERSE server need?"
+        answer: "The COBBLEVERSE team recommends at least 6 GB for multiplayer and says the right amount depends on how many players are online. We recommend 6 GB for 1-5 players, 8 GB for 6-15 and 10 GB for 16-30."
+      - question: "Does COBBLEVERSE have a server pack?"
+        answer: "Not on CurseForge. You can use a host with a 1-click COBBLEVERSE install, or build a Fabric 1.21.1 server from the Modrinth pack and copy its mods and datapacks folders across."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/cobbleverse-cobblemon"
+      - "https://www.curseforge.com/minecraft/modpacks/cobbleverse-cobblemon"
+      - "https://www.curseforge.com/api/v1/mods/1210677/files/9916857/additional-files"
+      - "https://mediafilez.forgecdn.net/files/9916/857/COBBLEVERSE-1.8.1-CF.zip"
+      - "https://api.modrinth.com/v2/project/cobbleverse"
+      - "https://cdn.modrinth.com/data/Jkb29YJU/versions/3H4vNHWe/COBBLEVERSE%201.8.1.mrpack"
+      - "https://modrinth.com/mod/globalpacks"
+
+  - slug: "ciscos-medieval-rpg-ultimate"
+    name: "Cisco's Fantasy Medieval RPG [Ultimate]"
+    display_name: "Cisco's Fantasy Medieval RPG Ultimate"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate"
+    downloads:
+      count: 5296093
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate"
+    latest_version: "9C"
+    minecraft_version: "1.19.2"
+    loader: "Forge"
+    mod_count:
+      approx: 300
+      source: "9C client manifest lists 302 projects; the official V9Cre server pack contains 263 mod jars"
+    java_version: "Java 17 (stated: RECOMMENDED_JAVA_VERSION=17 in the server pack's variables.txt)"
+    server_pack:
+      available: true
+      file: "CARPG-Ultimate-V9Cre-Serv.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate/files/10501738"
+      notes: "Listed under Additional Files of the 9C release (uploaded 2026-12-21, about 1 GB). Built with ServerPackCreator 7.2.1: start.sh / start.bat, settings in variables.txt, installs Forge 43.5.1 through the ServerStarterJar and can install Java automatically."
+    ram_official: null
+    ram_recommended:
+      small: 10
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count"
+    summary: "Cisco's Fantasy Medieval RPG [Ultimate] is a medieval fantasy RPG pack for Forge 1.19.2. It reworks combat with Better Combat and dodge rolls, adds a skill tree and Origins classes, two magic mods (Iron's Spells and Ars Nouveau), scaling enemies, hundreds of dungeons and structures, extra dimensions, 200+ quests with a quest shop, and MineColonies for building your own kingdom."
+    server_notes:
+      - note: "Use Java 17. If JAVA is left as 'java' in variables.txt, the start script installs a suitable Java automatically (through Jabba)."
+        source: "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate/files/10501738"
+      - note: "Server RAM is set in variables.txt (JAVA_ARGS). The official server pack ships with -Xmx4G -Xms4G, which is low for about 260 server mods. Raise it before inviting a group."
+        source: "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate/files/10501738"
+      - note: "To update, the pack's 'HOW TO UPDATE SERVER.txt' says to replace the mods and config folders with the ones from the new server pack. The V9Cre server pack ships mods and scripts (CraftTweaker's Cisco.zs) but no config folder, so also replace scripts and let missing configs regenerate."
+        source: "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate/files/10501738"
+      - note: "MineColonies is in the server pack, and big colonies with many citizens add steady tick load. spark is not included, so add it to find laggy colonies or chunks. FTB Chunks is included for land claims."
+        source: "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate/files/10501738"
+      - note: "The run.sh / run.bat files created on first start come from NeoForge's ServerStarterJar. Keep using start.sh / start.bat; deleting the run scripts makes the server reinstall."
+        source: "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate/files/10501738"
+    faq:
+      - question: "How much RAM does a Cisco's Fantasy Medieval RPG Ultimate server need?"
+        answer: "The pack does not publish a server figure, and its server pack defaults to only 4 GB. With about 300 mods, including MineColonies, we recommend 10 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "Where is the Cisco's Fantasy Medieval RPG Ultimate server pack?"
+        answer: "On CurseForge, under Additional Files of the latest release. For version 9C it is CARPG-Ultimate-V9Cre-Serv.zip."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate"
+      - "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate"
+      - "https://www.curseforge.com/api/v1/mods/957753/files/10473042/additional-files"
+      - "https://mediafilez.forgecdn.net/files/10501/738/CARPG-Ultimate-V9Cre-Serv.zip"
+      - "https://mediafilez.forgecdn.net/files/10473/42/Cisco-s-Fantasy-Medieval-RPG-Ultimate-9C.zip"
+
+  - slug: "cobblemon-official"
+    name: "Cobblemon Official Modpack [Fabric]"
+    display_name: "Cobblemon Official Modpack"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric"
+    downloads:
+      count: 3882308
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/cobblemon-fabric"
+      modrinth_count: 11730332
+      modrinth_source: "https://api.modrinth.com/v2/project/cobblemon-fabric"
+    latest_version: "1.8.3"
+    minecraft_version: "1.21.1"
+    loader: "Fabric"
+    mod_count:
+      approx: 77
+      source: "1.8.3 client manifest lists 77 projects (including a shader pack); the official server files contain only 11 mod jars"
+    java_version: "Java 21 (implied by Minecraft 1.21.1; not stated in the sources checked)"
+    server_pack:
+      available: true
+      file: "Server Files - Cobblemon Modpack [Fabric] 1.8.3.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric/files/9342141"
+      notes: "Listed under Additional Files of 1.8.3. Contains the Fabric server launcher (Minecraft 1.21.1, loader 0.20.1), 11 server-side mods (Cobblemon 1.8.3, Fabric API, Lithium, FerriteCore, Krypton and a few others) and start.sh / start.bat. Modrinth already lists pack version 1.8.4 (2026-10-27); CurseForge's latest is 1.8.3. A separate NeoForge edition also exists."
+    ram_official:
+      quote: "Recommended to run with a minimum of 2.5 GB of memory. Use 3 GB or more for best performance."
+      context: "From the Technical Details section of the CurseForge description. It is a general pack figure, not a server or per-player recommendation. The official server start scripts use -Xmx4G."
+      source: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric"
+    ram_recommended:
+      small: 4
+      medium: 6
+      large: 8
+    ram_basis: "estimate from mod count"
+    summary: "The Cobblemon Official Modpack is Cobbled Studios' own pack for Cobblemon, the Pokemon-style mod that adds catching, training, battling (on the Pokemon Showdown engine) and riding Pokemon in Minecraft. Around Cobblemon it adds performance and quality-of-life mods, optional shaders, and the Cobbled Farms tutorial world."
+    server_notes:
+      - note: "The official server files are small: the Fabric server launcher jar plus 11 mods. Run start.sh or start.bat; the launcher fetches the Minecraft 1.21.1 server on first start. Use Java 21."
+        source: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric/files/9342141"
+      - note: "The start scripts set -Xmx4G. Edit the java line in start.sh / start.bat to give the server more memory. On Linux the trailing 'pause' line in start.sh is a Windows command and just prints an error after the server stops."
+        source: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric/files/9342141"
+      - note: "Cobbled Studios says both the modpack and the server package can connect with vanilla Cobblemon servers and clients, so players can join with plain Cobblemon as long as the Cobblemon version matches the server's."
+        source: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric"
+      - note: "Watch the Cobblemon version. The CurseForge 1.8.3 server files ship Cobblemon-fabric-1.8.3, while the Modrinth listing is already on pack 1.8.4. Keep the server on the same version your players use."
+        source: "https://api.modrinth.com/v2/project/cobblemon-fabric/version"
+      - note: "spark and Chunky are not in the server files. Pokemon spawns are entities, so add spark to profile lag and Chunky to pregenerate the world on larger servers."
+        source: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric/files/9342141"
+    faq:
+      - question: "How much RAM does a Cobblemon server need?"
+        answer: "The official server files default to 4 GB, and the pack itself asks for at least 2.5 GB. We recommend 4 GB for 1-5 players, 6 GB for 6-15 and 8 GB for 16-30."
+      - question: "Can players join a Cobblemon modpack server with just the Cobblemon mod?"
+        answer: "Yes. Cobbled Studios says the modpack and the server package work with vanilla Cobblemon clients and servers. The Cobblemon version has to match the server's."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/cobblemon-fabric"
+      - "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric"
+      - "https://www.curseforge.com/api/v1/mods/821748/files/9342092/additional-files"
+      - "https://mediafilez.forgecdn.net/files/9342/141/Server%20Files%20-%20Cobblemon%20Modpack%20%5BFabric%5D%201.8.3.zip"
+      - "https://mediafilez.forgecdn.net/files/9342/92/Cobblemon%20Official%20Modpack%20%5BFabric%5D%201.8.3.zip"
+      - "https://api.modrinth.com/v2/project/cobblemon-fabric"
+      - "https://api.modrinth.com/v2/project/cobblemon-fabric/version"
+
+  - slug: "create-perfect-world"
+    name: "Create: Perfect World"
+    curseforge_url: "https://www.curseforge.com/minecraft/modpacks/create-perfect-world"
+    downloads:
+      count: 1841916
+      seen: "2026-12-21"
+      source: "https://api.cfwidget.com/minecraft/modpacks/create-perfect-world"
+    latest_version: "1.0"
+    minecraft_version: "1.20.1"
+    loader: "Forge"
+    mod_count:
+      approx: 120
+      source: "1.0 client manifest lists 120 projects; the official server files contain 114 mod jars"
+    java_version: "Java 17 (implied by Forge 1.20.1; not stated in the sources checked)"
+    server_pack:
+      available: true
+      file: "Perfect World-1.0 - server files.zip"
+      url: "https://www.curseforge.com/minecraft/modpacks/create-perfect-world/files/5181374"
+      notes: "Listed under Additional Files of 1.0 (March 2024, the last release). It holds only mods, config and defaultconfigs, nested inside a folder named 'Perfect World-1.0 - server files.zip'. There is no Forge installer and no start script: install Forge 47.2.0 for 1.20.1 yourself. The page says an updated pack, Create: Perfect World Post Production, is now out."
+    ram_official: null
+    ram_recommended:
+      small: 8
+      medium: 12
+      large: 16
+    ram_basis: "estimate from mod count, raised for chunk loading (three chunk-loading mods with unlimited per-player chunks by default)"
+    summary: "Create: Perfect World is the lightweight Create pack from MrBeardstone's YouTube series of the same name, on Forge 1.20.1. It is vanilla-plus with Create and add-ons (Steam 'n' Rails, Enchantment Industry, Confectionery), Farmer's Delight, Alex's Mobs, building blocks from Chipped and Framed Blocks, and a full questline that guides you through the mods."
+    server_notes:
+      - note: "The server files are not a ready-to-run server. Install Forge 47.2.0 for Minecraft 1.20.1 on Java 17, then copy the mods, config and defaultconfigs folders from inside the zip's nested folder into the server root."
+        source: "https://www.curseforge.com/minecraft/modpacks/create-perfect-world/files/5181374"
+      - note: "Chunk loading is the main server risk. The pack includes Chunk Loaders, Create Chunkloading, Create: Power Loader and FTB Chunks, and the shipped chunkloaders-common.toml sets maxLoadedChunksPerPlayer = -1 (unlimited) with a 7-day offline timeout. Set a per-player limit on shared servers."
+        source: "https://www.curseforge.com/minecraft/modpacks/create-perfect-world/files/5181374"
+      - note: "The server mods folder still contains client-side mods such as Embeddium, Entity Culling, Dynamic Lights Reforged, ImmediatelyFast, MCEF and Sound Physics Remastered. If the server crashes on startup, check the log for one of these and remove it from the server only. (Inferred from the file list, not reported by the pack team.)"
+        source: "https://www.curseforge.com/minecraft/modpacks/create-perfect-world/files/5181374"
+      - note: "spark and Chunky are not included. Add spark to profile laggy contraptions and Chunky to pregenerate, since Create trains moving through new terrain trigger chunk generation."
+        source: "https://www.curseforge.com/minecraft/modpacks/create-perfect-world/files/5181374"
+      - note: "This pack has not been updated since 1.0 (2024-03-14). The pack page points to Create: Perfect World Post Production as the updated version, so check which one your group wants before setting up."
+        source: "https://www.curseforge.com/minecraft/modpacks/create-perfect-world"
+    faq:
+      - question: "How much RAM does a Create: Perfect World server need?"
+        answer: "The pack does not publish a figure. It has about 120 mods, but several chunk-loading mods let players keep factories loaded, so we recommend 8 GB for 1-5 players, 12 GB for 6-15 and 16 GB for 16-30."
+      - question: "Why won't the Create: Perfect World server files start?"
+        answer: "The official server zip only contains mods and configs, with no Forge server or start script. Install Forge 47.2.0 for 1.20.1 first, then copy the mods, config and defaultconfigs folders into the server folder."
+    sources:
+      - "https://api.cfwidget.com/minecraft/modpacks/create-perfect-world"
+      - "https://www.curseforge.com/minecraft/modpacks/create-perfect-world"
+      - "https://www.curseforge.com/api/v1/mods/919384/files/5181367/additional-files"
+      - "https://mediafilez.forgecdn.net/files/5181/374/Perfect%20World-1.0%20-%20server%20files.zip"
+      - "https://mediafilez.forgecdn.net/files/5181/367/Perfect%20World-1.0.zip"
+      - "https://api.cfwidget.com/minecraft/modpacks/create-perfect-world-post-production"

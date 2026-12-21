@@ -44,7 +44,7 @@ This is where buyer surprise tends to hit. The Minecraft hosting industry was bu
 Bedrock support is now standard across the major specialist hosts, but it is offered as a separate product or a one-click switch in the panel, not as the default. From the providers in our review set:
 
 - **[Apex Hosting](/reviews/apex-hosting/)** offers Bedrock as a distinct product line with the same panel and largely the same pricing structure as Java.
-- **[BisectHosting](/reviews/bisecthosting/)** supports Bedrock on both its Budget and Premium tiers, though the headline marketing (and the modpack library) is Java-first.
+- **[BisectHosting](/reviews/bisecthosting/)** supports Bedrock on its BisectOne plan (its Minecraft page covers "Java or Bedrock"), though the headline marketing (and the modpack library) is Java-first.
 - **[Nodecraft](/reviews/nodecraft/)** supports Bedrock as one of the 59+ games in its catalogue, switchable from the same server slot via NodePanel.
 - **[Shockbyte](/reviews/shockbyte/)** sells Bedrock at the same per-GB pricing as Java, with Multicraft as the panel for both.
 

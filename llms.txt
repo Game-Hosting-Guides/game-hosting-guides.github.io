@@ -26,6 +26,10 @@
 - [Does datacenter location matter?](https://gamehostingguides.com/guides/minecraft-server-datacenter-location/): Yes. Aim for under ~80 ms ping from your typical player; a great CPU in the wrong region still feels laggy because latency is set by distance.
 - [Minecraft hosting deals: promo vs renewal](https://gamehostingguides.com/guides/minecraft-hosting-deals-promo-vs-renewal/): Most sales discount the first invoice only; compare hosts on the renewal price, treat the 72-hour to 7-day refund window as your real trial, and prepay annually only for a host you have already tested.
 - [How to move a Minecraft server to a new host](https://gamehostingguides.com/guides/move-minecraft-server-to-new-host/): Stop the server cleanly, copy the whole server directory over SFTP, match Minecraft/server-software versions, keep online-mode unchanged (player data is keyed by UUID), test before cutting DNS over, and keep the old host until verified.
+- [ServerPrism vs CloudNord](https://gamehostingguides.com/guides/serverprism-vs-cloudnord/): Head-to-head on price at each RAM size, disclosed hardware, locations, refunds and support.
+- [BisectHosting vs Apex Hosting](https://gamehostingguides.com/guides/bisecthosting-vs-apex-hosting/): Head-to-head on price, modpack libraries, refunds, locations and support.
+- [Shockbyte vs BisectHosting](https://gamehostingguides.com/guides/shockbyte-vs-bisecthosting/): Budget-tier head-to-head on price per GB, CPU disclosure, locations and panels.
+- [Nodecraft vs Apex Hosting](https://gamehostingguides.com/guides/nodecraft-vs-apex-hosting/): Head-to-head on price, panels, locations, refunds and support.
 - [Apex Hosting vs Shockbyte](https://gamehostingguides.com/guides/apex-hosting-vs-shockbyte/): Head-to-head on price, disclosed hardware, panel, and support to pick between two of the most popular budget Minecraft hosts.
 
 ## Modpack hosting
@@ -37,6 +41,20 @@
 - [Better MC (BMC4) server hosting](https://gamehostingguides.com/modpack-server-hosting/better-mc-bmc4/): Better MC (BMC4) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
 - [Pixelmon server hosting](https://gamehostingguides.com/modpack-server-hosting/pixelmon/): Pixelmon needs about 6 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
 - [RLCraft server hosting](https://gamehostingguides.com/modpack-server-hosting/rlcraft/): RLCraft needs about 8 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [SkyFactory 4 server hosting](https://gamehostingguides.com/modpack-server-hosting/skyfactory-4/): SkyFactory 4 (Forge, Minecraft 1.12.2) needs about 10 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [All the Mods 9 (ATM9) server hosting](https://gamehostingguides.com/modpack-server-hosting/atm9/): All the Mods 9 (ATM9) (Forge, Minecraft 1.20.1) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Craftoria server hosting](https://gamehostingguides.com/modpack-server-hosting/craftoria/): Craftoria (NeoForge, Minecraft 1.21.1) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [All the Mods 9: To the Sky server hosting](https://gamehostingguides.com/modpack-server-hosting/atm9-to-the-sky/): All the Mods 9: To the Sky (Forge, Minecraft 1.20.1) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [FTB StoneBlock 4 server hosting](https://gamehostingguides.com/modpack-server-hosting/ftb-stoneblock-4/): FTB StoneBlock 4 (NeoForge, Minecraft 1.21.1) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [DawnCraft server hosting](https://gamehostingguides.com/modpack-server-hosting/dawncraft/): DawnCraft (Forge, Minecraft 1.18.2) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Vault Hunters 3 server hosting](https://gamehostingguides.com/modpack-server-hosting/vault-hunters-3/): Vault Hunters 3 (Forge, Minecraft 1.18.2) needs about 16 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Roguelike Adventures and Dungeons 2 (RAD2) server hosting](https://gamehostingguides.com/modpack-server-hosting/rad2/): Roguelike Adventures and Dungeons 2 (RAD2) (Forge, Minecraft 1.16.5) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Better MC (BMC5) server hosting](https://gamehostingguides.com/modpack-server-hosting/better-mc-bmc5/): Better MC (BMC5) (NeoForge, Minecraft 1.21.1) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Fear Nightfall server hosting](https://gamehostingguides.com/modpack-server-hosting/fear-nightfall/): Fear Nightfall (Forge, Minecraft 1.20.1) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [COBBLEVERSE server hosting](https://gamehostingguides.com/modpack-server-hosting/cobbleverse/): COBBLEVERSE (Fabric, Minecraft 1.21.1) needs about 8 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Cisco's Fantasy Medieval RPG Ultimate server hosting](https://gamehostingguides.com/modpack-server-hosting/ciscos-medieval-rpg-ultimate/): Cisco's Fantasy Medieval RPG Ultimate (Forge, Minecraft 1.19.2) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Cobblemon Official Modpack server hosting](https://gamehostingguides.com/modpack-server-hosting/cobblemon-official/): Cobblemon Official Modpack (Fabric, Minecraft 1.21.1) needs about 6 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
+- [Create: Perfect World server hosting](https://gamehostingguides.com/modpack-server-hosting/create-perfect-world/): Create: Perfect World (Forge, Minecraft 1.20.1) needs about 12 GB RAM for 6-15 players; requirements, setup notes, and host prices at that size.
 - [Top 5 Minecraft Host 2027 award](https://gamehostingguides.com/awards/): Awarded to the five highest-rated hosts in our comparison; never sold.
 
 ## Videos

@@ -32,7 +32,7 @@ This comparison is built entirely on the data from our existing reviews: the [Ap
 | Locations | 18 | 8 |
 | DDoS protection | Yes | Yes |
 | Modpacks | Yes, curated library, one-click | Yes, one-click installer |
-| Refund | Not advertised as a self-serve window | 72-hour self-serve |
+| Refund | 7-day money-back guarantee (first purchase) | 72-hour self-serve |
 | Best for | Global coverage, polished onboarding | Cheap entry, APAC players, self-managed admins |
 
 Our ratings: Apex Hosting 8.2 / 10, Shockbyte 7.0 / 10. The 1.2-point gap is real, but most of it comes from polish and footprint, not from Shockbyte being a bad product.
@@ -97,7 +97,7 @@ Here's the honest framing: at this scale, both hosts will have horror stories an
 
 What our reviews do find is that Apex puts more visible investment into documentation and onboarding, which tends to reduce the number of "I can't figure out how to install Forge" tickets in the first place. Shockbyte's support reputation isn't bad; it's "fine, at scale, with the usual gripes." Shockbyte's **72-hour self-serve refund window** is a real point in its favour: you can try the product and back out without arguing with anyone. Apex doesn't advertise an equivalent self-serve window in the same way.
 
-**Winner on support: slight edge Apex on polish; slight edge Shockbyte on refund clarity. Wash overall.**
+**Winner on support: slight edge Apex, on polish and a longer refund window (7 days against Shockbyte's 72 hours).**
 
 ## Who Apex is for
 
@@ -119,7 +119,7 @@ One-sentence summary: **Buy Shockbyte unless your player base specifically needs
 
 Neither Apex nor Shockbyte is a perfect fit for every buyer. Two alternatives worth a look:
 
-- **[BisectHosting](/reviews/bisecthosting/)**: pricing sits in the same neighbourhood as Shockbyte at the entry level, but the Premium tier acts as a bridge if you want better hardware without jumping all the way to Apex's pricing. Good middle-ground option if neither extreme appeals.
+- **[BisectHosting](/reviews/bisecthosting/)**: its single BisectOne plan starts at $5.99/mo for 2 GB (about $3 per GB), between Shockbyte and Apex on price, with 21 advertised locations and a very large modpack library. Good middle-ground option if neither extreme appeals.
 - **[CloudNord](/reviews/cloudnord/)**: if your players are concentrated in Europe and you want an EU-native alternative rather than a US host with EU nodes, this is the one to look at.
 
 For the broader market view, see [our full comparison page](/best-minecraft-server-hosting/), which ranks every host we've reviewed across price, hardware, and locations.

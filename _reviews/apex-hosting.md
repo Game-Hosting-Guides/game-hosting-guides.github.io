@@ -22,7 +22,7 @@ faq:
   - question: "Is Apex Hosting worth the price compared to Shockbyte?"
     answer: "It depends on what you value. Shockbyte gives you roughly 30-40% more RAM per dollar, while Apex gives you better datacenter coverage, more responsive support, and a more polished panel. For a small vanilla server, Shockbyte's value is hard to beat; for a community where downtime costs you players, Apex's support and uptime usually justifies the premium."
   - question: "What control panel does Apex use?"
-    answer: "Apex uses a custom-skinned Multicraft panel, not Pterodactyl. Multicraft is older but more conservative, with a focus on guided workflows and one-click installers. If you specifically want Pterodactyl, look at BisectHosting Premium instead."
+    answer: "Apex uses a custom-skinned Multicraft panel, not Pterodactyl. Multicraft is older but more conservative, with a focus on guided workflows and one-click installers. If you specifically want Pterodactyl, look at CloudNord, which runs a heavily customised Pterodactyl panel, instead."
   - question: "Does Apex include DDoS protection on every plan?"
     answer: "Yes. DDoS protection is included on every Apex plan at every tier, with no add-on fee. They advertise both Layer 4 and Layer 7 mitigation."
   - question: "Can I install custom modpacks on Apex?"
@@ -92,7 +92,7 @@ Latency implications:
 - Warsaw, Istanbul, Moscow, and Tel Aviv give Eastern European and MENA communities reasonable options without routing through Frankfurt.
 - Sydney is a real local option for Oceania players who would otherwise be stuck at 160ms+ on West Coast US.
 
-Most competitors in the same price band, including Shockbyte and the standard BisectHosting line, operate fewer than ten locations. If your player base is in Brazil, Australia, Israel, Russia, or Turkey, this footprint is the single best reason to put Apex on your shortlist.
+Most competitors in the same price band, including Shockbyte (8 locations), operate fewer than ten; BisectHosting, at 21 advertised locations, is the main exception. If your player base is in Brazil, Australia, Israel, Russia, or Turkey, this footprint is the single best reason to put Apex on your shortlist.
 
 ## Features
 
@@ -158,7 +158,7 @@ Support quality is consistently the most-praised aspect of Apex in third-party r
 
 ## Verdict
 
-Apex Hosting earns an **8.2/10**. The score reflects the genuine strengths (massive geographic coverage, excellent support, painless one-click modpack workflow, and a polished panel for non-technical users) balanced against real weaknesses: opaque hardware specs on standard plans, noticeably higher prices per GB than budget competitors, and a Multicraft panel that some buyers will find dated compared to Pterodactyl. It is not the best value on the spreadsheet, and it does not try to be. It is a sensible default for buyers who want a low-friction, well-supported Minecraft server and are willing to pay for it. Compare it against [BisectHosting](/reviews/bisecthosting/)'s Premium tier and [Nodecraft](/reviews/nodecraft/) before deciding.
+Apex Hosting earns an **8.2/10**. The score reflects the genuine strengths (massive geographic coverage, excellent support, painless one-click modpack workflow, and a polished panel for non-technical users) balanced against real weaknesses: opaque hardware specs on standard plans, noticeably higher prices per GB than budget competitors, and a Multicraft panel that some buyers will find dated compared to Pterodactyl. It is not the best value on the spreadsheet, and it does not try to be. It is a sensible default for buyers who want a low-friction, well-supported Minecraft server and are willing to pay for it. Compare it against [BisectHosting](/reviews/bisecthosting/)'s BisectOne plan and [Nodecraft](/reviews/nodecraft/) before deciding.
 
 ## Frequently asked questions
 
@@ -172,7 +172,7 @@ Depends on what you value. Shockbyte gives you roughly 30–40% more RAM per dol
 
 ### What control panel does Apex use?
 
-Apex uses a custom-skinned **Multicraft** panel, not Pterodactyl. Multicraft is older but more conservative, with a focus on guided workflows and one-click installers. If you specifically want Pterodactyl, look at providers like [BisectHosting](/reviews/bisecthosting/), which offers it on their Premium tier.
+Apex uses a custom-skinned **Multicraft** panel, not Pterodactyl. Multicraft is older but more conservative, with a focus on guided workflows and one-click installers. If you specifically want Pterodactyl, look at providers like [CloudNord](/reviews/cloudnord/), which runs a heavily customised Pterodactyl panel.
 
 ### Does Apex include DDoS protection on every plan?
 
