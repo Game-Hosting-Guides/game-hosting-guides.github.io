@@ -7,7 +7,7 @@ video_type: "short"
 thumbnail: "https://i4.ytimg.com/vi/O6V5JMQEjiI/hqdefault.jpg"
 image: "https://i4.ytimg.com/vi/O6V5JMQEjiI/hqdefault.jpg"
 published: "2026-12-20"
-last_updated: "2026-12-20"
+last_updated: "2026-12-22"
 channel_name: "Game Hosting Guides"
 channel_url: "https://www.youtube.com/@GameHostingGuides"
 noindex: true
